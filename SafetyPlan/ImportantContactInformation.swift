@@ -72,6 +72,12 @@ struct RegionCrisisInfo {
             helplineNumber: "14416",
             textLineName: nil,
             textLineNumber: nil),
+        "MX": RegionCrisisInfo(
+            emergencyNumber: "911",
+            helplineName: "Línea de la Vida",
+            helplineNumber: "8009112000",
+            textLineName: nil,
+            textLineNumber: nil),
         "NL": RegionCrisisInfo(
             emergencyNumber: "112",
             helplineName: "113 Zelfmoordpreventie",
