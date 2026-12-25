@@ -1,0 +1,3 @@
+#!/bin/sh
+# Runs the unit tests on the simulator, e.g. tools/test -only-testing:SafetyPlanTests/PlanStoreTests
+SP_ACTION=test exec "$(dirname "$0")/build" "$@"

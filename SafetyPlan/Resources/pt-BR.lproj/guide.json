@@ -1,0 +1,477 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "O essencial",
+      "headline": "Você não precisa passar por isso sem ajuda",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Se você está pensando em suicídio, pode receber ajuda agora. “Ajuda urgente” mostra com quem você pode falar."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Outras pessoas já se sentiram assim"
+        },
+        {
+          "type": "paragraph",
+          "text": "Em um estudo feito em 17 países, cerca de 9 em cada 100 adultos já tinham pensado seriamente em suicídio em algum momento da vida. Ter esses pensamentos não é sinal de fraqueza, e não é culpa sua."
+        },
+        {
+          "type": "heading",
+          "text": "Por que acontece"
+        },
+        {
+          "type": "paragraph",
+          "text": "Muitas vezes, esses pensamentos aparecem quando a dor parece maior do que conseguimos aguentar. Uma dor forte também pode dificultar enxergar outras saídas."
+        },
+        {
+          "type": "heading",
+          "text": "Pode melhorar"
+        },
+        {
+          "type": "paragraph",
+          "text": "Os momentos mais fortes costumam passar em minutos ou horas. A dor por trás deles pode durar mais, mas pode diminuir com tempo e apoio. Muitas pessoas já se sentiram mal assim e depois se sentiram melhor."
+        },
+        {
+          "type": "heading",
+          "text": "Como este aplicativo pode ajudar"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Plano: seus próprios passos para seguir quando os pensamentos vierem.",
+            "Guia: páginas curtas sobre como lidar com os pensamentos, se recuperar e ajudar outra pessoa.",
+            "Ajuda urgente: pessoas com quem você pode falar agora mesmo."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Este aplicativo não substitui o cuidado de um médico, psicólogo ou outro profissional."
+        }
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Como lidar",
+      "headline": "Como lidar com pensamentos suicidas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Tente uma coisa desta página. Você não precisa fazer tudo. Se achar que pode agir de acordo com esses pensamentos, peça ajuda agora."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Ganhe tempo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Faça uma promessa para você: não agir de acordo com esses pensamentos nas próximas 24 horas. Se parecer tempo demais, comece com dez minutos. Depois, renove a promessa. Um pensamento não é uma ação, e você não precisa decidir nada hoje."
+        },
+        {
+          "type": "heading",
+          "text": "Fique longe do perigo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Vá para um lugar sem coisas que você poderia usar para se machucar, ou peça a alguém para levar essas coisas embora. Evite álcool e outras drogas. Eles podem tornar mais difícil ficar em segurança."
+        },
+        {
+          "type": "heading",
+          "text": "Fique com alguém"
+        },
+        {
+          "type": "paragraph",
+          "text": "Conte a alguém de confiança e fique perto dessa pessoa, ou ao telefone com ela. Você pode dizer: “Estou tendo pensamentos suicidas. Por favor, fica comigo.” Se uma pessoa não puder ajudar, tente outra."
+        },
+        {
+          "type": "planSection",
+          "section": "contacts"
+        },
+        {
+          "type": "heading",
+          "text": "Siga seu plano de segurança"
+        },
+        {
+          "type": "paragraph",
+          "text": "Comece do início e vá descendo. Faça algo que já ajudou antes. Olhe suas razões para viver. Vá a um lugar com gente por perto. Se isso não bastar, abra “Ajuda urgente”."
+        },
+        {
+          "type": "planSection",
+          "section": "coping"
+        },
+        {
+          "type": "planSection",
+          "section": "reasonsToLive"
+        },
+        {
+          "type": "heading",
+          "text": "Faça o contrário"
+        },
+        {
+          "type": "paragraph",
+          "text": "O desânimo pode levar você a fazer coisas que pioram tudo. Se quiser se isolar, sente-se perto de outras pessoas. Se quiser ficar na cama, levante por cinco minutos."
+        },
+        {
+          "type": "heading",
+          "text": "Resolva um problema pequeno"
+        },
+        {
+          "type": "paragraph",
+          "text": "Escreva o que está incomodando você. Escolha o menor problema e peça ajuda a alguém para resolver. Os maiores podem esperar até você conseguir pensar com mais clareza."
+        }
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Recuperação",
+      "headline": "A recuperação depois de uma crise",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Melhorar leva tempo, e dias difíceis podem voltar. Isso não quer dizer que você fracassou. Se os pensamentos voltarem, use seu plano de segurança ou abra “Ajuda urgente”."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Busque apoio profissional"
+        },
+        {
+          "type": "paragraph",
+          "text": "Um médico, psicólogo ou psiquiatra pode ajudar. Os pensamentos suicidas muitas vezes têm relação com a depressão, com outros problemas de saúde ou com acontecimentos difíceis da vida. A terapia e os remédios ajudam muitas pessoas. Em um grupo de apoio, você pode conhecer pessoas que entendem."
+        },
+        {
+          "type": "paragraph",
+          "text": "Se você se sentir pior depois de começar ou trocar um antidepressivo, avise seu médico na mesma hora. Não pare de tomar por conta própria."
+        },
+        {
+          "type": "heading",
+          "text": "Mantenha uma rotina simples"
+        },
+        {
+          "type": "paragraph",
+          "text": "Levante e vá dormir mais ou menos no mesmo horário todos os dias. Planeje poucas coisas pequenas, como uma refeição, um banho ou uma caminhada."
+        },
+        {
+          "type": "heading",
+          "text": "Cuide de você"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Reserve tempo suficiente para dormir.",
+            "Coma em horários regulares.",
+            "Mexa o corpo, mesmo que por poucos minutos.",
+            "Passe um tempo à luz do dia.",
+            "Mantenha contato com as pessoas que apoiam você."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Conheça seus sinais de alerta"
+        },
+        {
+          "type": "paragraph",
+          "text": "Preste atenção aos pensamentos, estados de humor, pessoas, lugares ou situações que vêm antes de uma crise e anote no seu plano de segurança. Evite o que puder. Para o resto, decida o que você vai fazer."
+        },
+        {
+          "type": "planSection",
+          "section": "warningSigns"
+        },
+        {
+          "type": "heading",
+          "text": "Tenha cuidado com"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Passar muito tempo sem ver ninguém.",
+            "Álcool e outras drogas.",
+            "Coisas que costumam fazer você se sentir pior.",
+            "Pensar em suicídio sem parar. Se isso acontecer, converse com alguém ou faça algo do seu plano de segurança."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Plano de segurança",
+      "headline": "Como fazer um plano de segurança",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Um plano de segurança é uma lista curta de passos para quando você tem pensamentos suicidas. Comece pelo primeiro passo e continue até sentir que está em segurança. Você pode abrir “Ajuda urgente” a qualquer momento."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Como começar"
+        },
+        {
+          "type": "paragraph",
+          "text": "Escreva seu plano de segurança em um momento de mais calma. Se puder, faça com um psicólogo, um médico ou alguém que atende em uma linha de apoio. Você também pode começar por conta própria e mostrar a alguém depois. Estudos indicam que fazer um plano de segurança pode ajudar as pessoas a não agir de acordo com pensamentos suicidas."
+        },
+        {
+          "type": "heading",
+          "text": "O que escrever"
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Sinais de alerta: pensamentos, sentimentos, situações ou comportamentos que mostram que uma crise pode estar começando.",
+            "Estratégias de enfrentamento: coisas que você pode fazer por conta própria e que ajudam você a não agir de acordo com os pensamentos.",
+            "Razões para viver: as pessoas, as coisas e as esperanças que mais importam para você.",
+            "Contatos: amigos, familiares e profissionais para quem você pode ligar.",
+            "Lugares para se distrair: lugares seguros com outras pessoas por perto.",
+            "Ambiente seguro: como você vai manter longe as coisas que poderia usar para se machucar, e quem vai ajudar.",
+            "Outros: qualquer outra coisa que você queira lembrar."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Faça o plano ser útil"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Use suas próprias palavras.",
+            "Escolha passos que você consiga mesmo seguir em um dia ruim.",
+            "Mude o plano quando algo deixar de ajudar.",
+            "Conte a alguém de confiança que você tem um plano de segurança."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Se puder, use seu plano de segurança junto com um acompanhamento profissional. Ele não substitui esse cuidado."
+        }
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Prevenção do suicídio",
+      "headline": "Como ajudar alguém que está pensando em suicídio",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Muitas vezes, quem pensa em suicídio quer que a dor pare, e não morrer. Você pode ajudar perguntando, ouvindo e mantendo contato."
+        },
+        {
+          "type": "heading",
+          "text": "Se a pessoa está em perigo agora"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Ligue para o número de emergência ou vá com a pessoa a um pronto-socorro.",
+            "Fique com ela, ou encontre alguém que possa ficar.",
+            "Tire de perto as coisas que ela poderia usar para se machucar, se puder fazer isso com segurança."
+          ]
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Sinais de alerta"
+        },
+        {
+          "type": "paragraph",
+          "text": "Leve todos os sinais a sério, principalmente se forem novos ou estiverem ficando mais fortes."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Falar em querer morrer ou procurar formas de fazer isso.",
+            "Sentir falta de esperança, que não há saída, uma dor insuportável ou que é um peso para os outros.",
+            "Se afastar das pessoas ou perder o interesse pelo que é importante.",
+            "Usar mais álcool ou outras drogas.",
+            "Grandes mudanças no humor, no sono ou na alimentação.",
+            "Muita ansiedade ou raiva, ou correr riscos perigosos.",
+            "Se despedir ou dar coisas importantes.",
+            "Uma calma repentina depois de um período muito ruim."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Pergunte diretamente"
+        },
+        {
+          "type": "paragraph",
+          "text": "Você pode dizer: “Você está pensando em suicídio?” Estudos mostram que perguntar não piora os pensamentos suicidas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Se a resposta for sim, pergunte se a pessoa tem um plano, se pensou em um momento ou se já tem as coisas que usaria. Se ela disser sim a qualquer uma dessas perguntas, busque ajuda na mesma hora. Se não, mesmo assim ela precisa de apoio em breve."
+        },
+        {
+          "type": "heading",
+          "text": "Escute"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Mantenha a calma e deixe a pessoa falar sobre o que sente.",
+            "Diga que você se importa e que existe ajuda.",
+            "Não julgue, não discuta e não desafie a pessoa a fazer isso.",
+            "Não prometa guardar segredo."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Ajude a pessoa a ficar em segurança"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Ofereça-se para guardar ou trancar as coisas que ela poderia usar para se machucar.",
+            "Ajude a encontrar um médico ou psicólogo. Ofereça-se para ir junto.",
+            "Ligue para uma linha de apoio para pedir orientação. Você pode fazer isso mesmo sem estar em crise.",
+            "Continue perguntando como a pessoa está, também depois da crise."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Se a pessoa toma antidepressivo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Os antidepressivos ajudam muitas pessoas. Mas, em algumas, principalmente com menos de 25 anos, os pensamentos suicidas podem aumentar nas primeiras semanas ou quando a dose muda. Observe com atenção e conte qualquer mudança ao médico que acompanha a pessoa. Ela não deve parar de tomar por conta própria."
+        },
+        {
+          "type": "heading",
+          "text": "Cuide de você também"
+        },
+        {
+          "type": "paragraph",
+          "text": "Apoiar alguém pode ser difícil. Descanse e converse com alguém sobre como você se sente. Você pode ajudar, mas não pode controlar o que outra pessoa faz."
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Ambiente seguro",
+      "headline": "Como deixar seu ambiente mais seguro",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Os impulsos mais fortes costumam passar. Manter as coisas perigosas bem longe dá tempo para o impulso passar. Se você não sente segurança onde está, vá para perto de outra pessoa ou abra “Ajuda urgente”."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Peça ajuda a alguém"
+        },
+        {
+          "type": "paragraph",
+          "text": "Peça a alguém de confiança para levar as coisas embora ou trancar. Se você já pensou em uma forma de se machucar, conte a essa pessoa, para ela saber o que tirar primeiro. Você pode dizer: “Você pode guardar umas coisas para mim até eu sentir mais segurança?”"
+        },
+        {
+          "type": "heading",
+          "text": "O que tirar de perto"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Remédios: tenha só um pouco em casa. Alguém de confiança pode guardar o resto e dar a você o que foi receitado. Não pare de tomar os remédios de que precisa. Na farmácia, podem ajudar você com quantidades menores e com os remédios que não usa mais.",
+            "Armas de fogo: o mais seguro é deixar fora de casa, em um lugar legalizado e protegido. Se não for possível, outra pessoa deve trancar as armas e ficar com a chave.",
+            "Álcool e outras drogas: tenha o mínimo possível em casa, ou nada.",
+            "Objetos cortantes: peça a alguém para guardar ou trancar.",
+            "Qualquer outra coisa que você tenha pensado em usar."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Evite lugares que não são seguros"
+        },
+        {
+          "type": "paragraph",
+          "text": "Se existe um lugar onde você poderia se machucar, evite ir lá por enquanto, ou só vá com alguém."
+        },
+        {
+          "type": "heading",
+          "text": "Coloque no seu plano de segurança"
+        },
+        {
+          "type": "paragraph",
+          "text": "Em “Plano”, na seção “Ambiente seguro”, escreva o que você vai tirar de perto e quem vai ajudar. Não pegue as coisas de volta até passar um bom tempo se sentindo em segurança. Decida isso junto com a pessoa que ajuda você."
+        },
+        {
+          "type": "planSection",
+          "section": "environment"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Recursos",
+      "headline": "Mais ajuda",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para falar com alguém agora, abra “Ajuda urgente”."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Linhas de apoio pelo mundo"
+        },
+        {
+          "type": "link",
+          "text": "Find A Helpline: busca por país (muitos idiomas)",
+          "url": "https://findahelpline.com/"
+        },
+        {
+          "type": "heading",
+          "text": "Para você"
+        },
+        {
+          "type": "link",
+          "text": "Organização Mundial da Saúde: guia ilustrado para lidar com o estresse, com exercícios em áudio (muitos idiomas)",
+          "url": "https://www.who.int/publications/i/item/9789240003927"
+        },
+        {
+          "type": "link",
+          "text": "Now Matters Now: técnicas para momentos muito difíceis (em inglês)",
+          "url": "https://nowmattersnow.org/learn-skills/"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: como lidar com pensamentos suicidas (em inglês)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"
+        },
+        {
+          "type": "heading",
+          "text": "Para ajudar outra pessoa"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: como ajudar alguém e conversar sobre isso (em inglês)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"
+        },
+        {
+          "type": "link",
+          "text": "Associação Internacional para a Prevenção do Suicídio: apoio em uma crise (em inglês)",
+          "url": "https://www.iasp.info/suicidalthoughts/"
+        },
+        {
+          "type": "note",
+          "text": "Outras organizações cuidam desses sites, e alguns mostram anúncios. Os telefones que aparecem neles podem ser de outro país. Para os números do seu país, use “Ajuda urgente”."
+        }
+      ]
+    }
+  ]
+}

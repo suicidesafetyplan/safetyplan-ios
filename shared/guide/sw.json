@@ -1,0 +1,202 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Utangulizi",
+      "headline": "Hauko peke yako",
+      "blocks": [
+        {"type": "paragraph", "text": "Ikiwa unafikiria kujiua, unaweza kupata msaada sasa. “Msaada sasa” inaonyesha watu unaoweza kuwasiliana nao."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Watu wengine wamewahi kuhisi hivi"},
+        {"type": "paragraph", "text": "Katika utafiti wa nchi 17, takriban watu wazima 9 kati ya kila 100 walikuwa wamewahi kufikiria kwa uzito kujiua wakati fulani maishani. Kuwa na mawazo haya hakumaanishi kwamba wewe ni dhaifu, na si kosa lako."},
+        {"type": "heading", "text": "Kwa nini hutokea"},
+        {"type": "paragraph", "text": "Mawazo haya mara nyingi huja maumivu yanapoonekana makubwa kuliko uwezo wako wa kuyakabili. Maumivu makali pia yanaweza kufanya iwe vigumu kuona njia nyingine."},
+        {"type": "heading", "text": "Hali inaweza kuwa bora"},
+        {"type": "paragraph", "text": "Nyakati kali zaidi mara nyingi hupita ndani ya dakika au saa chache. Maumivu yaliyo nyuma yake yanaweza kudumu zaidi, lakini yanaweza kupungua kwa muda na kwa msaada. Watu wengi wamewahi kujihisi vibaya hivi na baadaye wakajihisi vizuri zaidi."},
+        {"type": "heading", "text": "Jinsi programu hii inavyoweza kusaidia"},
+        {"type": "bullets", "items": [
+          "Mpango: hatua zako mwenyewe za kufuata mawazo haya yanapokuja.",
+          "Mwongozo: kurasa fupi kuhusu kukabiliana, kupata nafuu na kumsaidia mtu mwingine.",
+          "Msaada sasa: watu unaoweza kuwasiliana nao sasa hivi."
+        ]},
+        {"type": "note", "text": "Programu hii haichukui nafasi ya huduma ya daktari, mshauri nasaha au mtaalamu mwingine."}
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Kukabiliana",
+      "headline": "Kukabiliana na mawazo ya kujiua",
+      "blocks": [
+        {"type": "paragraph", "text": "Jaribu jambo moja kwenye ukurasa huu. Si lazima ufanye yote. Ikiwa huenda ukafuata mawazo haya, pata msaada sasa."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Jipe muda"},
+        {"type": "paragraph", "text": "Jiahidi kwamba hutafuata mawazo haya kwa saa 24 zijazo. Ukiona huo ni muda mrefu sana, anza na dakika kumi. Kisha ujiahidi tena. Wazo si kitendo, na si lazima uamue chochote leo."},
+        {"type": "heading", "text": "Kaa mbali na hatari"},
+        {"type": "paragraph", "text": "Nenda mahali pasipo na vitu unavyoweza kutumia kujidhuru, au mwombe mtu aviondoe. Kaa mbali na pombe na dawa za kulevya. Zinaweza kufanya iwe vigumu zaidi kubaki salama."},
+        {"type": "heading", "text": "Kuwa na mtu"},
+        {"type": "paragraph", "text": "Mwambie mtu unayemwamini, na ukae karibu naye au uzungumze naye kwa simu. Unaweza kusema: “Nina mawazo ya kujiua. Tafadhali kaa nami.” Ikiwa mtu mmoja hawezi kusaidia, jaribu mwingine."},
+        {"type": "planSection", "section": "contacts"},
+        {"type": "heading", "text": "Fuata mpango wako wa usalama"},
+        {"type": "paragraph", "text": "Anza juu na uendelee kwenda chini. Fanya kitu ambacho kimewahi kukusaidia. Angalia sababu zako za kuishi. Nenda mahali penye watu. Ikiwa hiyo haitoshi, fungua “Msaada sasa”."},
+        {"type": "planSection", "section": "coping"},
+        {"type": "planSection", "section": "reasonsToLive"},
+        {"type": "heading", "text": "Fanya kinyume chake"},
+        {"type": "paragraph", "text": "Huzuni inaweza kukusukuma kufanya mambo yanayoizidisha. Ukitaka kuwa peke yako, kaa karibu na watu. Ukitaka kubaki kitandani, amka kwa dakika tano."},
+        {"type": "heading", "text": "Tatua tatizo moja dogo"},
+        {"type": "paragraph", "text": "Andika mambo yanayokusumbua. Chagua tatizo dogo zaidi na umwombe mtu akusaidie. Makubwa zaidi yanaweza kusubiri hadi uweze kufikiri vizuri zaidi."}
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Kupata nafuu",
+      "headline": "Kupata nafuu baada ya wakati mgumu sana",
+      "blocks": [
+        {"type": "paragraph", "text": "Kupata nafuu huchukua muda, na siku ngumu zinaweza kurudi. Hiyo haimaanishi kwamba umeshindwa. Mawazo yakirudi, tumia mpango wako wa usalama au ufungue “Msaada sasa”."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Pata msaada wa wataalamu"},
+        {"type": "paragraph", "text": "Daktari, mshauri nasaha au daktari wa afya ya akili anaweza kusaidia. Mawazo ya kujiua mara nyingi huhusiana na sonona (unyogovu), hali nyingine za kiafya au matukio magumu maishani. Ushauri nasaha na dawa husaidia watu wengi. Kikundi cha kusaidiana kinaweza kukukutanisha na watu wanaoelewa."},
+        {"type": "paragraph", "text": "Ukianza au ukibadilisha dawa ya sonona kisha ujihisi vibaya zaidi, mwambie daktari wako mara moja. Usiache kuitumia kwa uamuzi wako mwenyewe."},
+        {"type": "heading", "text": "Kuwa na ratiba rahisi"},
+        {"type": "paragraph", "text": "Amka na ulale karibu saa zilezile kila siku. Panga mambo machache madogo, kama vile kula, kuoga au kutembea."},
+        {"type": "heading", "text": "Jitunze"},
+        {"type": "bullets", "items": [
+          "Jipe muda wa kutosha wa kulala.",
+          "Kula kwa wakati.",
+          "Fanya mwili wako usogee, hata kwa dakika chache.",
+          "Kaa kwenye mwanga wa mchana kwa muda.",
+          "Endelea kuwasiliana na watu wanaokusaidia."
+        ]},
+        {"type": "heading", "text": "Zijue ishara zako za onyo"},
+        {"type": "paragraph", "text": "Angalia mawazo, hisia, watu, mahali au hali zinazotangulia wakati mgumu sana, na uziandike kwenye mpango wako wa usalama. Epuka zile unazoweza kuepuka. Kwa zile nyingine, amua utakachofanya."},
+        {"type": "planSection", "section": "warningSigns"},
+        {"type": "heading", "text": "Kuwa mwangalifu na"},
+        {"type": "bullets", "items": [
+          "Kukaa peke yako kwa muda mrefu.",
+          "Pombe na dawa za kulevya.",
+          "Vitu ambavyo kwa kawaida hukufanya ujihisi vibaya zaidi.",
+          "Kufikiria kujiua tena na tena. Hilo likitokea, zungumza na mtu au ufanye kitu kutoka kwenye mpango wako wa usalama."
+        ]}
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Mpango wa Usalama",
+      "headline": "Jinsi ya kutengeneza mpango wa usalama",
+      "blocks": [
+        {"type": "paragraph", "text": "Mpango wa usalama ni orodha fupi ya hatua za kufuata unapokuwa na mawazo ya kujiua. Anza na hatua ya kwanza na uendelee hadi ujihisi salama. Unaweza kufungua “Msaada sasa” wakati wowote."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Jinsi ya kuanza"},
+        {"type": "paragraph", "text": "Andika mpango wako wa usalama ukiwa umetulia zaidi. Ukiweza, utengeneze pamoja na mshauri nasaha, daktari au mshauri wa simu ya msaada. Unaweza pia kuanza peke yako na kumwonyesha mtu baadaye. Tafiti zimeonyesha kwamba kutengeneza mpango wa usalama kunaweza kuwasaidia watu wasifuate mawazo ya kujiua."},
+        {"type": "heading", "text": "Cha kuandika"},
+        {"type": "numbered", "items": [
+          "Ishara za onyo: mawazo, hisia, hali au tabia zinazokuonyesha kwamba huenda wakati mgumu sana unaanza.",
+          "Njia za kukabiliana: mambo unayoweza kufanya peke yako yanayokusaidia usifuate mawazo hayo.",
+          "Sababu za kuishi: watu, vitu na matumaini yaliyo muhimu zaidi kwako.",
+          "Watu wa kuwasiliana nao: marafiki, familia na wataalamu unaoweza kuwapigia simu.",
+          "Mahali pa kutuliza mawazo: mahali salama penye watu wengine.",
+          "Kufanya mazingira yawe salama: jinsi utakavyoweka mbali vitu unavyoweza kutumia kujidhuru, na nani atakusaidia.",
+          "Mengine: jambo lolote lingine unalotaka kukumbuka."
+        ]},
+        {"type": "heading", "text": "Uwe mpango unaokufaa"},
+        {"type": "bullets", "items": [
+          "Tumia maneno yako mwenyewe.",
+          "Chagua hatua unazoweza kufanya kweli siku ikiwa mbaya.",
+          "Badilisha mpango kitu kinapoacha kusaidia.",
+          "Mwambie mtu unayemwamini kwamba una mpango wa usalama."
+        ]},
+        {"type": "note", "text": "Ukiweza, tumia mpango wako wa usalama pamoja na huduma ya wataalamu. Hauchukui nafasi ya huduma hiyo."}
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Kuzuia kujiua",
+      "headline": "Kumsaidia mtu anayefikiria kujiua",
+      "blocks": [
+        {"type": "paragraph", "text": "Watu wanaofikiria kujiua mara nyingi wanataka maumivu yaishe, si kufa. Unaweza kusaidia kwa kuuliza, kusikiliza na kuendelea kuwasiliana."},
+        {"type": "heading", "text": "Ikiwa yuko hatarini sasa"},
+        {"type": "bullets", "items": [
+          "Piga namba ya dharura, au nenda naye kwenye hospitali yenye huduma za dharura.",
+          "Kaa naye, au tafuta mtu anayeweza kukaa naye.",
+          "Ondoa vitu anavyoweza kutumia kujidhuru, ikiwa unaweza kufanya hivyo kwa usalama."
+        ]},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Ishara za onyo"},
+        {"type": "paragraph", "text": "Chukulia kila ishara kwa uzito, hasa ikiwa ni mpya au inazidi."},
+        {"type": "bullets", "items": [
+          "Kuzungumza kuhusu kutaka kufa, au kutafuta njia za kufanya hivyo.",
+          "Kukata tamaa, au kuhisi hana njia ya kutokea, ana maumivu yasiyovumilika au ni mzigo kwa wengine.",
+          "Kujitenga na watu, au kutopendezwa tena na mambo anayoyajali.",
+          "Kutumia pombe au dawa za kulevya zaidi.",
+          "Mabadiliko makubwa ya hisia, usingizi au kula.",
+          "Wasiwasi au hasira kali, au kufanya mambo ya hatari.",
+          "Kuaga watu, au kugawa vitu muhimu.",
+          "Utulivu wa ghafla baada ya kipindi kigumu sana."
+        ]},
+        {"type": "heading", "text": "Uliza moja kwa moja"},
+        {"type": "paragraph", "text": "Unaweza kusema: “Je, una mawazo ya kujiua?” Tafiti zinaonyesha kwamba kuuliza hakuzidishi mawazo ya kujiua."},
+        {"type": "paragraph", "text": "Akisema ndiyo, muulize kama amepanga jinsi au wakati wa kufanya hivyo, au kama tayari ana vitu ambavyo angetumia. Ikiwa lolote kati ya hayo lipo, tafuta msaada mara moja. Ikiwa hakuna, bado anahitaji kusaidiwa hivi karibuni."},
+        {"type": "heading", "text": "Sikiliza"},
+        {"type": "bullets", "items": [
+          "Tulia, na umwache aeleze anavyohisi.",
+          "Mwambie kwamba unamjali na kwamba msaada upo.",
+          "Usimhukumu, usibishane naye wala usimchochee afanye hivyo.",
+          "Usiahidi kwamba utaiweka kuwa siri."
+        ]},
+        {"type": "heading", "text": "Msaidie abaki salama"},
+        {"type": "bullets", "items": [
+          "Jitolee kumtunzia au kumfungia vitu anavyoweza kutumia kujidhuru.",
+          "Msaidie kupata daktari au mshauri nasaha. Jitolee kwenda naye.",
+          "Piga simu ya msaada upate ushauri. Unaweza kufanya hivyo hata kama wewe mwenyewe hauko katika hali hiyo.",
+          "Endelea kumjulia hali, hata baada ya wakati mgumu kupita."
+        ]},
+        {"type": "heading", "text": "Ikiwa anatumia dawa ya sonona"},
+        {"type": "paragraph", "text": "Dawa za sonona (unyogovu) husaidia watu wengi. Lakini kwa baadhi yao, hasa walio chini ya umri wa miaka 25, mawazo ya kujiua yanaweza kuongezeka katika wiki za kwanza au kipimo cha dawa kinapobadilishwa. Mwangalie kwa karibu, na umwambie daktari wake kuhusu badiliko lolote. Asiache kutumia dawa kwa uamuzi wake mwenyewe."},
+        {"type": "heading", "text": "Jitunze wewe pia"},
+        {"type": "paragraph", "text": "Kumsaidia mtu kunaweza kuwa kugumu. Pumzika, na uzungumze na mtu kuhusu unavyohisi. Unaweza kusaidia, lakini huwezi kudhibiti anachofanya mtu mwingine."}
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Kufanya mazingira yawe salama",
+      "headline": "Kufanya mazingira yako yawe salama",
+      "blocks": [
+        {"type": "paragraph", "text": "Hamu kali zaidi mara nyingi hupita. Kuweka vitu vya hatari mbali kunakupa muda wa kusubiri ipite. Ikiwa hujihisi salama mahali ulipo, nenda kwa mtu mwingine au ufungue “Msaada sasa”."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Mwombe mtu akusaidie"},
+        {"type": "paragraph", "text": "Mwombe mtu unayemwamini aondoe vitu au avifungie. Ikiwa umefikiria njia ya kujidhuru, mwambie, ili ajue cha kuondoa kwanza. Unaweza kusema: “Unaweza kunitunzia vitu fulani hadi nitakapojihisi salama zaidi?”"},
+        {"type": "heading", "text": "Vitu vya kuondoa"},
+        {"type": "bullets", "items": [
+          "Dawa: weka kiasi kidogo tu nyumbani. Mtu unayemwamini anaweza kutunza zilizobaki na kukupa kiasi ulichoandikiwa na daktari. Usiache dawa unayohitaji. Mfamasia anaweza kusaidia ili upate dawa chache kwa kila mara, na kuhusu dawa ambazo hutumii tena.",
+          "Bunduki: chaguo salama zaidi ni kuiweka mbali na nyumbani kwako, mahali halali na salama. Ikiwa haiwezekani, mtu mwingine aifungie na atunze ufunguo.",
+          "Pombe na dawa za kulevya: weka kidogo iwezekanavyo nyumbani, au usiweke kabisa.",
+          "Vitu vyenye ncha kali: mwombe mtu avitunze, au avifungie.",
+          "Kitu kingine chochote ambacho umefikiria kutumia."
+        ]},
+        {"type": "heading", "text": "Kaa mbali na mahali pasipo salama"},
+        {"type": "paragraph", "text": "Ikiwa kuna mahali ambapo unaweza kujidhuru, paepuke kwa sasa, au nenda tu ukiwa na mtu."},
+        {"type": "heading", "text": "Andika kwenye mpango wako wa usalama"},
+        {"type": "paragraph", "text": "Kwenye “Mpango”, chini ya “Kufanya mazingira yawe salama”, andika utakachoondoa na nani atakusaidia. Usirudishe vitu hadi uwe umejihisi salama kwa muda. Amua hili pamoja na mtu anayekusaidia."},
+        {"type": "planSection", "section": "environment"}
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Mahali pa kupata msaada",
+      "headline": "Msaada zaidi",
+      "blocks": [
+        {"type": "paragraph", "text": "Ili kuzungumza na mtu sasa, fungua “Msaada sasa”."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Simu za msaada duniani kote"},
+        {"type": "link", "text": "Find A Helpline: tafuta kwa nchi (lugha nyingi)", "url": "https://findahelpline.com/"},
+        {"type": "heading", "text": "Kwa ajili yako"},
+        {"type": "link", "text": "Shirika la Afya Duniani: mwongozo wenye picha wa kukabiliana na msongo wa mawazo, pamoja na mazoezi ya sauti (lugha nyingi)", "url": "https://www.who.int/publications/i/item/9789240003927"},
+        {"type": "link", "text": "Now Matters Now: mbinu za nyakati ngumu sana (kwa Kiingereza)", "url": "https://nowmattersnow.org/learn-skills/"},
+        {"type": "link", "text": "HelpGuide: kukabiliana na mawazo ya kujiua (kwa Kiingereza)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"},
+        {"type": "heading", "text": "Kwa kumsaidia mtu mwingine"},
+        {"type": "link", "text": "HelpGuide: jinsi ya kumsaidia mtu na kuzungumza naye (kwa Kiingereza)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"},
+        {"type": "link", "text": "International Association for Suicide Prevention: msaada wakati mgumu sana (kwa Kiingereza)", "url": "https://www.iasp.info/suicidalthoughts/"},
+        {"type": "note", "text": "Tovuti hizi zinaendeshwa na mashirika mengine, na baadhi yake huonyesha matangazo. Namba za simu zilizo huko zinaweza kuwa za nchi nyingine. Kwa namba za nchi yako, tumia “Msaada sasa”."}
+      ]
+    }
+  ]
+}

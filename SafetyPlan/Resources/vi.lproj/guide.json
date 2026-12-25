@@ -1,0 +1,477 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Tổng quan",
+      "headline": "Bạn không đơn độc",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nếu bạn đang nghĩ đến tự tử, bạn có thể được giúp ngay bây giờ. Mục Trợ giúp ngay cho biết bạn có thể liên hệ với ai."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Nhiều người khác cũng từng như vậy"
+        },
+        {
+          "type": "paragraph",
+          "text": "Theo một nghiên cứu ở 17 quốc gia, cứ 100 người lớn thì có khoảng 9 người từng nghiêm túc nghĩ đến tự tử vào một lúc nào đó trong đời. Có những ý nghĩ này không có nghĩa là bạn yếu đuối, và đó không phải lỗi của bạn."
+        },
+        {
+          "type": "heading",
+          "text": "Vì sao điều này xảy ra"
+        },
+        {
+          "type": "paragraph",
+          "text": "Những ý nghĩ này thường đến khi nỗi đau có vẻ lớn hơn sức chịu đựng của mình. Nỗi đau quá lớn cũng có thể khiến ta khó nhìn thấy những lựa chọn khác."
+        },
+        {
+          "type": "heading",
+          "text": "Mọi chuyện có thể tốt hơn"
+        },
+        {
+          "type": "paragraph",
+          "text": "Những lúc dữ dội nhất thường qua đi trong vài phút hoặc vài giờ. Nỗi đau phía sau có thể kéo dài hơn, nhưng có thể dịu dần theo thời gian và khi có người hỗ trợ. Nhiều người từng thấy tồi tệ như vậy và sau đó đã khá hơn."
+        },
+        {
+          "type": "heading",
+          "text": "Ứng dụng này giúp được gì"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Kế hoạch: các bước của riêng bạn để làm theo khi những ý nghĩ ấy đến.",
+            "Hướng dẫn: những trang ngắn về cách ứng phó, hồi phục và giúp đỡ người khác.",
+            "Trợ giúp ngay: những người bạn có thể liên hệ ngay lúc này."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Ứng dụng này không thay thế sự chăm sóc của bác sĩ, nhà trị liệu hay chuyên gia khác."
+        }
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Ứng phó",
+      "headline": "Ứng phó với ý nghĩ tự tử",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hãy thử một điều trong trang này. Bạn không cần làm hết. Nếu bạn có thể sẽ làm theo những ý nghĩ này, hãy tìm trợ giúp ngay."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Cho mình thêm thời gian"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hãy hứa với chính mình rằng bạn sẽ không làm theo những ý nghĩ này trong 24 giờ tới. Nếu thấy như vậy quá lâu, hãy bắt đầu với mười phút. Rồi lại hứa tiếp. Ý nghĩ không phải là hành động, và hôm nay bạn chưa cần quyết định điều gì."
+        },
+        {
+          "type": "heading",
+          "text": "Tránh xa nguy hiểm"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hãy đến nơi không có những thứ bạn có thể dùng để làm hại mình, hoặc nhờ ai đó mang chúng đi. Hãy tránh rượu bia và ma túy. Chúng có thể khiến bạn khó giữ an toàn hơn."
+        },
+        {
+          "type": "heading",
+          "text": "Ở bên một ai đó"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hãy nói với một người bạn tin tưởng, rồi ở gần họ hoặc tiếp tục nói chuyện điện thoại với họ. Bạn có thể nói: “Mình đang có ý nghĩ tự tử. Làm ơn ở lại với mình.” Nếu người này không giúp được, hãy thử người khác."
+        },
+        {
+          "type": "planSection",
+          "section": "contacts"
+        },
+        {
+          "type": "heading",
+          "text": "Làm theo kế hoạch an toàn của bạn"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bắt đầu từ trên cùng rồi làm dần xuống. Làm một việc đã từng giúp được bạn. Xem lại những lý do để sống của bạn. Đến nơi có người xung quanh. Nếu vẫn chưa đủ, hãy mở Trợ giúp ngay."
+        },
+        {
+          "type": "planSection",
+          "section": "coping"
+        },
+        {
+          "type": "planSection",
+          "section": "reasonsToLive"
+        },
+        {
+          "type": "heading",
+          "text": "Làm điều ngược lại"
+        },
+        {
+          "type": "paragraph",
+          "text": "Khi tinh thần xuống thấp, ta dễ làm những điều khiến mình thấy tệ hơn. Nếu bạn muốn ở một mình, hãy ngồi gần mọi người. Nếu bạn muốn nằm mãi trên giường, hãy dậy trong năm phút."
+        },
+        {
+          "type": "heading",
+          "text": "Giải quyết một vấn đề nhỏ"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hãy viết ra những điều đang làm bạn phiền lòng. Chọn vấn đề nhỏ nhất và nhờ ai đó giúp bạn. Những vấn đề lớn hơn có thể chờ đến khi đầu óc bạn sáng suốt hơn."
+        }
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Hồi phục",
+      "headline": "Hồi phục sau khủng hoảng",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Để khá hơn cần có thời gian, và những ngày khó khăn có thể quay lại. Điều đó không có nghĩa là bạn đã thất bại. Nếu những ý nghĩ ấy trở lại, hãy dùng kế hoạch an toàn của bạn hoặc mở Trợ giúp ngay."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Tìm sự hỗ trợ từ chuyên gia"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bác sĩ, nhà trị liệu hoặc bác sĩ tâm thần có thể giúp bạn. Ý nghĩ tự tử thường liên quan đến trầm cảm, các bệnh khác hoặc những chuyện khó khăn trong cuộc sống. Trị liệu tâm lý và thuốc giúp được nhiều người. Một nhóm hỗ trợ có thể giúp bạn gặp những người hiểu mình."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nếu bạn bắt đầu dùng hoặc đổi thuốc chống trầm cảm mà thấy tệ hơn, hãy báo cho bác sĩ ngay. Đừng tự ý ngừng thuốc."
+        },
+        {
+          "type": "heading",
+          "text": "Giữ một nếp sinh hoạt đơn giản"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mỗi ngày hãy thức dậy và đi ngủ vào khoảng cùng một giờ. Lên kế hoạch cho vài việc nhỏ, như ăn một bữa, đi tắm hay đi dạo."
+        },
+        {
+          "type": "heading",
+          "text": "Chăm sóc bản thân"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Dành đủ thời gian để ngủ.",
+            "Ăn uống đều đặn.",
+            "Vận động, dù chỉ vài phút.",
+            "Ra ngoài trời một lúc khi còn ánh nắng.",
+            "Giữ liên lạc với những người luôn bên bạn."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Nhận biết dấu hiệu cảnh báo của bạn"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hãy để ý những suy nghĩ, tâm trạng, con người, nơi chốn hay tình huống thường đến trước một cơn khủng hoảng, và viết chúng vào kế hoạch an toàn. Tránh những gì tránh được. Với những điều còn lại, hãy định trước bạn sẽ làm gì."
+        },
+        {
+          "type": "planSection",
+          "section": "warningSigns"
+        },
+        {
+          "type": "heading",
+          "text": "Hãy cẩn thận với"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Ở một mình quá lâu.",
+            "Rượu bia và ma túy.",
+            "Những điều thường khiến bạn thấy tệ hơn.",
+            "Nghĩ đi nghĩ lại về tự tử. Nếu điều này xảy ra, hãy nói chuyện với ai đó hoặc làm một việc trong kế hoạch an toàn của bạn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Kế hoạch an toàn",
+      "headline": "Cách lập kế hoạch an toàn",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Kế hoạch an toàn là một danh sách ngắn các bước để dùng khi bạn có ý nghĩ tự tử. Hãy bắt đầu từ bước đầu tiên và làm tiếp cho đến khi bạn thấy an toàn. Bạn có thể mở Trợ giúp ngay bất cứ lúc nào."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Bắt đầu như thế nào"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hãy viết kế hoạch khi bạn thấy bình tĩnh hơn. Nếu được, hãy viết cùng nhà trị liệu, bác sĩ hoặc người trực đường dây hỗ trợ. Bạn cũng có thể tự bắt đầu rồi cho ai đó xem sau. Các nghiên cứu cho thấy việc lập kế hoạch an toàn có thể giúp người ta không làm theo ý nghĩ tự tử."
+        },
+        {
+          "type": "heading",
+          "text": "Viết những gì"
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Dấu hiệu cảnh báo: những suy nghĩ, cảm xúc, tình huống hay hành vi cho bạn biết một cơn khủng hoảng có thể đang bắt đầu.",
+            "Cách ứng phó: những việc bạn có thể tự làm để không làm theo những ý nghĩ ấy.",
+            "Lý do để sống: những người, những điều và những hy vọng quan trọng nhất với bạn.",
+            "Người liên hệ: bạn bè, gia đình và chuyên gia mà bạn có thể gọi.",
+            "Nơi giúp khuây khỏa: những nơi an toàn có người khác xung quanh.",
+            "Tạo môi trường an toàn: bạn sẽ làm thế nào để những thứ có thể dùng để làm hại mình ở xa bạn, và ai sẽ giúp.",
+            "Khác: bất cứ điều gì bạn muốn ghi nhớ."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Giữ cho kế hoạch hữu ích"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Dùng lời của chính bạn.",
+            "Chọn những bước bạn thật sự làm được trong một ngày tồi tệ.",
+            "Thay đổi kế hoạch khi có điều gì không còn giúp được nữa.",
+            "Nói với một người bạn tin tưởng rằng bạn có một kế hoạch an toàn."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Nếu được, hãy dùng kế hoạch an toàn cùng với sự chăm sóc của chuyên gia. Kế hoạch không thay thế sự chăm sóc đó."
+        }
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Phòng chống tự tử",
+      "headline": "Giúp một người đang nghĩ đến tự tử",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Người nghĩ đến tự tử thường muốn nỗi đau dừng lại, chứ không phải muốn chết. Bạn có thể giúp bằng cách hỏi han, lắng nghe và giữ liên lạc."
+        },
+        {
+          "type": "heading",
+          "text": "Nếu họ đang gặp nguy hiểm"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Gọi số khẩn cấp, hoặc đưa họ đến khoa cấp cứu.",
+            "Ở lại với họ, hoặc tìm người có thể ở cùng họ.",
+            "Cất đi những thứ họ có thể dùng để làm hại mình, nếu bạn làm được một cách an toàn."
+          ]
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Dấu hiệu cảnh báo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Đừng xem nhẹ dấu hiệu nào, nhất là khi dấu hiệu đó mới xuất hiện hoặc ngày càng mạnh."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Nói về việc muốn chết, hoặc tìm cách để chết.",
+            "Cảm thấy tuyệt vọng, bế tắc, đau khổ không chịu nổi hoặc là gánh nặng cho người khác.",
+            "Xa lánh mọi người, hoặc không còn quan tâm đến những điều mình từng yêu thích.",
+            "Dùng nhiều rượu bia hoặc ma túy hơn.",
+            "Tâm trạng, giấc ngủ hoặc việc ăn uống thay đổi nhiều.",
+            "Lo âu hay tức giận dữ dội, hoặc làm những việc nguy hiểm.",
+            "Nói lời từ biệt, hoặc cho đi những đồ vật quan trọng.",
+            "Đột nhiên bình thản sau một thời gian rất tồi tệ."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Hỏi thẳng"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bạn có thể hỏi: “Bạn có đang nghĩ đến tự tử không?” Các nghiên cứu cho thấy việc hỏi không làm ý nghĩ tự tử nặng thêm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nếu họ nói có, hãy hỏi xem họ đã nghĩ ra cách, đã chọn thời điểm hay đã có thứ sẽ dùng chưa. Nếu có bất kỳ điều nào trong số đó, hãy tìm trợ giúp ngay. Nếu chưa, họ vẫn cần được hỗ trợ sớm."
+        },
+        {
+          "type": "heading",
+          "text": "Lắng nghe"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Giữ bình tĩnh, và để họ nói về cảm xúc của mình.",
+            "Cho họ biết bạn quan tâm và có người có thể giúp họ.",
+            "Đừng phán xét, tranh cãi hay thách họ làm.",
+            "Đừng hứa sẽ giữ bí mật chuyện này."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Giúp họ giữ an toàn"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Đề nghị giữ hộ hoặc khóa lại những thứ họ có thể dùng để làm hại mình.",
+            "Giúp họ tìm bác sĩ hoặc nhà trị liệu. Đề nghị đi cùng họ.",
+            "Gọi đường dây hỗ trợ để xin lời khuyên. Bạn có thể gọi ngay cả khi chính bạn không gặp khủng hoảng.",
+            "Tiếp tục hỏi thăm họ, cả sau khi khủng hoảng đã qua."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Nếu họ dùng thuốc chống trầm cảm"
+        },
+        {
+          "type": "paragraph",
+          "text": "Thuốc chống trầm cảm giúp được nhiều người. Nhưng ở một số người, chủ yếu là người dưới 25 tuổi, ý nghĩ tự tử có thể tăng lên trong những tuần đầu hoặc khi đổi liều. Hãy theo dõi sát, và báo cho bác sĩ của họ nếu có bất kỳ thay đổi nào. Họ không nên tự ý ngừng thuốc."
+        },
+        {
+          "type": "heading",
+          "text": "Chăm sóc chính bạn"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hỗ trợ một người có thể rất vất vả. Hãy nghỉ ngơi, và nói với ai đó về cảm xúc của bạn. Bạn có thể giúp, nhưng bạn không thể kiểm soát việc người khác làm."
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Tạo môi trường an toàn",
+      "headline": "Tạo môi trường an toàn quanh bạn",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Những thôi thúc mạnh nhất thường sẽ qua đi. Để những thứ nguy hiểm ở xa giúp bạn có thời gian chờ chúng qua. Nếu bạn không thấy an toàn ở nơi mình đang ở, hãy đến với một người khác hoặc mở Trợ giúp ngay."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Nhờ ai đó giúp"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hãy nhờ một người bạn tin tưởng mang những thứ đó đi hoặc khóa lại. Nếu bạn từng nghĩ đến một cách để làm hại mình, hãy nói cho họ biết, để họ biết cần cất thứ gì trước. Bạn có thể nói: “Giữ giúp mình vài thứ cho đến khi mình thấy an toàn hơn được không?”"
+        },
+        {
+          "type": "heading",
+          "text": "Cần cất những gì"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Thuốc: chỉ để một ít trong nhà. Một người bạn tin tưởng có thể giữ phần còn lại và đưa cho bạn theo đơn. Đừng ngừng loại thuốc bạn cần. Dược sĩ có thể giúp bạn lấy thuốc với lượng nhỏ hơn và xử lý thuốc không còn dùng.",
+            "Súng: an toàn nhất là để ở ngoài nhà bạn, tại một nơi hợp pháp và chắc chắn. Nếu không thể, người khác nên khóa súng lại và giữ chìa khóa.",
+            "Rượu bia và ma túy: để trong nhà càng ít càng tốt, hoặc không để chút nào.",
+            "Vật sắc nhọn: nhờ ai đó giữ hộ hoặc khóa lại.",
+            "Bất cứ thứ gì khác bạn từng nghĩ đến việc sử dụng."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Tránh những nơi không an toàn"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nếu có nơi nào mà bạn có thể làm hại mình ở đó, tạm thời hãy tránh nơi ấy, hoặc chỉ đến khi có người đi cùng."
+        },
+        {
+          "type": "heading",
+          "text": "Viết vào kế hoạch an toàn của bạn"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trong Kế hoạch, ở mục Tạo môi trường an toàn, hãy viết bạn sẽ cất những gì và ai sẽ giúp. Đừng lấy lại những thứ đó cho đến khi bạn đã thấy an toàn được một thời gian. Hãy cùng quyết định việc này với người giúp bạn."
+        },
+        {
+          "type": "planSection",
+          "section": "environment"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Nguồn hỗ trợ",
+      "headline": "Thêm trợ giúp",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nếu muốn nói chuyện với ai đó lúc này, hãy mở Trợ giúp ngay."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Đường dây hỗ trợ trên khắp thế giới"
+        },
+        {
+          "type": "link",
+          "text": "Find A Helpline: tìm theo quốc gia (nhiều ngôn ngữ)",
+          "url": "https://findahelpline.com/"
+        },
+        {
+          "type": "heading",
+          "text": "Dành cho bạn"
+        },
+        {
+          "type": "link",
+          "text": "Tổ chức Y tế Thế giới: hướng dẫn bằng tranh về cách ứng phó với căng thẳng, có bài tập âm thanh (nhiều ngôn ngữ)",
+          "url": "https://www.who.int/publications/i/item/9789240003927"
+        },
+        {
+          "type": "link",
+          "text": "Now Matters Now: các kỹ năng cho những lúc rất khó khăn (bằng tiếng Anh)",
+          "url": "https://nowmattersnow.org/learn-skills/"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: ứng phó với ý nghĩ tự tử (bằng tiếng Anh)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"
+        },
+        {
+          "type": "heading",
+          "text": "Để giúp người khác"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: cách giúp đỡ và trò chuyện với một người (bằng tiếng Anh)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"
+        },
+        {
+          "type": "link",
+          "text": "Hiệp hội Quốc tế về Phòng chống Tự tử: hỗ trợ khi khủng hoảng (bằng tiếng Anh)",
+          "url": "https://www.iasp.info/suicidalthoughts/"
+        },
+        {
+          "type": "note",
+          "text": "Các trang web này do những tổ chức khác điều hành, và một số trang có quảng cáo. Số điện thoại trên đó có thể là của nước khác. Để xem các số ở nước bạn, hãy dùng Trợ giúp ngay."
+        }
+      ]
+    }
+  ]
+}

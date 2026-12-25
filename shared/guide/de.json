@@ -1,0 +1,202 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Überblick",
+      "headline": "Sie sind nicht allein",
+      "blocks": [
+        {"type": "paragraph", "text": "Wenn Sie an Suizid denken, können Sie jetzt Hilfe bekommen. Unter „Soforthilfe“ sehen Sie, an wen Sie sich wenden können."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Anderen ging es auch so"},
+        {"type": "paragraph", "text": "In einer Studie in 17 Ländern hatten etwa 9 von 100 Erwachsenen irgendwann in ihrem Leben ernsthaft an Suizid gedacht. Solche Gedanken bedeuten nicht, dass Sie schwach sind. Und Sie sind nicht schuld daran."},
+        {"type": "heading", "text": "Warum das passiert"},
+        {"type": "paragraph", "text": "Solche Gedanken kommen oft, wenn der Schmerz stärker scheint als alles, was Sie ihm entgegensetzen können. Starker Schmerz kann auch den Blick auf andere Auswege verstellen."},
+        {"type": "heading", "text": "Es kann besser werden"},
+        {"type": "paragraph", "text": "Die schlimmsten Momente gehen oft nach Minuten oder Stunden vorbei. Der Schmerz dahinter kann länger dauern, aber mit Zeit und Unterstützung kann er nachlassen. Vielen Menschen ging es so schlecht wie Ihnen jetzt, und später ging es ihnen besser."},
+        {"type": "heading", "text": "Wie diese App helfen kann"},
+        {"type": "bullets", "items": [
+          "Plan: Ihre eigenen Schritte für den Moment, wenn die Gedanken kommen.",
+          "Ratgeber: kurze Seiten darüber, was in schweren Momenten hilft, wie es danach weitergeht und wie Sie anderen helfen können.",
+          "Soforthilfe: Menschen, die Sie jetzt gleich erreichen können."
+        ]},
+        {"type": "note", "text": "Diese App ersetzt keine ärztliche, therapeutische oder andere fachliche Hilfe."}
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Was jetzt hilft",
+      "headline": "Mit Suizidgedanken umgehen",
+      "blocks": [
+        {"type": "paragraph", "text": "Probieren Sie eine Sache auf dieser Seite aus. Sie müssen nicht alles machen. Wenn Sie den Gedanken nachgeben könnten, holen Sie sich jetzt Hilfe."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Geben Sie sich Zeit"},
+        {"type": "paragraph", "text": "Versprechen Sie sich, diesen Gedanken in den nächsten 24 Stunden nicht nachzugeben. Wenn Ihnen das zu lang vorkommt, beginnen Sie mit zehn Minuten. Dann versprechen Sie es sich noch einmal. Ein Gedanke ist keine Tat, und Sie müssen heute nichts entscheiden."},
+        {"type": "heading", "text": "Weg von der Gefahr"},
+        {"type": "paragraph", "text": "Gehen Sie an einen Ort, an dem nichts ist, womit Sie sich verletzen könnten. Oder bitten Sie jemanden, solche Dinge wegzubringen. Trinken Sie keinen Alkohol und nehmen Sie keine Drogen. Beides kann es schwerer machen, sicher zu bleiben."},
+        {"type": "heading", "text": "Bleiben Sie nicht allein"},
+        {"type": "paragraph", "text": "Sagen Sie es einem Menschen, dem Sie vertrauen. Bleiben Sie in seiner Nähe oder mit ihm am Telefon. Sie können sagen: „Ich habe Suizidgedanken. Bitte bleib bei mir.“ Wenn diese Person nicht helfen kann, fragen Sie jemand anderen."},
+        {"type": "planSection", "section": "contacts"},
+        {"type": "heading", "text": "Folgen Sie Ihrem Sicherheitsplan"},
+        {"type": "paragraph", "text": "Beginnen Sie oben und gehen Sie Schritt für Schritt weiter. Tun Sie etwas, das Ihnen schon einmal geholfen hat. Schauen Sie sich Ihre Gründe zu leben an. Gehen Sie dorthin, wo andere Menschen sind. Wenn das nicht reicht, öffnen Sie „Soforthilfe“."},
+        {"type": "planSection", "section": "coping"},
+        {"type": "planSection", "section": "reasonsToLive"},
+        {"type": "heading", "text": "Tun Sie das Gegenteil"},
+        {"type": "paragraph", "text": "Wenn es Ihnen schlecht geht, drängt es Sie manchmal zu Dingen, die alles schlimmer machen. Wenn Sie allein sein wollen, setzen Sie sich in die Nähe anderer Menschen. Wenn Sie im Bett bleiben wollen, stehen Sie für fünf Minuten auf."},
+        {"type": "heading", "text": "Lösen Sie ein kleines Problem"},
+        {"type": "paragraph", "text": "Schreiben Sie auf, was Sie belastet. Suchen Sie sich das kleinste Problem aus und bitten Sie jemanden, Ihnen dabei zu helfen. Die anderen können warten, bis Sie wieder klarer denken können."}
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Nach der Krise",
+      "headline": "Wie es nach einer Krise weitergeht",
+      "blocks": [
+        {"type": "paragraph", "text": "Es braucht Zeit, bis es besser wird, und schwere Tage können wiederkommen. Das heißt nicht, dass Sie versagt haben. Wenn die Gedanken zurückkommen, nutzen Sie Ihren Sicherheitsplan oder öffnen Sie „Soforthilfe“."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Holen Sie sich fachliche Hilfe"},
+        {"type": "paragraph", "text": "In einer Arztpraxis, einer Psychotherapie oder einer psychiatrischen Praxis bekommen Sie Hilfe. Suizidgedanken hängen oft mit einer Depression, anderen Erkrankungen oder schweren Erlebnissen zusammen. Therapie und Medikamente helfen vielen Menschen. In einer Selbsthilfegruppe treffen Sie andere, die Sie verstehen."},
+        {"type": "paragraph", "text": "Wenn es Ihnen schlechter geht, nachdem Sie mit einem Antidepressivum begonnen haben oder es umgestellt wurde, sagen Sie das sofort in Ihrer Arztpraxis. Setzen Sie es nicht selbst ab."},
+        {"type": "heading", "text": "Halten Sie den Tag einfach"},
+        {"type": "paragraph", "text": "Stehen Sie jeden Tag etwa zur gleichen Zeit auf und gehen Sie etwa zur gleichen Zeit schlafen. Nehmen Sie sich ein paar kleine Dinge vor, zum Beispiel eine Mahlzeit, eine Dusche oder einen Spaziergang."},
+        {"type": "heading", "text": "Sorgen Sie für sich"},
+        {"type": "bullets", "items": [
+          "Nehmen Sie sich genug Zeit zum Schlafen.",
+          "Essen Sie zu festen Zeiten.",
+          "Bewegen Sie sich, auch wenn es nur ein paar Minuten sind.",
+          "Gehen Sie jeden Tag ans Tageslicht.",
+          "Bleiben Sie in Kontakt mit Menschen, die Ihnen guttun."
+        ]},
+        {"type": "heading", "text": "Kennen Sie Ihre Warnzeichen"},
+        {"type": "paragraph", "text": "Achten Sie darauf, welche Gedanken, Stimmungen, Menschen, Orte oder Situationen einer Krise vorausgehen, und schreiben Sie sie in Ihren Sicherheitsplan. Meiden Sie, was Sie meiden können. Überlegen Sie sich für alles andere, was Sie dann tun."},
+        {"type": "planSection", "section": "warningSigns"},
+        {"type": "heading", "text": "Seien Sie vorsichtig mit"},
+        {"type": "bullets", "items": [
+          "langem Alleinsein.",
+          "Alkohol und Drogen.",
+          "Dingen, nach denen es Ihnen meistens schlechter geht.",
+          "Gedanken an Suizid, die sich immer wieder im Kreis drehen. Sprechen Sie dann mit jemandem oder tun Sie etwas aus Ihrem Sicherheitsplan."
+        ]}
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Sicherheitsplan",
+      "headline": "So erstellen Sie einen Sicherheitsplan",
+      "blocks": [
+        {"type": "paragraph", "text": "Ein Sicherheitsplan ist eine kurze Liste von Schritten für Momente, in denen Sie Suizidgedanken haben. Beginnen Sie mit dem ersten Schritt und machen Sie weiter, bis Sie sich sicher fühlen. „Soforthilfe“ können Sie jederzeit öffnen."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "So fangen Sie an"},
+        {"type": "paragraph", "text": "Schreiben Sie Ihren Plan, wenn Sie ruhiger sind. Am besten machen Sie das zusammen mit jemandem aus Therapie, Arztpraxis oder einem Krisentelefon. Sie können auch allein anfangen und den Plan später jemandem zeigen. Studien haben gezeigt, dass ein Sicherheitsplan Menschen helfen kann, Suizidgedanken nicht nachzugeben."},
+        {"type": "heading", "text": "Was hineingehört"},
+        {"type": "numbered", "items": [
+          "Warnzeichen: Gedanken, Gefühle, Situationen oder Verhaltensweisen, an denen Sie merken, dass eine Krise beginnen könnte.",
+          "Was ich selbst tun kann: Dinge, die Sie allein tun können und die Ihnen helfen, den Gedanken nicht nachzugeben.",
+          "Gründe zu leben: die Menschen, Dinge und Hoffnungen, die Ihnen am wichtigsten sind.",
+          "Kontakte: Freunde, Familie und Fachleute, die Sie anrufen können.",
+          "Orte zur Ablenkung: sichere Orte, an denen andere Menschen sind.",
+          "Umgebung sicher machen: wie Sie Dinge fernhalten, mit denen Sie sich verletzen könnten, und wer Ihnen dabei hilft.",
+          "Sonstiges: alles andere, woran Sie sich erinnern möchten."
+        ]},
+        {"type": "heading", "text": "Damit der Plan Ihnen hilft"},
+        {"type": "bullets", "items": [
+          "Schreiben Sie mit Ihren eigenen Worten.",
+          "Wählen Sie Schritte, die Sie auch an einem schlechten Tag wirklich schaffen.",
+          "Ändern Sie den Plan, wenn etwas nicht mehr hilft.",
+          "Sagen Sie einem Menschen, dem Sie vertrauen, dass Sie einen Sicherheitsplan haben."
+        ]},
+        {"type": "note", "text": "Nutzen Sie Ihren Sicherheitsplan, wenn möglich, zusammen mit fachlicher Hilfe. Er ersetzt diese Hilfe nicht."}
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Suizidprävention",
+      "headline": "Jemandem helfen, der an Suizid denkt",
+      "blocks": [
+        {"type": "paragraph", "text": "Menschen, die an Suizid denken, wollen oft nicht sterben. Sie wollen, dass der Schmerz aufhört. Sie können helfen, indem Sie nachfragen, zuhören und in Kontakt bleiben."},
+        {"type": "heading", "text": "Wenn die Person jetzt in Gefahr ist"},
+        {"type": "bullets", "items": [
+          "Rufen Sie den Notruf an oder gehen Sie mit der Person in eine Notaufnahme.",
+          "Bleiben Sie bei ihr oder finden Sie jemanden, der bei ihr bleiben kann.",
+          "Bringen Sie Dinge weg, mit denen sie sich verletzen könnte, wenn das für Sie ohne Gefahr möglich ist."
+        ]},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Warnzeichen"},
+        {"type": "paragraph", "text": "Nehmen Sie jedes Zeichen ernst, besonders wenn es neu ist oder stärker wird."},
+        {"type": "bullets", "items": [
+          "Die Person spricht davon, sterben zu wollen, oder sucht nach Wegen dafür.",
+          "Sie fühlt sich hoffnungslos, gefangen, als Last für andere oder hat unerträgliche Schmerzen, körperlich oder seelisch.",
+          "Sie zieht sich von anderen zurück oder verliert das Interesse an Dingen, die ihr wichtig sind.",
+          "Sie trinkt mehr Alkohol oder nimmt mehr Drogen.",
+          "Stimmung, Schlaf oder Essverhalten ändern sich stark.",
+          "Sie hat starke Angst oder Wut oder bringt sich in Gefahr.",
+          "Sie verabschiedet sich oder verschenkt Dinge, die ihr wichtig sind.",
+          "Sie ist nach einer sehr schweren Zeit plötzlich ruhig."
+        ]},
+        {"type": "heading", "text": "Fragen Sie direkt"},
+        {"type": "paragraph", "text": "Sie können fragen: „Denkst du an Suizid?“ Studien zeigen, dass diese Frage Suizidgedanken nicht verstärkt."},
+        {"type": "paragraph", "text": "Wenn die Antwort Ja ist, fragen Sie, ob es einen Plan oder einen Zeitpunkt gibt oder ob die Person schon hat, was sie dafür verwenden würde. Trifft etwas davon zu, holen Sie sofort Hilfe. Wenn nicht, braucht die Person trotzdem bald Unterstützung."},
+        {"type": "heading", "text": "Hören Sie zu"},
+        {"type": "bullets", "items": [
+          "Bleiben Sie ruhig und lassen Sie die Person erzählen, wie es ihr geht.",
+          "Sagen Sie ihr, dass sie Ihnen wichtig ist und dass es Hilfe gibt.",
+          "Urteilen Sie nicht, streiten Sie nicht und fordern Sie sie nie heraus, es zu tun.",
+          "Versprechen Sie nicht, es geheim zu halten."
+        ]},
+        {"type": "heading", "text": "Helfen Sie ihr, sicher zu bleiben"},
+        {"type": "bullets", "items": [
+          "Bieten Sie an, Dinge aufzubewahren oder wegzuschließen, mit denen sie sich verletzen könnte.",
+          "Helfen Sie ihr, ärztliche oder therapeutische Hilfe zu finden. Bieten Sie an, mitzugehen.",
+          "Rufen Sie ein Krisentelefon an und lassen Sie sich beraten. Das geht auch, wenn Sie selbst nicht in einer Krise sind.",
+          "Fragen Sie immer wieder, wie es ihr geht, auch nach der Krise."
+        ]},
+        {"type": "heading", "text": "Wenn die Person ein Antidepressivum nimmt"},
+        {"type": "paragraph", "text": "Antidepressiva helfen vielen Menschen. Bei manchen, vor allem unter 25 Jahren, können Suizidgedanken aber in den ersten Wochen oder bei einer neuen Dosis stärker werden. Achten Sie genau darauf und melden Sie jede Veränderung der Arztpraxis. Die Person sollte das Medikament nicht selbst absetzen."},
+        {"type": "heading", "text": "Sorgen Sie auch für sich"},
+        {"type": "paragraph", "text": "Für jemanden da zu sein, kann schwer sein. Ruhen Sie sich aus und sprechen Sie mit jemandem darüber, wie es Ihnen geht. Sie können helfen, aber Sie haben nicht in der Hand, was ein anderer Mensch tut."}
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Umgebung sicher machen",
+      "headline": "Die eigene Umgebung sicher machen",
+      "blocks": [
+        {"type": "paragraph", "text": "Der stärkste Drang geht oft vorbei. Wenn gefährliche Dinge weit weg sind, gewinnen Sie Zeit, bis der Drang nachlässt. Wenn Sie sich dort, wo Sie sind, nicht sicher fühlen, gehen Sie zu einem anderen Menschen oder öffnen Sie „Soforthilfe“."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Bitten Sie jemanden um Hilfe"},
+        {"type": "paragraph", "text": "Bitten Sie einen Menschen, dem Sie vertrauen, Dinge wegzubringen oder einzuschließen. Wenn Sie an eine bestimmte Art gedacht haben, sich zu verletzen, sagen Sie es ihm. Dann ist klar, was zuerst weg muss. Sie können fragen: „Kannst du ein paar Sachen für mich aufbewahren, bis ich mich sicherer fühle?“"},
+        {"type": "heading", "text": "Was weg sollte"},
+        {"type": "bullets", "items": [
+          "Medikamente: Haben Sie nur wenig zu Hause. Jemand, dem Sie vertrauen, kann den Rest aufbewahren und Ihnen geben, was verschrieben ist. Setzen Sie keine Medikamente ab, die Sie brauchen. In der Apotheke hilft man Ihnen mit kleineren Mengen und mit Medikamenten, die Sie nicht mehr brauchen.",
+          "Schusswaffen: Am sichersten ist es, wenn sie nicht bei Ihnen zu Hause sind, sondern an einem erlaubten und gesicherten Ort. Wenn das nicht geht, sollte jemand anderes sie einschließen und den Schlüssel behalten.",
+          "Alkohol und Drogen: Haben Sie so wenig wie möglich zu Hause, am besten gar nichts.",
+          "Scharfe Gegenstände: Bitten Sie jemanden, sie aufzubewahren oder wegzuschließen.",
+          "Alles andere, woran Sie dabei gedacht haben."
+        ]},
+        {"type": "heading", "text": "Meiden Sie unsichere Orte"},
+        {"type": "paragraph", "text": "Wenn es einen Ort gibt, an dem Sie sich etwas antun könnten, meiden Sie ihn vorerst oder gehen Sie nur in Begleitung hin."},
+        {"type": "heading", "text": "Schreiben Sie es in Ihren Sicherheitsplan"},
+        {"type": "paragraph", "text": "Schreiben Sie unter „Plan“ im Abschnitt „Umgebung sicher machen“ auf, was Sie wegbringen und wer Ihnen hilft. Holen Sie die Dinge erst zurück, wenn Sie sich seit einiger Zeit sicher fühlen. Entscheiden Sie das gemeinsam mit der Person, die Ihnen hilft."},
+        {"type": "planSection", "section": "environment"}
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Links",
+      "headline": "Weitere Hilfe",
+      "blocks": [
+        {"type": "paragraph", "text": "Wenn Sie jetzt mit jemandem sprechen möchten, öffnen Sie „Soforthilfe“."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Hilfsangebote weltweit"},
+        {"type": "link", "text": "Find A Helpline: Hilfsangebote nach Land suchen (viele Sprachen)", "url": "https://findahelpline.com/"},
+        {"type": "heading", "text": "Für Sie"},
+        {"type": "link", "text": "Weltgesundheitsorganisation: Bilderratgeber zum Umgang mit Stress, mit Hörübungen (viele Sprachen)", "url": "https://www.who.int/publications/i/item/9789240003927"},
+        {"type": "link", "text": "Now Matters Now: Übungen für sehr schwere Momente (auf Englisch)", "url": "https://nowmattersnow.org/learn-skills/"},
+        {"type": "link", "text": "HelpGuide: mit Suizidgedanken umgehen (auf Englisch)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"},
+        {"type": "heading", "text": "Wenn Sie jemandem helfen möchten"},
+        {"type": "link", "text": "HelpGuide: wie Sie helfen und mit jemandem sprechen können (auf Englisch)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"},
+        {"type": "link", "text": "International Association for Suicide Prevention: Hilfe in einer Krise (auf Englisch)", "url": "https://www.iasp.info/suicidalthoughts/"},
+        {"type": "note", "text": "Diese Websites gehören anderen Organisationen, und manche zeigen Werbung. Telefonnummern dort können für ein anderes Land gelten. Nummern für Ihr Land finden Sie unter „Soforthilfe“."}
+      ]
+    }
+  ]
+}

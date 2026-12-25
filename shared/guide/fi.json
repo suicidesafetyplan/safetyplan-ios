@@ -1,0 +1,477 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Yleistä",
+      "headline": "Et ole yksin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Jos ajattelet itsemurhaa, voit saada apua heti. Kriisiapu-välilehdeltä näet, keneen voit ottaa yhteyttä."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Muutkin ovat kokeneet tällaista"
+        },
+        {
+          "type": "paragraph",
+          "text": "17 maan tutkimuksessa noin 9 aikuista 100:sta oli jossain elämänsä vaiheessa ajatellut vakavasti itsemurhaa. Tällaiset ajatukset eivät tarkoita, että olisit heikko, eivätkä ne ole sinun syytäsi."
+        },
+        {
+          "type": "heading",
+          "text": "Mistä ajatukset johtuvat"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nämä ajatukset tulevat usein silloin, kun paha olo tuntuu suuremmalta kuin omat voimat ja keinot selvitä siitä. Kun olo on hyvin tuskainen, muita vaihtoehtoja voi myös olla vaikea nähdä."
+        },
+        {
+          "type": "heading",
+          "text": "Olo voi helpottaa"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pahimmat hetket menevät usein ohi minuuteissa tai tunneissa. Niiden taustalla oleva paha olo voi kestää pidempään, mutta aika ja tuki voivat helpottaa sitä. Monilla on ollut yhtä paha olo, ja myöhemmin he ovat voineet paremmin."
+        },
+        {
+          "type": "heading",
+          "text": "Miten tämä sovellus voi auttaa"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Suunnitelma: omat askeleesi siihen hetkeen, kun ajatukset tulevat.",
+            "Opas: lyhyitä sivuja selviytymisestä, toipumisesta ja toisen auttamisesta.",
+            "Kriisiapu: ihmisiä, joihin voit ottaa yhteyttä heti."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Tämä sovellus ei korvaa lääkärin, terapeutin tai muun ammattilaisen antamaa hoitoa."
+        }
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Selviytyminen",
+      "headline": "Miten selvitä itsemurha-ajatusten kanssa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Kokeile yhtä asiaa tältä sivulta. Kaikkea ei tarvitse tehdä. Jos saattaisit toimia näiden ajatusten mukaan, hae apua nyt."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Anna ajan kulua"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lupaa itsellesi, että et toimi näiden ajatusten mukaan seuraavien 24 tunnin aikana. Jos se tuntuu liian pitkältä, aloita kymmenestä minuutista. Lupaa sitten uudelleen. Ajatus ei ole teko, eikä sinun tarvitse päättää mitään tänään."
+        },
+        {
+          "type": "heading",
+          "text": "Siirry pois vaaran luota"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mene paikkaan, jossa ei ole asioita, joilla voisit vahingoittaa itseäsi, tai pyydä jotakuta viemään ne pois. Älä käytä alkoholia tai muita päihteitä. Ne voivat tehdä turvassa pysymisestä vaikeampaa."
+        },
+        {
+          "type": "heading",
+          "text": "Ole jonkun seurassa"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kerro asiasta jollekulle, johon luotat, ja pysy hänen lähellään tai puhelimessa hänen kanssaan. Voit sanoa: ”Minulla on itsemurha-ajatuksia. Pysythän kanssani.” Jos yksi ihminen ei voi auttaa, kokeile toista."
+        },
+        {
+          "type": "planSection",
+          "section": "contacts"
+        },
+        {
+          "type": "heading",
+          "text": "Seuraa turvasuunnitelmaasi"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aloita ylhäältä ja etene alaspäin. Tee jotain, mikä on auttanut ennenkin. Katso, mitä olet kirjoittanut kohtaan Syitä elää. Mene paikkaan, jossa on ihmisiä. Jos tämä ei riitä, avaa Kriisiapu."
+        },
+        {
+          "type": "planSection",
+          "section": "coping"
+        },
+        {
+          "type": "planSection",
+          "section": "reasonsToLive"
+        },
+        {
+          "type": "heading",
+          "text": "Tee päinvastoin"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kun mieli on maassa, voi tehdä mieli asioita, jotka pahentavat oloa. Jos haluat olla yksin, istu muiden ihmisten lähellä. Jos haluat jäädä sänkyyn, nouse ylös viideksi minuutiksi."
+        },
+        {
+          "type": "heading",
+          "text": "Ratkaise yksi pieni asia"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kirjoita ylös, mikä sinua painaa. Valitse pienin ongelma ja pyydä jotakuta auttamaan sen kanssa. Suuremmat voivat odottaa, kunnes ajatus kulkee selkeämmin."
+        }
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Toipuminen",
+      "headline": "Toipuminen kriisin jälkeen",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Toipuminen vie aikaa, ja vaikeita päiviä voi tulla uudelleen. Se ei tarkoita, että olisit epäonnistunut. Jos ajatukset palaavat, käytä turvasuunnitelmaasi tai avaa Kriisiapu."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Hae tukea ammattilaiselta"
+        },
+        {
+          "type": "paragraph",
+          "text": "Lääkäri, terapeutti tai psykiatri voi auttaa. Itsemurha-ajatukset liittyvät usein masennukseen, muihin sairauksiin tai raskaisiin elämäntapahtumiin. Terapia ja lääkkeet auttavat monia. Vertaistukiryhmässä voit tavata ihmisiä, jotka ymmärtävät."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jos olosi pahenee, kun aloitat masennuslääkkeen tai kun lääke tai sen annos muuttuu, kerro siitä heti lääkärillesi. Älä lopeta lääkettä omin päin."
+        },
+        {
+          "type": "heading",
+          "text": "Pidä kiinni yksinkertaisesta rytmistä"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nouse ylös ja mene nukkumaan suunnilleen samaan aikaan joka päivä. Suunnittele päivään muutama pieni asia, kuten ateria, suihku tai kävely."
+        },
+        {
+          "type": "heading",
+          "text": "Pidä huolta itsestäsi"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Anna itsellesi riittävästi aikaa nukkua.",
+            "Syö säännöllisesti.",
+            "Liiku, vaikka vain muutama minuutti.",
+            "Vietä aikaa päivänvalossa.",
+            "Pidä yhteyttä ihmisiin, jotka tukevat sinua."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Tunne varoitusmerkkisi"
+        },
+        {
+          "type": "paragraph",
+          "text": "Huomaa ajatukset, mielialat, ihmiset, paikat ja tilanteet, jotka edeltävät kriisiä, ja kirjoita ne turvasuunnitelmaasi. Vältä niitä, joita voit. Päätä muiden kohdalla etukäteen, mitä teet."
+        },
+        {
+          "type": "planSection",
+          "section": "warningSigns"
+        },
+        {
+          "type": "heading",
+          "text": "Ole varovainen näiden kanssa"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Pitkään yksin oleminen.",
+            "Alkoholi ja muut päihteet.",
+            "Asiat, jotka yleensä pahentavat oloasi.",
+            "Itsemurhan ajatteleminen yhä uudelleen. Jos niin käy, puhu jonkun kanssa tai tee jotain turvasuunnitelmastasi."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Turvasuunnitelma",
+      "headline": "Miten turvasuunnitelma tehdään",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Turvasuunnitelma on lyhyt lista askeleista niitä hetkiä varten, kun sinulla on itsemurha-ajatuksia. Aloita ensimmäisestä ja jatka, kunnes olosi on turvallinen. Voit avata Kriisiapu-välilehden milloin tahansa."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Miten alkuun"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kirjoita suunnitelma silloin, kun olosi on rauhallisempi. Tee se mahdollisuuksien mukaan terapeutin, lääkärin tai kriisipuhelimen päivystäjän kanssa. Voit myös aloittaa yksin ja näyttää suunnitelman jollekulle myöhemmin. Tutkimusten mukaan turvasuunnitelma voi auttaa ihmisiä olemaan toimimatta itsemurha-ajatusten mukaan."
+        },
+        {
+          "type": "heading",
+          "text": "Mitä kirjoittaa"
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Varoitusmerkit: ajatuksia, tunteita, tilanteita tai tekoja, joista huomaat, että kriisi voi olla alkamassa.",
+            "Selviytymiskeinot: asioita, joita voit tehdä itse ja jotka auttavat sinua olemaan toimimatta ajatusten mukaan.",
+            "Syitä elää: ihmiset, asiat ja toiveet, jotka ovat sinulle tärkeimpiä.",
+            "Yhteyshenkilöt: ystäviä, läheisiä ja ammattilaisia, joille voit soittaa.",
+            "Paikat, joissa saa muuta ajateltavaa: turvallisia paikkoja, joissa on muita ihmisiä.",
+            "Turvallisempi ympäristö: miten pidät poissa ulottuviltasi asiat, joilla voisit vahingoittaa itseäsi, ja kuka auttaa siinä.",
+            "Muuta: kaikki muu, minkä haluat muistaa."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Pidä suunnitelma toimivana"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Käytä omia sanojasi.",
+            "Valitse askelia, joihin todella pystyt huonona päivänä.",
+            "Muuta suunnitelmaa, kun jokin ei enää auta.",
+            "Kerro jollekulle, johon luotat, että sinulla on turvasuunnitelma."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Jos voit, käytä turvasuunnitelmaa yhdessä ammattilaisen antaman hoidon kanssa. Se ei korvaa hoitoa."
+        }
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Itsemurhien ehkäisy",
+      "headline": "Kun joku toinen ajattelee itsemurhaa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Itsemurhaa ajatteleva ihminen haluaa usein, että paha olo loppuu, ei kuolla. Voit auttaa kysymällä, kuuntelemalla ja pitämällä yhteyttä."
+        },
+        {
+          "type": "heading",
+          "text": "Jos hän on vaarassa nyt"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Soita hätänumeroon tai mene hänen kanssaan päivystykseen.",
+            "Pysy hänen luonaan tai etsi joku, joka voi jäädä.",
+            "Vie pois asiat, joilla hän voisi vahingoittaa itseään, jos voit tehdä sen turvallisesti."
+          ]
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Varoitusmerkkejä"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ota jokainen merkki vakavasti, varsinkin jos se on uusi tai voimistuu."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Hän puhuu haluavansa kuolla tai etsii siihen keinoja.",
+            "Hän tuntee toivottomuutta tai sietämätöntä tuskaa, on kuin umpikujassa tai kokee olevansa taakka muille.",
+            "Hän vetäytyy muista tai menettää kiinnostuksensa itselleen tärkeisiin asioihin.",
+            "Hän käyttää enemmän alkoholia tai muita päihteitä.",
+            "Mieliala, uni tai syöminen muuttuu paljon.",
+            "Hän on hyvin ahdistunut tai vihainen tai ottaa vaarallisia riskejä.",
+            "Hän jättää hyvästejä tai antaa pois tärkeitä tavaroita.",
+            "Hän on yhtäkkiä tyyni hyvin raskaan jakson jälkeen."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Kysy suoraan"
+        },
+        {
+          "type": "paragraph",
+          "text": "Voit kysyä: ”Onko sinulla itsemurha-ajatuksia?” Tutkimusten mukaan kysyminen ei pahenna itsemurha-ajatuksia."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jos hän vastaa kyllä, kysy, onko hänellä suunnitelma, ajankohta tai välineet, joita hän käyttäisi. Jos hänellä on yksikin näistä, hae apua heti. Jos ei ole, hän tarvitsee silti tukea pian."
+        },
+        {
+          "type": "heading",
+          "text": "Kuuntele"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Pysy rauhallisena ja anna hänen puhua siitä, miltä hänestä tuntuu.",
+            "Kerro, että välität ja että apua on saatavilla.",
+            "Älä tuomitse, väittele tai yllytä.",
+            "Älä lupaa pitää asiaa salassa."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Auta häntä pysymään turvassa"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Tarjoudu säilyttämään asiat, joilla hän voisi vahingoittaa itseään, tai laittamaan ne lukkojen taakse.",
+            "Auta häntä löytämään lääkäri tai terapeutti. Tarjoudu lähtemään mukaan.",
+            "Soita auttavaan puhelimeen ja kysy neuvoa. Voit soittaa, vaikka et itse olisi kriisissä.",
+            "Kysy vointia säännöllisesti, myös kriisin jälkeen."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Jos hän käyttää masennuslääkettä"
+        },
+        {
+          "type": "paragraph",
+          "text": "Masennuslääkkeet auttavat monia. Joillakin, useimmiten alle 25-vuotiailla, itsemurha-ajatukset voivat kuitenkin lisääntyä ensimmäisten viikkojen aikana tai annoksen muuttuessa. Seuraa hänen vointiaan tarkasti ja kerro muutoksista hänen lääkärilleen. Lääkettä ei pidä lopettaa omin päin."
+        },
+        {
+          "type": "heading",
+          "text": "Pidä huolta itsestäsi"
+        },
+        {
+          "type": "paragraph",
+          "text": "Toisen tukeminen voi olla raskasta. Lepää ja puhu jonkun kanssa omista tunteistasi. Voit auttaa, mutta et voi hallita sitä, mitä toinen ihminen tekee."
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Turvallisempi ympäristö",
+      "headline": "Miten teet ympäristöstäsi turvallisemman",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Voimakkaimmat yllykkeet menevät usein ohi. Kun vaaralliset asiat ovat kaukana, saat aikaa odottaa, että yllyke menee ohi. Jos olosi ei ole turvallinen siellä, missä olet, mene toisen ihmisen luo tai avaa Kriisiapu."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Pyydä joku avuksi"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pyydä jotakuta, johon luotat, viemään asioita pois tai laittamaan ne lukkojen taakse. Jos olet ajatellut jotakin tapaa vahingoittaa itseäsi, kerro siitä, jotta hän tietää, mitä siirtää ensin. Voit sanoa: ”Voisitko säilyttää joitakin tavaroitani, kunnes oloni on turvallisempi?”"
+        },
+        {
+          "type": "heading",
+          "text": "Mitä siirtää pois"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Lääkkeet: pidä kotona vain vähän lääkkeitä. Joku, johon luotat, voi säilyttää loput ja antaa sinulle sen, mitä on määrätty. Älä lopeta lääkettä, jota tarvitset. Apteekista saat neuvoja pienempiin pakkauksiin ja siihen, mitä tehdä lääkkeille, joita et enää käytä.",
+            "Ampuma-aseet: turvallisinta on säilyttää ne muualla kuin kotonasi, laillisessa ja lukitussa paikassa. Jos se ei ole mahdollista, jonkun muun pitäisi laittaa ne lukkojen taakse ja säilyttää avain.",
+            "Alkoholi ja muut päihteet: pidä kotona mahdollisimman vähän tai ei lainkaan.",
+            "Terävät esineet: pyydä jotakuta säilyttämään ne tai laittamaan ne lukkojen taakse.",
+            "Kaikki muu, mitä olet ajatellut käyttää."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Pysy poissa vaarallisista paikoista"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jos on paikka, jossa saattaisit vahingoittaa itseäsi, vältä sitä toistaiseksi tai mene sinne vain jonkun kanssa."
+        },
+        {
+          "type": "heading",
+          "text": "Kirjoita se turvasuunnitelmaasi"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kirjoita Suunnitelma-välilehdelle kohtaan Turvallisempi ympäristö, mitä siirrät pois ja kuka auttaa. Älä ota asioita takaisin, ennen kuin olosi on ollut turvallinen jonkin aikaa. Päätä siitä yhdessä sinua auttavan ihmisen kanssa."
+        },
+        {
+          "type": "planSection",
+          "section": "environment"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Lisätietoa",
+      "headline": "Lisää apua",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Jos haluat puhua jonkun kanssa nyt, avaa Kriisiapu."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Auttavia puhelimia eri maissa"
+        },
+        {
+          "type": "link",
+          "text": "Find A Helpline: haku maittain (monilla kielillä)",
+          "url": "https://findahelpline.com/"
+        },
+        {
+          "type": "heading",
+          "text": "Sinulle"
+        },
+        {
+          "type": "link",
+          "text": "Maailman terveysjärjestö WHO: kuvitettu opas stressin kanssa selviytymiseen ja ääniharjoituksia (monilla kielillä)",
+          "url": "https://www.who.int/publications/i/item/9789240003927"
+        },
+        {
+          "type": "link",
+          "text": "Now Matters Now: taitoja kaikkein vaikeimpiin hetkiin (englanniksi)",
+          "url": "https://nowmattersnow.org/learn-skills/"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: miten selvitä itsemurha-ajatusten kanssa (englanniksi)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"
+        },
+        {
+          "type": "heading",
+          "text": "Kun haluat auttaa toista"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: miten auttaa ja miten puhua (englanniksi)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"
+        },
+        {
+          "type": "link",
+          "text": "International Association for Suicide Prevention: tukea kriisiin (englanniksi)",
+          "url": "https://www.iasp.info/suicidalthoughts/"
+        },
+        {
+          "type": "note",
+          "text": "Näitä sivustoja ylläpitävät muut järjestöt, ja joillakin niistä on mainoksia. Sivustojen puhelinnumerot voivat olla toisen maan numeroita. Oman maasi numerot löydät Kriisiapu-välilehdeltä."
+        }
+      ]
+    }
+  ]
+}

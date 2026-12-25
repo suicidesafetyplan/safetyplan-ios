@@ -1,0 +1,477 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Pārskats",
+      "headline": "Tu neesi vienatnē",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ja tu domā par pašnāvību, palīdzību vari saņemt tūlīt. Cilnē Palīdzība redzēsi, ar ko vari sazināties."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Arī citi ir tā jutušies"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pētījumā, kas aptvēra 17 valstis, aptuveni 9 no 100 pieaugušajiem kādā dzīves brīdī bija nopietni domājuši par pašnāvību. Šādas domas nenozīmē, ka tev trūkst spēka, un tā nav tava vaina."
+        },
+        {
+          "type": "heading",
+          "text": "Kāpēc tā notiek"
+        },
+        {
+          "type": "paragraph",
+          "text": "Šīs domas bieži nāk tad, kad sāpes šķiet lielākas par spēju ar tām tikt galā. Stipras sāpes var arī traucēt saskatīt citas iespējas."
+        },
+        {
+          "type": "heading",
+          "text": "Var kļūt labāk"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pats smagākais brīdis bieži pāriet dažu minūšu vai stundu laikā. Sāpes, kas ir aiz tā, var ilgt vairāk, taču ar laiku un atbalstu tās var mazināties. Daudziem cilvēkiem ir bijis tikpat smagi, un vēlāk viņi ir jutušies labāk."
+        },
+        {
+          "type": "heading",
+          "text": "Kā šī lietotne var palīdzēt"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Plāns: tavi soļi brīžiem, kad nāk šīs domas.",
+            "Ceļvedis: īsas lapas par to, kā tikt galā, atgūties un palīdzēt citam.",
+            "Palīdzība: cilvēki, ar kuriem vari sazināties tūlīt."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Šī lietotne neaizstāj ārsta, psihoterapeita vai cita speciālista palīdzību."
+        }
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Kā tikt galā",
+      "headline": "Kā tikt galā ar domām par pašnāvību",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pamēģini vienu lietu no šīs lapas. Nav jādara viss. Ja ir iespējams, ka rīkosies pēc šīm domām, meklē palīdzību tūlīt."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Dod sev laiku"
+        },
+        {
+          "type": "paragraph",
+          "text": "Apsoli sev, ka nerīkosies pēc šīm domām nākamās 24 stundas. Ja tas šķiet pārāk ilgi, sāc ar desmit minūtēm. Tad apsoli vēlreiz. Doma nav rīcība, un tev šodien nekas nav jāizlemj."
+        },
+        {
+          "type": "heading",
+          "text": "Ej prom no briesmām"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dodies kaut kur, kur nav lietu, ar kurām tu varētu nodarīt sev pāri, vai palūdz kādam tās aizvākt. Nelieto alkoholu un narkotikas. To ietekmē var būt grūtāk sevi pasargāt."
+        },
+        {
+          "type": "heading",
+          "text": "Esi kopā ar kādu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pastāsti kādam, kam uzticies, un paliec viņa tuvumā vai runā ar viņu pa tālruni. Tu vari teikt: „Man ir domas par pašnāvību. Lūdzu, paliec ar mani.” Ja viens cilvēks nevar palīdzēt, meklē citu."
+        },
+        {
+          "type": "planSection",
+          "section": "contacts"
+        },
+        {
+          "type": "heading",
+          "text": "Seko savam drošības plānam"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sāc no augšas un ej uz leju. Dari kaut ko, kas ir palīdzējis agrāk. Izlasi savus iemeslus dzīvot. Dodies kaut kur, kur ir cilvēki. Ja ar to nepietiek, atver cilni Palīdzība."
+        },
+        {
+          "type": "planSection",
+          "section": "coping"
+        },
+        {
+          "type": "planSection",
+          "section": "reasonsToLive"
+        },
+        {
+          "type": "heading",
+          "text": "Dari pretējo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kad noskaņojums ir slikts, var gribēties darīt to, kas visu padara vēl smagāku. Ja gribas būt vienatnē, apsēdies cilvēku tuvumā. Ja gribas palikt gultā, piecelies uz piecām minūtēm."
+        },
+        {
+          "type": "heading",
+          "text": "Atrisini vienu mazu problēmu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pieraksti, kas tevi nomāc. Izvēlies vismazāko problēmu un palūdz kādam ar to palīdzēt. Lielākās var pagaidīt, līdz varēsi domāt skaidrāk."
+        }
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Atgūšanās",
+      "headline": "Atgūšanās pēc krīzes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Lai kļūtu labāk, vajag laiku, un smagas dienas var atgriezties. Tas nenozīmē, ka tev kaut kas nav izdevies. Ja domas atgriežas, izmanto savu drošības plānu vai atver cilni Palīdzība."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Meklē speciālista atbalstu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Palīdzēt var ārsts, psihoterapeits vai psihiatrs. Domas par pašnāvību bieži ir saistītas ar depresiju, citām slimībām vai smagiem dzīves notikumiem. Terapija un zāles palīdz daudziem cilvēkiem. Atbalsta grupā var satikt cilvēkus, kuri saprot."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ja jūties sliktāk pēc tam, kad sāki lietot antidepresantu vai tika mainītas zāles vai to deva, uzreiz pasaki to savam ārstam. Nepārtrauc zāļu lietošanu bez ārsta ziņas."
+        },
+        {
+          "type": "heading",
+          "text": "Ievēro vienkāršu dienas ritmu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Katru dienu celies un ej gulēt aptuveni vienā laikā. Ieplāno dažas mazas lietas, piemēram, maltīti, dušu vai pastaigu."
+        },
+        {
+          "type": "heading",
+          "text": "Parūpējies par sevi"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Atvēli pietiekami daudz laika miegam.",
+            "Ēd regulāri.",
+            "Izkusties, kaut vai dažas minūtes.",
+            "Pabūdi dienas gaismā.",
+            "Uzturi saikni ar cilvēkiem, kuri tevi atbalsta."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Zini savas brīdinājuma pazīmes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pievērs uzmanību domām, noskaņojumam, cilvēkiem, vietām vai situācijām pirms krīzes un ieraksti tās savā drošības plānā. No kā vari izvairīties, no tā izvairies. Par pārējo izlem jau iepriekš, ko darīsi."
+        },
+        {
+          "type": "planSection",
+          "section": "warningSigns"
+        },
+        {
+          "type": "heading",
+          "text": "No kā piesargāties"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Ilgstoša vienatne.",
+            "Alkohols un narkotikas.",
+            "Lietas, pēc kurām tu parasti jūties sliktāk.",
+            "Atkārtotas domas par pašnāvību. Ja tā notiek, parunā ar kādu vai dari kaut ko no sava drošības plāna."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Drošības plāns",
+      "headline": "Kā izveidot drošības plānu",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Drošības plāns ir īss soļu saraksts brīžiem, kad ir domas par pašnāvību. Sāc ar pirmo soli un turpini, līdz jūties droši. Cilni Palīdzība vari atvērt jebkurā brīdī."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Kā sākt"
+        },
+        {
+          "type": "paragraph",
+          "text": "Raksti plānu tad, kad jūties mierīgāk. Ja vari, veido to kopā ar psihoterapeitu, ārstu vai atbalsta tālruņa konsultantu. Vari arī sākt saviem spēkiem un vēlāk kādam to parādīt. Pētījumos ir atklāts, ka drošības plāns var palīdzēt cilvēkiem nerīkoties pēc domām par pašnāvību."
+        },
+        {
+          "type": "heading",
+          "text": "Ko rakstīt"
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Brīdinājuma pazīmes: domas, sajūtas, situācijas vai rīcība, kas liecina, ka var sākties krīze.",
+            "Veidi, kā tikt galā: ko vari darīt saviem spēkiem, lai nerīkotos pēc šīm domām.",
+            "Iemesli dzīvot: cilvēki, lietas un cerības, kas tev ir vissvarīgākās.",
+            "Kontakti: draugi, tuvinieki un speciālisti, kuriem vari piezvanīt.",
+            "Vietas, kur novērst domas: drošas vietas, kur ir citi cilvēki.",
+            "Drošāka vide: kā turēsi tālāk no sevis lietas, ar kurām varētu nodarīt sev pāri, un kas tev palīdzēs.",
+            "Citas piezīmes: viss pārējais, ko gribi atcerēties."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Lai plāns palīdzētu"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Raksti saviem vārdiem.",
+            "Izvēlies soļus, kurus tiešām vari paveikt arī sliktā dienā.",
+            "Maini plānu, kad kaut kas vairs nepalīdz.",
+            "Pastāsti kādam, kam uzticies, ka tev ir drošības plāns."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Ja vari, izmanto drošības plānu kopā ar speciālista palīdzību. Tas neaizstāj šo palīdzību."
+        }
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Pašnāvību novēršana",
+      "headline": "Kā palīdzēt cilvēkam, kurš domā par pašnāvību",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cilvēki, kuri domā par pašnāvību, bieži vēlas, lai beidzas sāpes, nevis mirt. Tu vari palīdzēt, jautājot, klausoties un uzturot saikni."
+        },
+        {
+          "type": "heading",
+          "text": "Ja cilvēks tagad ir briesmās"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Zvani uz ārkārtas numuru vai dodies kopā ar viņu uz slimnīcas uzņemšanas nodaļu.",
+            "Paliec pie viņa vai atrodi kādu, kurš var palikt.",
+            "Aizvāc lietas, ar kurām viņš varētu nodarīt sev pāri, ja vari to izdarīt droši."
+          ]
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Brīdinājuma pazīmes"
+        },
+        {
+          "type": "paragraph",
+          "text": "Uztver nopietni katru pazīmi, īpaši tad, ja tā ir jauna vai kļūst stiprāka."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Runā par vēlēšanos mirt vai meklē veidus, kā to izdarīt.",
+            "Izjūt bezcerību, bezizeju vai neizturamas sāpes vai domā, ka ir citiem par nastu.",
+            "Izvairās no cilvēkiem vai zaudē interesi par to, kas agrāk bija svarīgs.",
+            "Vairāk lieto alkoholu vai narkotikas.",
+            "Ļoti mainās noskaņojums, miegs vai ēšana.",
+            "Izjūt stipru trauksmi vai dusmas vai bīstami riskē.",
+            "Atvadās vai atdod sev svarīgas lietas.",
+            "Pēkšņs miers pēc ļoti smaga laika."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Jautā tieši"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tu vari jautāt: „Vai tev ir domas par pašnāvību?” Pētījumi rāda, ka šāds jautājums domas par pašnāvību nepastiprina."
+        },
+        {
+          "type": "paragraph",
+          "text": "Ja atbilde ir „jā”, pajautā, vai ir plāns, laiks vai lietas, ko viņš izmantotu. Ja ir kaut viens no tā visa, meklē palīdzību nekavējoties. Ja nav, atbalsts tik un tā ir vajadzīgs drīz."
+        },
+        {
+          "type": "heading",
+          "text": "Klausies"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Saglabā mieru un ļauj cilvēkam izrunāt, ko viņš jūt.",
+            "Pasaki, ka tev viņš rūp un ka palīdzība ir pieejama.",
+            "Nenosodi, nestrīdies un nemudini rīkoties.",
+            "Nesoli to paturēt noslēpumā."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Palīdzi viņam būt drošībā"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Piedāvā paglabāt vai ieslēgt lietas, ar kurām viņš varētu nodarīt sev pāri.",
+            "Palīdzi atrast ārstu vai psihoterapeitu. Piedāvā doties līdzi.",
+            "Zvani uz atbalsta tālruni un lūdz padomu. To vari darīt arī tad, ja krīze nav tev.",
+            "Turpini jautāt, kā viņam klājas, arī pēc krīzes."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Ja cilvēks lieto antidepresantu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Antidepresanti palīdz daudziem cilvēkiem. Taču dažiem, galvenokārt jaunākiem par 25 gadiem, domas par pašnāvību pirmajās nedēļās vai pēc devas maiņas var pastiprināties. Uzmanīgi vēro un par jebkurām pārmaiņām pastāsti ārstam. Zāļu lietošanu nevajag pārtraukt bez ārsta ziņas."
+        },
+        {
+          "type": "heading",
+          "text": "Parūpējies par sevi"
+        },
+        {
+          "type": "paragraph",
+          "text": "Atbalstīt otru var būt grūti. Atpūties un parunā ar kādu par to, kā jūties. Tu vari palīdzēt, bet nevari noteikt, ko dara cits cilvēks."
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Drošāka vide",
+      "headline": "Kā padarīt savu vidi drošāku",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Visstiprākā vēlme bieži pāriet. Ja bīstamas lietas ir tālu, tev ir laiks sagaidīt, kad tā pāriet. Ja tur, kur esi, nejūties droši, dodies pie cita cilvēka vai atver cilni Palīdzība."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Palūdz kādam palīdzēt"
+        },
+        {
+          "type": "paragraph",
+          "text": "Palūdz kādam, kam uzticies, aizvākt vai ieslēgt šīs lietas. Ja tev ir bijušas domas par kādu veidu, kā nodarīt sev pāri, pastāsti par to, lai šis cilvēks zinātu, kas jāaizvāc vispirms. Tu vari teikt: „Vai vari paglabāt dažas manas lietas, līdz jutīšos drošāk?”"
+        },
+        {
+          "type": "heading",
+          "text": "Ko aizvākt"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Zāles: turi mājās tikai nedaudz. Kāds, kam uzticies, var glabāt pārējās un iedot tev to, kas ir parakstīts. Nepārtrauc lietot zāles, kas tev vajadzīgas. Aptiekā var palīdzēt ar mazāku zāļu daudzumu un ar zālēm, ko vairs nelieto.",
+            "Šaujamieroči: visdrošāk tos glabāt ārpus mājām, likumīgā un drošā vietā. Ja tas nav iespējams, kādam citam tie jāieslēdz un jāglabā atslēga.",
+            "Alkohols un narkotikas: turi mājās pēc iespējas mazāk vai nemaz.",
+            "Asi priekšmeti: palūdz kādam tos paglabāt vai ieslēgt.",
+            "Viss pārējais, ko tev ir ienācis prātā izmantot."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Izvairies no nedrošām vietām"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ja ir vieta, kur tu varētu nodarīt sev pāri, pagaidām no tās izvairies vai ej turp tikai kopā ar kādu."
+        },
+        {
+          "type": "heading",
+          "text": "Ieraksti to savā drošības plānā"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cilnē Plāns, sadaļā Drošāka vide, ieraksti, ko aizvāksi un kas palīdzēs. Neņem lietas atpakaļ, kamēr kādu laiku nejūties droši. Izlem to kopā ar cilvēku, kurš tev palīdz."
+        },
+        {
+          "type": "planSection",
+          "section": "environment"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Noderīgas saites",
+      "headline": "Vēl palīdzība",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Lai ar kādu parunātu tūlīt, atver cilni Palīdzība."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Atbalsta tālruņi visā pasaulē"
+        },
+        {
+          "type": "link",
+          "text": "Find A Helpline: meklēšana pa valstīm (daudzās valodās)",
+          "url": "https://findahelpline.com/"
+        },
+        {
+          "type": "heading",
+          "text": "Tev"
+        },
+        {
+          "type": "link",
+          "text": "Pasaules Veselības organizācija: ceļvedis attēlos, kā tikt galā ar stresu, ar audio vingrinājumiem (daudzās valodās)",
+          "url": "https://www.who.int/publications/i/item/9789240003927"
+        },
+        {
+          "type": "link",
+          "text": "Now Matters Now: prasmes ļoti grūtiem brīžiem (angļu valodā)",
+          "url": "https://nowmattersnow.org/learn-skills/"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: kā tikt galā ar domām par pašnāvību (angļu valodā)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"
+        },
+        {
+          "type": "heading",
+          "text": "Lai palīdzētu citam"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: kā palīdzēt un kā runāt (angļu valodā)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"
+        },
+        {
+          "type": "link",
+          "text": "International Association for Suicide Prevention: atbalsts krīzē (angļu valodā)",
+          "url": "https://www.iasp.info/suicidalthoughts/"
+        },
+        {
+          "type": "note",
+          "text": "Šīs vietnes uztur citas organizācijas, un dažās no tām ir reklāmas. Tur norādītie tālruņa numuri var būt citas valsts numuri. Savas valsts numurus meklē cilnē Palīdzība."
+        }
+      ]
+    }
+  ]
+}

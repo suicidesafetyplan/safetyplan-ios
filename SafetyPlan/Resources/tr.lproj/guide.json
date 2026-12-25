@@ -1,0 +1,202 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Genel Bakış",
+      "headline": "Yalnız değilsiniz",
+      "blocks": [
+        {"type": "paragraph", "text": "İntiharı düşünüyorsanız hemen yardım alabilirsiniz. “Acil Destek” sekmesi kimlere ulaşabileceğinizi gösterir."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Başka insanlar da böyle hissetti"},
+        {"type": "paragraph", "text": "17 ülkede yapılan bir araştırmaya göre, her 100 yetişkinden yaklaşık 9’u hayatının bir döneminde intiharı ciddi olarak düşünmüş. Bu düşüncelerin olması zayıf olduğunuz anlamına gelmez ve bu sizin suçunuz değil."},
+        {"type": "heading", "text": "Neden olur"},
+        {"type": "paragraph", "text": "Bu düşünceler çoğu zaman, acı başa çıkma gücünüzden büyük geldiğinde ortaya çıkar. Yoğun acı, başka seçenekleri görmeyi de zorlaştırabilir."},
+        {"type": "heading", "text": "Daha iyi olabilir"},
+        {"type": "paragraph", "text": "En yoğun anlar çoğu zaman dakikalar veya saatler içinde geçer. Altındaki acı daha uzun sürebilir, ama zamanla ve destekle hafifleyebilir. Birçok insan kendini bu kadar kötü hissetti ve sonra daha iyi oldu."},
+        {"type": "heading", "text": "Bu uygulama nasıl yardımcı olabilir"},
+        {"type": "bullets", "items": [
+          "Planım: bu düşünceler geldiğinde izleyeceğiniz, size ait adımlar.",
+          "Öneriler: başa çıkma, toparlanma ve başka birine yardım etme üzerine kısa sayfalar.",
+          "Acil Destek: hemen şimdi ulaşabileceğiniz kişiler."
+        ]},
+        {"type": "note", "text": "Bu uygulama doktorun, terapistin veya başka bir uzmanın yardımının yerini tutmaz."}
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Başa Çıkmak",
+      "headline": "İntihar düşünceleriyle başa çıkmak",
+      "blocks": [
+        {"type": "paragraph", "text": "Bu sayfadan tek bir şey deneyin. Hepsini yapmanız gerekmez. Bu düşünceleri eyleme dökme riskiniz varsa hemen yardım alın."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Kendinize zaman tanıyın"},
+        {"type": "paragraph", "text": "Önümüzdeki 24 saat boyunca bu düşünceleri eyleme dökmeyeceğinize dair kendinize söz verin. Bu çok uzun geliyorsa on dakikayla başlayın. Sonra yeniden söz verin. Bir düşünce eylem değildir ve bugün hiçbir şeye karar vermek zorunda değilsiniz."},
+        {"type": "heading", "text": "Tehlikeden uzaklaşın"},
+        {"type": "paragraph", "text": "Kendinize zarar vermek için kullanabileceğiniz şeylerin olmadığı bir yere gidin veya birinden onları almasını isteyin. Alkolden ve uyuşturucudan uzak durun. Bunlar güvende kalmanızı zorlaştırabilir."},
+        {"type": "heading", "text": "Birinin yanında olun"},
+        {"type": "paragraph", "text": "Güvendiğiniz birine anlatın ve onun yanında veya telefonda onunla kalın. Şöyle diyebilirsiniz: “İntihar düşüncelerim var. Lütfen yanımda kal.” Bir kişi yardım edemezse başka birine ulaşın."},
+        {"type": "planSection", "section": "contacts"},
+        {"type": "heading", "text": "Güvenlik planınızı izleyin"},
+        {"type": "paragraph", "text": "En baştan başlayıp aşağı doğru ilerleyin. Daha önce işe yaramış bir şeyi yapın. Yaşama nedenlerinize bakın. İnsanların olduğu bir yere gidin. Bu yetmezse “Acil Destek” sekmesini açın."},
+        {"type": "planSection", "section": "coping"},
+        {"type": "planSection", "section": "reasonsToLive"},
+        {"type": "heading", "text": "Tersini yapın"},
+        {"type": "paragraph", "text": "Kötü bir ruh hali sizi, durumu daha da kötüleştiren şeylere itebilir. Yalnız kalmak istiyorsanız insanların yakınında oturun. Yataktan çıkmak istemiyorsanız beş dakikalığına kalkın."},
+        {"type": "heading", "text": "Küçük bir sorunu çözün"},
+        {"type": "paragraph", "text": "Sizi neyin üzdüğünü yazın. En küçük sorunu seçin ve birinden bu konuda yardım isteyin. Daha büyükleri, siz daha rahat düşünebilene kadar bekleyebilir."}
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Toparlanmak",
+      "headline": "Bir krizden sonra toparlanmak",
+      "blocks": [
+        {"type": "paragraph", "text": "İyileşmek zaman alır ve zor günler geri gelebilir. Bu, başarısız olduğunuz anlamına gelmez. Düşünceler geri gelirse güvenlik planınızı kullanın veya “Acil Destek” sekmesini açın."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Bir uzmandan destek alın"},
+        {"type": "paragraph", "text": "Bir doktor, terapist veya psikiyatrist yardımcı olabilir. İntihar düşünceleri çoğu zaman depresyonla, başka rahatsızlıklarla veya hayattaki zor olaylarla ilişkilidir. Terapi ve ilaç birçok insana iyi gelir. Bir destek grubu sizi, yaşadıklarınızı anlayan insanlarla buluşturabilir."},
+        {"type": "paragraph", "text": "Bir antidepresana başladıktan veya onu değiştirdikten sonra kendinizi daha kötü hissederseniz hemen doktorunuza söyleyin. İlacı kendi başınıza bırakmayın."},
+        {"type": "heading", "text": "Basit bir düzen kurun"},
+        {"type": "paragraph", "text": "Her gün aşağı yukarı aynı saatte kalkın ve yatın. Yemek, duş veya yürüyüş gibi birkaç küçük şey planlayın."},
+        {"type": "heading", "text": "Kendinize iyi bakın"},
+        {"type": "bullets", "items": [
+          "Uykuya yeterince zaman ayırın.",
+          "Düzenli yemek yiyin.",
+          "Birkaç dakika bile olsa hareket edin.",
+          "Gün ışığında biraz zaman geçirin.",
+          "Size destek olan insanlarla bağınızı koruyun."
+        ]},
+        {"type": "heading", "text": "Uyarı işaretlerinizi tanıyın"},
+        {"type": "paragraph", "text": "Bir krizden önce gelen düşünceleri, ruh hallerini, kişileri, yerleri veya durumları fark edin ve güvenlik planınıza yazın. Uzak durabildiklerinizden uzak durun. Diğerleri için ne yapacağınıza karar verin."},
+        {"type": "planSection", "section": "warningSigns"},
+        {"type": "heading", "text": "Bunlara dikkat edin"},
+        {"type": "bullets", "items": [
+          "Uzun süre yalnız kalmak.",
+          "Alkol ve uyuşturucu.",
+          "Size genellikle kendinizi daha kötü hissettiren şeyler.",
+          "Tekrar tekrar intiharı düşünmek. Bu olursa biriyle konuşun veya güvenlik planınızdan bir şey yapın."
+        ]}
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Güvenlik Planı",
+      "headline": "Güvenlik planı nasıl hazırlanır",
+      "blocks": [
+        {"type": "paragraph", "text": "Güvenlik planı, intihar düşünceleriniz olduğunda izleyeceğiniz adımların kısa bir listesidir. İlk adımdan başlayın ve kendinizi güvende hissedene kadar devam edin. “Acil Destek” sekmesini istediğiniz zaman açabilirsiniz."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Nasıl başlanır"},
+        {"type": "paragraph", "text": "Planınızı daha sakin hissettiğiniz bir zamanda yazın. Mümkünse bir terapistle, doktorla veya yardım hattındaki bir danışmanla birlikte hazırlayın. Tek başınıza başlayıp sonra birine de gösterebilirsiniz. Araştırmalar, güvenlik planının insanların intihar düşüncelerini eyleme dökmemesine yardımcı olabileceğini gösteriyor."},
+        {"type": "heading", "text": "Neler yazılır"},
+        {"type": "numbered", "items": [
+          "Uyarı İşaretleri: bir krizin başlıyor olabileceğini gösteren düşünceler, duygular, durumlar veya davranışlar.",
+          "Başa Çıkma Yolları: tek başınıza yapabileceğiniz ve düşünceleri eyleme dökmemenize yardımcı olan şeyler.",
+          "Yaşama Nedenleri: sizin için en önemli olan insanlar, şeyler ve umutlar.",
+          "Kişiler: arayabileceğiniz arkadaşlarınız, yakınlarınız ve uzmanlar.",
+          "Kafa Dağıtacak Yerler: başka insanların da olduğu güvenli yerler.",
+          "Güvenli Ortam: kendinize zarar vermek için kullanabileceğiniz şeyleri nasıl uzak tutacağınız ve size kimin yardım edeceği.",
+          "Diğer: hatırlamak istediğiniz başka her şey."
+        ]},
+        {"type": "heading", "text": "Planınız işinize yarasın"},
+        {"type": "bullets", "items": [
+          "Kendi sözlerinizle yazın.",
+          "Kötü bir günde gerçekten yapabileceğiniz adımlar seçin.",
+          "Bir şey artık işe yaramıyorsa planı değiştirin.",
+          "Güvendiğiniz birine bir güvenlik planınız olduğunu söyleyin."
+        ]},
+        {"type": "note", "text": "Mümkünse güvenlik planınızı bir uzmanın yardımıyla birlikte kullanın. Plan o yardımın yerini tutmaz."}
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "İntiharı Önleme",
+      "headline": "İntiharı düşünen birine yardım etmek",
+      "blocks": [
+        {"type": "paragraph", "text": "İntiharı düşünen insanlar çoğu zaman ölmek değil, acının durmasını ister. Sorarak, dinleyerek ve bağınızı koparmayarak yardımcı olabilirsiniz."},
+        {"type": "heading", "text": "Kişi şu anda tehlikedeyse"},
+        {"type": "bullets", "items": [
+          "Acil durum numarasını arayın veya onunla birlikte bir acil servise gidin.",
+          "Yanında kalın veya kalabilecek birini bulun.",
+          "Güvenli bir şekilde yapabiliyorsanız, kendine zarar vermek için kullanabileceği şeyleri uzaklaştırın."
+        ]},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Uyarı işaretleri"},
+        {"type": "paragraph", "text": "Her işareti ciddiye alın, özellikle de yeniyse veya güçleniyorsa."},
+        {"type": "bullets", "items": [
+          "Ölmek istediğinden söz etmek veya bunun yollarını aramak.",
+          "Kendini umutsuz, çıkışsız, dayanılmaz bir acı içinde veya başkalarına yük gibi hissetmek.",
+          "İnsanlardan uzaklaşmak veya önem verdiği şeylere ilgisini kaybetmek.",
+          "Daha çok alkol veya uyuşturucu kullanmak.",
+          "Ruh halinde, uykuda veya yemede büyük değişiklikler.",
+          "Yoğun kaygı veya öfke, ya da tehlikeli riskler almak.",
+          "Vedalaşmak veya önemli eşyalarını dağıtmak.",
+          "Çok kötü bir dönemden sonra birden sakinleşmek."
+        ]},
+        {"type": "heading", "text": "Açıkça sorun"},
+        {"type": "paragraph", "text": "Şöyle diyebilirsiniz: “İntihar düşüncelerin var mı?” Araştırmalar, bunu sormanın intihar düşüncelerini kötüleştirmediğini gösteriyor."},
+        {"type": "paragraph", "text": "Evet derse, nasıl ve ne zaman yapacağına dair bir planı olup olmadığını ve kullanacağı şeylerin elinde olup olmadığını sorun. Bunlardan biri bile varsa hemen yardım alın. Hiçbiri yoksa bile kısa sürede destek alması gerekir."},
+        {"type": "heading", "text": "Dinleyin"},
+        {"type": "bullets", "items": [
+          "Sakin kalın ve neler hissettiğini anlatmasına izin verin.",
+          "Ona değer verdiğinizi ve yardım alabileceğini söyleyin.",
+          "Yargılamayın, tartışmayın ve onu kışkırtmayın.",
+          "Bunu sır olarak saklayacağınıza söz vermeyin."
+        ]},
+        {"type": "heading", "text": "Güvende kalmasına yardım edin"},
+        {"type": "bullets", "items": [
+          "Kendine zarar vermek için kullanabileceği şeyleri saklamayı veya kilitlemeyi önerin.",
+          "Bir doktor veya terapist bulmasına yardım edin. Onunla birlikte gitmeyi önerin.",
+          "Fikir almak için bir yardım hattını arayın. Krizde olan siz olmasanız da arayabilirsiniz.",
+          "Krizden sonra da nasıl olduğunu sormaya devam edin."
+        ]},
+        {"type": "heading", "text": "Antidepresan kullanıyorsa"},
+        {"type": "paragraph", "text": "Antidepresanlar birçok insana iyi gelir. Ama bazı kişilerde, çoğunlukla 25 yaşın altındakilerde, ilk haftalarda veya doz değiştiğinde intihar düşünceleri artabilir. Yakından takip edin ve her değişikliği doktoruna bildirin. İlacı kendi başına bırakmamalı."},
+        {"type": "heading", "text": "Kendinize iyi bakın"},
+        {"type": "paragraph", "text": "Birine destek olmak zor olabilir. Dinlenin ve neler hissettiğinizi biriyle konuşun. Yardım edebilirsiniz, ama başka birinin ne yapacağını kontrol edemezsiniz."}
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Güvenli Ortam",
+      "headline": "Ortamınızı güvenli hale getirmek",
+      "blocks": [
+        {"type": "paragraph", "text": "En güçlü istekler çoğu zaman geçer. Tehlikeli şeyleri uzakta tutmak bu isteklerin geçmesi için size zaman kazandırır. Bulunduğunuz yerde kendinizi güvende hissetmiyorsanız başka birinin yanına gidin veya “Acil Destek” sekmesini açın."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Birinden yardım isteyin"},
+        {"type": "paragraph", "text": "Güvendiğiniz birinden bu şeyleri almasını veya kilitlemesini isteyin. Kendinize zarar vermenin bir yolunu düşündüyseniz ona söyleyin ki önce neyi uzaklaştıracağını bilsin. Şöyle diyebilirsiniz: “Kendimi daha güvende hissedene kadar bazı eşyalarımı saklar mısın?”"},
+        {"type": "heading", "text": "Neler uzaklaştırılmalı"},
+        {"type": "bullets", "items": [
+          "İlaçlar: evde yalnızca az miktarda bulundurun. Gerisini güvendiğiniz biri saklayıp size yazılan kadarını verebilir. İhtiyacınız olan ilacı bırakmayın. Eczacı, daha küçük miktarlar ve artık kullanmadığınız ilaçlar konusunda yardımcı olabilir.",
+          "Ateşli silahlar: en güvenlisi, evinizden uzakta, yasal ve emniyetli bir yerde tutulmalarıdır. Bu mümkün değilse başka biri onları kilitlemeli ve anahtarı kendinde tutmalı.",
+          "Alkol ve uyuşturucu: evde olabildiğince az bulundurun, mümkünse hiç bulundurmayın.",
+          "Kesici aletler: birinden bunları saklamasını veya kilitlemesini isteyin.",
+          "Kullanmayı düşündüğünüz başka her şey."
+        ]},
+        {"type": "heading", "text": "Tehlikeli yerlerden uzak durun"},
+        {"type": "paragraph", "text": "Kendinize zarar verebileceğiniz bir yer varsa şimdilik oraya gitmeyin veya yalnızca biriyle birlikte gidin."},
+        {"type": "heading", "text": "Güvenlik planınıza yazın"},
+        {"type": "paragraph", "text": "“Planım” sekmesinde, “Güvenli Ortam” bölümüne neleri uzaklaştıracağınızı ve kimin yardım edeceğini yazın. Kendinizi bir süredir güvende hissetmeden bunları geri almayın. Buna size yardım eden kişiyle birlikte karar verin."},
+        {"type": "planSection", "section": "environment"}
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Yararlı Siteler",
+      "headline": "Daha fazla yardım",
+      "blocks": [
+        {"type": "paragraph", "text": "Hemen biriyle konuşmak için “Acil Destek” sekmesini açın."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Dünyadaki yardım hatları"},
+        {"type": "link", "text": "Find A Helpline: ülkeye göre arama (birçok dilde)", "url": "https://findahelpline.com/"},
+        {"type": "heading", "text": "Sizin için"},
+        {"type": "link", "text": "Dünya Sağlık Örgütü: stresle başa çıkmak için resimli rehber, sesli alıştırmalarla (birçok dilde)", "url": "https://www.who.int/publications/i/item/9789240003927"},
+        {"type": "link", "text": "Now Matters Now: çok zor anlar için beceriler (İngilizce)", "url": "https://nowmattersnow.org/learn-skills/"},
+        {"type": "link", "text": "HelpGuide: intihar düşünceleriyle başa çıkmak (İngilizce)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"},
+        {"type": "heading", "text": "Başka birine yardım etmek için"},
+        {"type": "link", "text": "HelpGuide: birine nasıl yardım edilir ve onunla nasıl konuşulur (İngilizce)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"},
+        {"type": "link", "text": "International Association for Suicide Prevention (Uluslararası İntiharı Önleme Derneği): kriz anında destek (İngilizce)", "url": "https://www.iasp.info/suicidalthoughts/"},
+        {"type": "note", "text": "Bu siteler başka kuruluşlara aittir ve bazılarında reklam vardır. Oradaki telefon numaraları başka bir ülkeye ait olabilir. Kendi ülkenizdeki numaralar için “Acil Destek” sekmesini kullanın."}
+      ]
+    }
+  ]
+}

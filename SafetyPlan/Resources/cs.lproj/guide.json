@@ -1,0 +1,202 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Na úvod",
+      "headline": "Nejste na to sami",
+      "blocks": [
+        { "type": "paragraph", "text": "Pokud myslíte na sebevraždu, můžete dostat pomoc hned teď. Karta Krizová pomoc ukazuje, na koho se můžete obrátit." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "I jiní lidé se tak cítili" },
+        { "type": "paragraph", "text": "Podle studie ze 17 zemí asi 9 ze 100 dospělých někdy v životě vážně uvažovalo o sebevraždě. Tyto myšlenky neznamenají slabost a nejsou vaše vina." },
+        { "type": "heading", "text": "Proč se to děje" },
+        { "type": "paragraph", "text": "Takové myšlenky často přicházejí, když se bolest zdá větší než to, co dokážeme zvládnout. Přes silnou bolest je také těžké vidět jiné možnosti." },
+        { "type": "heading", "text": "Může být líp" },
+        { "type": "paragraph", "text": "Nejtěžší chvíle často přejdou během minut nebo hodin. Bolest, která je za nimi, může trvat déle, ale s časem a podporou může slábnout. Mnoha lidem bylo stejně zle a později se jim ulevilo." },
+        { "type": "heading", "text": "Jak vám může pomoci tato aplikace" },
+        { "type": "bullets", "items": [
+          "Plán: vaše vlastní kroky, jak zůstat v bezpečí, když tyto myšlenky přijdou.",
+          "Průvodce: krátké texty o tom, jak to zvládnout, jak se zotavit a jak pomoci někomu jinému.",
+          "Krizová pomoc: lidé, na které se můžete obrátit hned teď."
+        ] },
+        { "type": "note", "text": "Tato aplikace nenahrazuje péči lékaře, terapeuta ani jiného odborníka." }
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Zvládání těžkých chvil",
+      "headline": "Jak zvládnout myšlenky na sebevraždu",
+      "blocks": [
+        { "type": "paragraph", "text": "Zkuste jednu věc z této stránky. Nemusíte dělat všechno. Pokud byste těmto myšlenkám mohli podlehnout, vyhledejte pomoc hned." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Dejte tomu čas" },
+        { "type": "paragraph", "text": "Slibte si, že si příštích 24 hodin nic neuděláte. Pokud je to moc dlouho, začněte deseti minutami. Pak si to slibte znovu. Myšlenka není čin a dnes nemusíte o ničem rozhodovat." },
+        { "type": "heading", "text": "Odejděte od nebezpečí" },
+        { "type": "paragraph", "text": "Jděte někam, kde nejsou věci, kterými byste si mohli ublížit, nebo někoho požádejte, ať je odnese. Vyhněte se alkoholu a drogám. Je s nimi těžší zůstat v bezpečí." },
+        { "type": "heading", "text": "Buďte s někým" },
+        { "type": "paragraph", "text": "Řekněte to někomu, komu věříte, a zůstaňte poblíž nebo s ním buďte po telefonu. Můžete říct: „Mám myšlenky na sebevraždu. Prosím, zůstaň se mnou.“ Pokud jeden člověk pomoci nemůže, zkuste dalšího." },
+        { "type": "planSection", "section": "contacts" },
+        { "type": "heading", "text": "Držte se svého bezpečnostního plánu" },
+        { "type": "paragraph", "text": "Začněte nahoře a postupujte dolů. Udělejte něco, co už dřív pomohlo. Podívejte se na své důvody, proč žít. Jděte někam mezi lidi. Když to nestačí, otevřete kartu Krizová pomoc." },
+        { "type": "planSection", "section": "coping" },
+        { "type": "planSection", "section": "reasonsToLive" },
+        { "type": "heading", "text": "Udělejte opak" },
+        { "type": "paragraph", "text": "Špatná nálada vás může tlačit k věcem, po kterých je ještě hůř. Pokud se chcete od všech odtáhnout, sedněte si někam poblíž lidí. Pokud chcete zůstat v posteli, na pět minut vstaňte." },
+        { "type": "heading", "text": "Vyřešte jeden malý problém" },
+        { "type": "paragraph", "text": "Napište si, co vás trápí. Vyberte nejmenší problém a požádejte někoho, ať vám s ním pomůže. Větší můžou počkat, až se vám bude lépe přemýšlet." }
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Zotavení",
+      "headline": "Zotavení po krizi",
+      "blocks": [
+        { "type": "paragraph", "text": "Zotavení chce čas a těžké dny se můžou vracet. Není to selhání. Když se myšlenky vrátí, použijte svůj bezpečnostní plán nebo otevřete kartu Krizová pomoc." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Vyhledejte odbornou podporu" },
+        { "type": "paragraph", "text": "Pomoci může lékař, terapeut nebo psychiatr. Myšlenky na sebevraždu často souvisejí s depresí, jinými onemocněními nebo těžkými událostmi v životě. Terapie a léky pomáhají mnoha lidem. V podpůrné skupině můžete poznat lidi, kteří tomu rozumějí." },
+        { "type": "paragraph", "text": "Pokud je vám po začátku nebo změně léčby antidepresivy hůř, hned to řekněte svému lékaři. Nepřestávejte je brát bez porady s ním." },
+        { "type": "heading", "text": "Držte se jednoduchého režimu" },
+        { "type": "paragraph", "text": "Vstávejte a choďte spát každý den zhruba ve stejnou dobu. Naplánujte si pár malých věcí, třeba jídlo, sprchu nebo procházku." },
+        { "type": "heading", "text": "Starejte se o sebe" },
+        { "type": "bullets", "items": [
+          "Dopřejte si dost času na spánek.",
+          "Jezte pravidelně.",
+          "Hýbejte se, i kdyby jen pár minut.",
+          "Buďte chvíli na denním světle.",
+          "Zůstaňte v kontaktu s lidmi, kteří vás podporují."
+        ] },
+        { "type": "heading", "text": "Poznejte své varovné signály" },
+        { "type": "paragraph", "text": "Všímejte si myšlenek, nálad, lidí, míst nebo situací, které krizi předcházejí, a zapište si je do bezpečnostního plánu. Čemu se dá vyhnout, tomu se vyhněte. U ostatního se rozhodněte, co uděláte." },
+        { "type": "planSection", "section": "warningSigns" },
+        { "type": "heading", "text": "Na co si dát pozor" },
+        { "type": "bullets", "items": [
+          "Dlouhá doba o samotě.",
+          "Alkohol a drogy.",
+          "Věci, po kterých vám obvykle bývá hůř.",
+          "Když myšlenky na sebevraždu přicházejí pořád dokola. V tom případě si s někým promluvte nebo udělejte něco ze svého bezpečnostního plánu."
+        ] }
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Bezpečnostní plán",
+      "headline": "Jak vytvořit bezpečnostní plán",
+      "blocks": [
+        { "type": "paragraph", "text": "Bezpečnostní plán je krátký seznam kroků pro chvíle, kdy máte myšlenky na sebevraždu. Začněte prvním krokem a pokračujte, dokud se nebudete cítit v bezpečí. Kartu Krizová pomoc můžete otevřít kdykoli." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Jak začít" },
+        { "type": "paragraph", "text": "Bezpečnostní plán pište, když je vám klidněji. Pokud můžete, vytvořte ho s terapeutem, lékařem nebo pracovníkem krizové linky. Můžete také začít vlastními silami a někomu ho ukázat později. Studie zjistily, že bezpečnostní plán může lidem pomoci nepodlehnout myšlenkám na sebevraždu." },
+        { "type": "heading", "text": "Co napsat" },
+        { "type": "numbered", "items": [
+          "Varovné signály: myšlenky, pocity, situace nebo chování, podle kterých poznáte, že možná začíná krize.",
+          "Jak to zvládnout: co můžete udělat vlastními silami, abyste myšlenkám nepodlehli.",
+          "Důvody, proč žít: lidé, věci a naděje, na kterých vám nejvíc záleží.",
+          "Kontakty: přátelé, rodina a odborníci, kterým můžete zavolat.",
+          "Kde přijít na jiné myšlenky: bezpečná místa, kde jsou další lidé.",
+          "Bezpečné prostředí: jak od sebe dáte věci, kterými byste si mohli ublížit, a kdo vám s tím pomůže.",
+          "Ostatní: cokoli dalšího, na co chcete pamatovat."
+        ] },
+        { "type": "heading", "text": "Aby plán pomáhal" },
+        { "type": "bullets", "items": [
+          "Pište vlastními slovy.",
+          "Vyberte kroky, které opravdu zvládnete i ve špatný den.",
+          "Když něco přestane pomáhat, plán změňte.",
+          "Řekněte někomu, komu věříte, že máte bezpečnostní plán."
+        ] },
+        { "type": "note", "text": "Pokud můžete, používejte bezpečnostní plán společně s odbornou péčí. Plán ji nenahrazuje." }
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Jak pomoci druhému",
+      "headline": "Jak pomoci někomu, kdo myslí na sebevraždu",
+      "blocks": [
+        { "type": "paragraph", "text": "Lidé, kteří myslí na sebevraždu, často chtějí, aby skončila bolest, ne život. Můžete pomoci tím, že se zeptáte, budete naslouchat a zůstanete v kontaktu." },
+        { "type": "heading", "text": "Pokud je teď v nebezpečí" },
+        { "type": "bullets", "items": [
+          "Zavolejte na tísňové číslo nebo s ním jeďte na urgentní příjem.",
+          "Zůstaňte s ním, nebo najděte někoho, kdo může.",
+          "Odneste věci, kterými by si mohl ublížit, pokud je to pro vás bezpečné."
+        ] },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Varovné signály" },
+        { "type": "paragraph", "text": "Berte vážně každý signál, zvlášť když je nový nebo sílí." },
+        { "type": "bullets", "items": [
+          "Mluví o tom, že chce zemřít, nebo hledá způsob, jak to udělat.",
+          "Cítí beznaděj, bezvýchodnost, nesnesitelnou bolest nebo má pocit, že je druhým na obtíž.",
+          "Straní se lidí nebo ztrácí zájem o to, na čem mu záleželo.",
+          "Víc pije alkohol nebo bere víc drog.",
+          "Výrazně se mu mění nálada, spánek nebo jídlo.",
+          "Má silnou úzkost nebo vztek, případně nebezpečně riskuje.",
+          "Loučí se nebo rozdává věci, které pro něj mají cenu.",
+          "Po velmi špatném období se náhle uklidní."
+        ] },
+        { "type": "heading", "text": "Zeptejte se přímo" },
+        { "type": "paragraph", "text": "Můžete říct: „Máš myšlenky na sebevraždu?“ Studie ukazují, že taková otázka tyto myšlenky nezhoršuje." },
+        { "type": "paragraph", "text": "Pokud odpoví ano, zeptejte se, jestli má plán, jestli ví, kdy to chce udělat, a jestli má věci, které by k tomu použil. Pokud něco z toho platí, hned vyhledejte pomoc. Pokud ne, i tak brzy potřebuje podporu." },
+        { "type": "heading", "text": "Naslouchejte" },
+        { "type": "bullets", "items": [
+          "Zůstaňte v klidu a nechte ho mluvit o tom, jak se cítí.",
+          "Řekněte, že vám na něm záleží a že pomoc existuje.",
+          "Nesuďte, nehádejte se a neprovokujte ho k činu.",
+          "Neslibujte, že to nikomu neřeknete."
+        ] },
+        { "type": "heading", "text": "Pomozte mu zůstat v bezpečí" },
+        { "type": "bullets", "items": [
+          "Nabídněte, že si vezmete k sobě nebo zamknete věci, kterými by si mohl ublížit.",
+          "Pomozte mu najít lékaře nebo terapeuta. Nabídněte, že půjdete s ním.",
+          "Zavolejte pro radu na linku pomoci. Můžete to udělat, i když sami v krizi nejste.",
+          "Dál se ptejte, jak se má, i po krizi."
+        ] },
+        { "type": "heading", "text": "Pokud bere antidepresiva" },
+        { "type": "paragraph", "text": "Antidepresiva pomáhají mnoha lidem. U některých, hlavně do 25 let, ale můžou v prvních týdnech nebo při změně dávky myšlenky na sebevraždu zesílit. Buďte pozorní a o každé změně řekněte lékaři. Tento člověk by je neměl vysazovat bez porady." },
+        { "type": "heading", "text": "Myslete i na sebe" },
+        { "type": "paragraph", "text": "Podporovat někoho může být náročné. Odpočívejte a promluvte si s někým o tom, jak se cítíte. Můžete pomoci, ale nemůžete ovládat, co udělá někdo jiný." }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Bezpečné prostředí",
+      "headline": "Jak si zajistit bezpečné prostředí",
+      "blocks": [
+        { "type": "paragraph", "text": "Nejsilnější nutkání často přejde. Když jsou nebezpečné věci daleko, získáte čas, než nutkání přejde. Pokud se tam, kde jste, necítíte bezpečně, jděte za někým nebo otevřete kartu Krizová pomoc." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Požádejte někoho o pomoc" },
+        { "type": "paragraph", "text": "Požádejte někoho, komu věříte, ať nebezpečné věci odnese nebo zamkne. Pokud myslíte na nějaký konkrétní způsob, jak si ublížit, řekněte mu to, ať ví, co odnést jako první. Můžete říct: „Můžeš si u sebe nechat pár mých věcí, než se budu cítit bezpečněji?“" },
+        { "type": "heading", "text": "Co dát z dosahu" },
+        { "type": "bullets", "items": [
+          "Léky: doma mějte jen malé množství. Zbytek může mít u sebe někdo, komu věříte, a dávat vám to, co máte předepsané. Nepřestávejte brát léky, které potřebujete. V lékárně vám poradí s menším množstvím i s léky, které už nepoužíváte.",
+          "Střelné zbraně: nejbezpečnější je mít je mimo domov, na legálním a zabezpečeném místě. Pokud to nejde, měl by je zamknout někdo jiný a klíč mít u sebe.",
+          "Alkohol a drogy: doma mějte co nejméně, nebo raději nic.",
+          "Ostré předměty: požádejte někoho, ať si je nechá u sebe nebo je zamkne.",
+          "Cokoli dalšího, co vás napadlo použít."
+        ] },
+        { "type": "heading", "text": "Vyhněte se nebezpečným místům" },
+        { "type": "paragraph", "text": "Pokud existuje místo, kde byste si mohli ublížit, teď se mu vyhněte, nebo tam choďte jen s někým." },
+        { "type": "heading", "text": "Zapište si to do bezpečnostního plánu" },
+        { "type": "paragraph", "text": "Na kartě Plán v části Bezpečné prostředí zapište, co dáte z dosahu a kdo vám pomůže. Neberte si věci zpátky, dokud se nebudete nějakou dobu cítit bezpečně. Rozhodněte o tom společně s člověkem, který vám pomáhá." },
+        { "type": "planSection", "section": "environment" }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Další zdroje",
+      "headline": "Další pomoc",
+      "blocks": [
+        { "type": "paragraph", "text": "Pokud si chcete s někým promluvit teď, otevřete kartu Krizová pomoc." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Linky pomoci ve světě" },
+        { "type": "link", "text": "Find A Helpline: hledání podle země (mnoho jazyků)", "url": "https://findahelpline.com/" },
+        { "type": "heading", "text": "Pro vás" },
+        { "type": "link", "text": "Světová zdravotnická organizace: obrázkový průvodce zvládáním stresu se zvukovými cvičeními (mnoho jazyků)", "url": "https://www.who.int/publications/i/item/9789240003927" },
+        { "type": "link", "text": "Now Matters Now: dovednosti pro velmi těžké chvíle (v angličtině)", "url": "https://nowmattersnow.org/learn-skills/" },
+        { "type": "link", "text": "HelpGuide: jak zvládnout myšlenky na sebevraždu (v angličtině)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal" },
+        { "type": "heading", "text": "Když chcete pomoci někomu jinému" },
+        { "type": "link", "text": "HelpGuide: jak někomu pomoci a jak s ním mluvit (v angličtině)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips" },
+        { "type": "link", "text": "International Association for Suicide Prevention: podpora v krizi (v angličtině)", "url": "https://www.iasp.info/suicidalthoughts/" },
+        { "type": "note", "text": "Tyto weby provozují jiné organizace a na některých jsou reklamy. Telefonní čísla na nich můžou být pro jinou zemi. Čísla pro svou zemi najdete na kartě Krizová pomoc." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Za početak",
+      "headline": "Niste sami",
+      "blocks": [
+        { "type": "paragraph", "text": "Ako razmišljate o samoubojstvu, pomoć možete dobiti sada. Kartica Pomoć odmah pokazuje kome se možete obratiti." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "I drugi su se ljudi tako osjećali" },
+        { "type": "paragraph", "text": "U istraživanju provedenom u 17 država, oko 9 od 100 odraslih nekad je u životu ozbiljno razmišljalo o samoubojstvu. Takve misli ne znače slabost i nisu vaša krivnja." },
+        { "type": "heading", "text": "Zašto se to događa" },
+        { "type": "paragraph", "text": "Takve misli često dolaze kad se bol čini većom od onoga što možemo podnijeti. Zbog jake boli teško je vidjeti i druge mogućnosti." },
+        { "type": "heading", "text": "Može biti bolje" },
+        { "type": "paragraph", "text": "Najteži trenuci često prođu za nekoliko minuta ili sati. Bol koja stoji iza njih može trajati dulje, ali s vremenom i uz podršku može popustiti. Mnogima je bilo jednako teško, a poslije im je bilo bolje." },
+        { "type": "heading", "text": "Kako vam ova aplikacija može pomoći" },
+        { "type": "bullets", "items": [
+          "Plan: vaš sigurnosni plan s vlastitim koracima za trenutke kad dođu te misli.",
+          "Vodič: kratki tekstovi o tome kako prebroditi teške trenutke, kako se oporaviti i kako pomoći nekom drugom.",
+          "Pomoć odmah: ljudi kojima se možete obratiti ovog trena."
+        ] },
+        { "type": "note", "text": "Ova aplikacija ne zamjenjuje pomoć liječnika, terapeuta ili drugog stručnjaka." }
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Kako prebroditi teške trenutke",
+      "headline": "Što učiniti kad imate suicidalne misli",
+      "blocks": [
+        { "type": "paragraph", "text": "Pokušajte jednu stvar s ove stranice. Ne morate učiniti sve. Ako osjećate da biste si mogli nauditi, potražite pomoć odmah." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Dajte si vremena" },
+        { "type": "paragraph", "text": "Obećajte si da si sljedeća 24 sata nećete nauditi. Ako vam je to predugo, počnite s deset minuta. Zatim si to obećajte ponovno. Misao nije čin i danas ne morate ništa odlučiti." },
+        { "type": "heading", "text": "Udaljite se od opasnosti" },
+        { "type": "paragraph", "text": "Otiđite nekamo gdje nema stvari kojima biste si mogli nauditi ili zamolite nekoga da ih odnese. Klonite se alkohola i droga. Uz njih je teže ostati na sigurnom." },
+        { "type": "heading", "text": "Budite s nekim" },
+        { "type": "paragraph", "text": "Recite nekome kome vjerujete i ostanite blizu te osobe ili s njom na telefonu. Možete reći: „Razmišljam o samoubojstvu. Molim te, ostani sa mnom.” Ako jedna osoba ne može pomoći, pokušajte s drugom." },
+        { "type": "planSection", "section": "contacts" },
+        { "type": "heading", "text": "Slijedite svoj sigurnosni plan" },
+        { "type": "paragraph", "text": "Počnite od vrha i idite prema dolje. Učinite nešto što je već pomoglo. Pogledajte svoje razloge za život. Otiđite nekamo među ljude. Ako to nije dovoljno, otvorite karticu Pomoć odmah." },
+        { "type": "planSection", "section": "coping" },
+        { "type": "planSection", "section": "reasonsToLive" },
+        { "type": "heading", "text": "Učinite suprotno" },
+        { "type": "paragraph", "text": "Loše raspoloženje može vas gurati prema stvarima nakon kojih je još gore. Ako se želite povući od svih, sjednite negdje blizu ljudi. Ako želite ostati u krevetu, ustanite na pet minuta." },
+        { "type": "heading", "text": "Riješite jedan mali problem" },
+        { "type": "paragraph", "text": "Zapišite što vas muči. Odaberite najmanji problem i zamolite nekoga da vam pomogne. Veći mogu pričekati dok vam ne bude lakše razmišljati." }
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Oporavak",
+      "headline": "Oporavak nakon krize",
+      "blocks": [
+        { "type": "paragraph", "text": "Za oporavak treba vremena, a teški se dani mogu vratiti. To nije neuspjeh. Ako se misli vrate, poslužite se svojim sigurnosnim planom ili otvorite karticu Pomoć odmah." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Potražite stručnu pomoć" },
+        { "type": "paragraph", "text": "Pomoći može liječnik, terapeut ili psihijatar. Suicidalne su misli često povezane s depresijom, drugim bolestima ili teškim događajima u životu. Terapija i lijekovi pomažu mnogima. U grupi podrške možete upoznati ljude koji to razumiju." },
+        { "type": "paragraph", "text": "Ako se nakon početka ili promjene liječenja antidepresivom osjećate gore, odmah to recite svom liječniku. Nemojte ga prestati uzimati na svoju ruku." },
+        { "type": "heading", "text": "Držite se jednostavnog ritma" },
+        { "type": "paragraph", "text": "Ustajte i idite spavati svaki dan u otprilike isto vrijeme. Isplanirajte nekoliko malih stvari, na primjer obrok, tuširanje ili šetnju." },
+        { "type": "heading", "text": "Brinite se o sebi" },
+        { "type": "bullets", "items": [
+          "Ostavite dovoljno vremena za spavanje.",
+          "Jedite redovito.",
+          "Krećite se, makar samo nekoliko minuta.",
+          "Provedite malo vremena na dnevnom svjetlu.",
+          "Ostanite u kontaktu s ljudima koji vas podržavaju."
+        ] },
+        { "type": "heading", "text": "Upoznajte svoje znakove upozorenja" },
+        { "type": "paragraph", "text": "Obratite pažnju na misli, raspoloženja, ljude, mjesta ili situacije koje prethode krizi i zapišite ih u svoj sigurnosni plan. Što možete, izbjegnite. Za ostalo odlučite što ćete učiniti." },
+        { "type": "planSection", "section": "warningSigns" },
+        { "type": "heading", "text": "Na što treba paziti" },
+        { "type": "bullets", "items": [
+          "Dugo vrijeme bez društva.",
+          "Alkohol i droge.",
+          "Stvari nakon kojih se obično osjećate gore.",
+          "Misli o samoubojstvu koje se stalno vraćaju. Ako se to događa, razgovarajte s nekim ili učinite nešto iz svog sigurnosnog plana."
+        ] }
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Sigurnosni plan",
+      "headline": "Kako izraditi sigurnosni plan",
+      "blocks": [
+        { "type": "paragraph", "text": "Sigurnosni plan kratak je popis koraka za trenutke kad imate suicidalne misli. Počnite od prvog koraka i nastavite dok se ne osjetite sigurno. Karticu Pomoć odmah možete otvoriti u bilo kojem trenutku." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Kako početi" },
+        { "type": "paragraph", "text": "Sigurnosni plan napišite kad ste mirniji. Ako možete, izradite ga s terapeutom, liječnikom ili savjetnikom na liniji za pomoć. Možete početi i sami pa ga nekome pokazati poslije. Istraživanja su pokazala da sigurnosni plan može pomoći ljudima da ne popuste suicidalnim mislima." },
+        { "type": "heading", "text": "Što napisati" },
+        { "type": "numbered", "items": [
+          "Znakovi upozorenja: misli, osjećaji, situacije ili ponašanja po kojima prepoznajete da možda počinje kriza.",
+          "Što mi pomaže: što možete učiniti sami da ne popustite tim mislima.",
+          "Razlozi za život: ljudi, stvari i nade koji su vam najvažniji.",
+          "Kontakti: prijatelji, obitelj i stručnjaci koje možete nazvati.",
+          "Gdje mogu skrenuti misli: sigurna mjesta na kojima ima drugih ljudi.",
+          "Sigurno okruženje: kako ćete skloniti stvari kojima biste si mogli nauditi i tko će vam u tome pomoći.",
+          "Ostalo: sve drugo što želite zapamtiti."
+        ] },
+        { "type": "heading", "text": "Da plan bude koristan" },
+        { "type": "bullets", "items": [
+          "Pišite svojim riječima.",
+          "Odaberite korake koje stvarno možete napraviti i kad vam je loš dan.",
+          "Kad nešto prestane pomagati, promijenite plan.",
+          "Recite nekome kome vjerujete da imate sigurnosni plan."
+        ] },
+        { "type": "note", "text": "Ako možete, koristite se sigurnosnim planom uz stručnu pomoć. Plan je ne zamjenjuje." }
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Kako pomoći drugome",
+      "headline": "Kako pomoći nekome tko razmišlja o samoubojstvu",
+      "blocks": [
+        { "type": "paragraph", "text": "Ljudi koji razmišljaju o samoubojstvu često žele da prestane bol, a ne život. Možete pomoći tako da pitate, slušate i ostanete u kontaktu." },
+        { "type": "heading", "text": "Ako je osoba sada u opasnosti" },
+        { "type": "bullets", "items": [
+          "Nazovite broj za hitne slučajeve ili s njom otiđite na hitni prijem.",
+          "Ostanite s njom ili nađite nekoga tko može.",
+          "Sklonite stvari kojima bi si mogla nauditi, ako to možete učiniti sigurno."
+        ] },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Znakovi upozorenja" },
+        { "type": "paragraph", "text": "Svaki znak shvatite ozbiljno, osobito ako je nov ili postaje jači." },
+        { "type": "bullets", "items": [
+          "Govori da želi umrijeti ili traži način da to učini.",
+          "Osjeća beznađe, bezizlaznost ili nepodnošljivu bol ili misli da je drugima na teret.",
+          "Povlači se od ljudi ili gubi zanimanje za ono do čega joj je bilo stalo.",
+          "Pije više alkohola ili uzima više droga.",
+          "Jako joj se promijene raspoloženje, spavanje ili prehrana.",
+          "Osjeća jaku tjeskobu ili ljutnju ili se izlaže opasnosti.",
+          "Oprašta se ili poklanja stvari koje su joj važne.",
+          "Nakon vrlo teškog razdoblja odjednom se smiri."
+        ] },
+        { "type": "heading", "text": "Pitajte izravno" },
+        { "type": "paragraph", "text": "Možete reći: „Razmišljaš li o samoubojstvu?” Istraživanja pokazuju da takvo pitanje ne pogoršava te misli." },
+        { "type": "paragraph", "text": "Ako odgovori da razmišlja, pitajte ima li plan, zna li kada bi to učinila i ima li stvari koje bi upotrijebila. Ako je išta od toga točno, odmah potražite pomoć. Ako nije, svejedno joj uskoro treba podrška." },
+        { "type": "heading", "text": "Slušajte" },
+        { "type": "bullets", "items": [
+          "Ostanite mirni i pustite je da govori o tome kako se osjeća.",
+          "Recite joj da vam je stalo do nje i da pomoć postoji.",
+          "Nemojte osuđivati, svađati se ni izazivati je da to učini.",
+          "Nemojte obećati da ćete to držati u tajnosti."
+        ] },
+        { "type": "heading", "text": "Pomozite joj da ostane na sigurnom" },
+        { "type": "bullets", "items": [
+          "Ponudite da ćete čuvati ili zaključati stvari kojima bi si mogla nauditi.",
+          "Pomozite joj pronaći liječnika ili terapeuta. Ponudite da ćete ići s njom.",
+          "Nazovite liniju za pomoć i zatražite savjet. To možete učiniti i ako vi niste u krizi.",
+          "Nastavite je pitati kako je, i nakon krize."
+        ] },
+        { "type": "heading", "text": "Ako uzima antidepresiv" },
+        { "type": "paragraph", "text": "Antidepresivi pomažu mnogima. No kod nekih, uglavnom mlađih od 25 godina, suicidalne se misli mogu pojačati u prvim tjednima ili kad se promijeni doza. Budite pažljivi i o svakoj promjeni obavijestite njezina liječnika. Osoba ne bi trebala prestati uzimati lijek na svoju ruku." },
+        { "type": "heading", "text": "Brinite se i o sebi" },
+        { "type": "paragraph", "text": "Podržavati nekoga može biti teško. Odmarajte se i razgovarajte s nekim o tome kako se osjećate. Možete pomoći, ali ne možete upravljati time što će druga osoba učiniti." }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Sigurno okruženje",
+      "headline": "Kako učiniti svoje okruženje sigurnim",
+      "blocks": [
+        { "type": "paragraph", "text": "Najjači porivi često prođu. Kad su opasne stvari daleko, imate više vremena da poriv prođe. Ako se ondje gdje jeste ne osjećate sigurno, otiđite k nekome ili otvorite karticu Pomoć odmah." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Zamolite nekoga za pomoć" },
+        { "type": "paragraph", "text": "Zamolite nekoga kome vjerujete da opasne stvari odnese ili zaključa. Ako ste razmišljali o određenom načinu da si naudite, recite mu to kako bi znao što odnijeti najprije. Možete reći: „Možeš li mi čuvati neke stvari dok mi ne bude lakše i sigurnije?”" },
+        { "type": "heading", "text": "Što skloniti" },
+        { "type": "bullets", "items": [
+          "Lijekovi: kod kuće držite samo malu količinu. Ostatak može čuvati netko kome vjerujete i davati vam ono što vam je propisano. Nemojte prestati uzimati lijekove koji su vam potrebni. U ljekarni vam mogu pomoći s manjim količinama i s lijekovima koje više ne koristite.",
+          "Vatreno oružje: najsigurnije je da ne bude kod kuće, nego na zakonitom i osiguranom mjestu. Ako to nije moguće, neka ga zaključa netko drugi i zadrži ključ.",
+          "Alkohol i droge: kod kuće držite što manje ili ništa.",
+          "Oštri predmeti: zamolite nekoga da ih čuva ili zaključa.",
+          "Sve drugo što ste pomislili upotrijebiti."
+        ] },
+        { "type": "heading", "text": "Klonite se nesigurnih mjesta" },
+        { "type": "paragraph", "text": "Ako postoji mjesto na kojem biste si mogli nauditi, zasad ga izbjegavajte ili onamo idite samo s nekim." },
+        { "type": "heading", "text": "Zapišite to u sigurnosni plan" },
+        { "type": "paragraph", "text": "Na kartici Plan, u dijelu Sigurno okruženje, zapišite što ćete skloniti i tko će vam pomoći. Nemojte uzimati stvari natrag dok se neko vrijeme ne budete osjećali sigurno. O tome odlučite zajedno s osobom koja vam pomaže." },
+        { "type": "planSection", "section": "environment" }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Korisne stranice",
+      "headline": "Još pomoći",
+      "blocks": [
+        { "type": "paragraph", "text": "Ako želite razgovarati s nekim sada, otvorite karticu Pomoć odmah." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Linije za pomoć u svijetu" },
+        { "type": "link", "text": "Find A Helpline: pretraživanje po državama (mnogo jezika)", "url": "https://findahelpline.com/" },
+        { "type": "heading", "text": "Za vas" },
+        { "type": "link", "text": "Svjetska zdravstvena organizacija: ilustrirani vodič za nošenje sa stresom, sa zvučnim vježbama (mnogo jezika)", "url": "https://www.who.int/publications/i/item/9789240003927" },
+        { "type": "link", "text": "Now Matters Now: vještine za vrlo teške trenutke (na engleskom)", "url": "https://nowmattersnow.org/learn-skills/" },
+        { "type": "link", "text": "HelpGuide: što učiniti kad imate suicidalne misli (na engleskom)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal" },
+        { "type": "heading", "text": "Za pomoć nekom drugom" },
+        { "type": "link", "text": "HelpGuide: kako pomoći i kako razgovarati (na engleskom)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips" },
+        { "type": "link", "text": "International Association for Suicide Prevention: podrška u krizi (na engleskom)", "url": "https://www.iasp.info/suicidalthoughts/" },
+        { "type": "note", "text": "Te stranice vode druge organizacije, a na nekima ima oglasa. Telefonski brojevi na njima mogu biti za drugu državu. Brojeve za svoju državu naći ćete na kartici Pomoć odmah." }
+      ]
+    }
+  ]
+}

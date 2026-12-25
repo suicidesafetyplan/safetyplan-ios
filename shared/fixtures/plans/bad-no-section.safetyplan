@@ -1,0 +1,12 @@
+{
+  "format": "safetyplan",
+  "version": 1,
+  "updated": "2026-12-24T17:00:00Z",
+  "items": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "text": "x"
+    }
+  ],
+  "other": "Free text\nwith two lines"
+}

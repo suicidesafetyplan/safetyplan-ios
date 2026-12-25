@@ -1,0 +1,477 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Pangkalahatan",
+      "headline": "Hindi ka nag-iisa",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Kung naiisip mong magpakamatay, puwede kang humingi ng tulong ngayon. Makikita sa Agarang Tulong kung sino ang puwede mong tawagan o i-text."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "May iba ring nakaramdam ng ganito"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sa isang pag-aaral sa 17 bansa, mga 9 sa bawat 100 adult ang seryosong nakaisip na magpakamatay sa isang punto ng buhay nila. Hindi ibig sabihin nito na mahina ka, at hindi mo ito kasalanan."
+        },
+        {
+          "type": "heading",
+          "text": "Bakit ito nangyayari"
+        },
+        {
+          "type": "paragraph",
+          "text": "Madalas itong dumating kapag parang mas malaki na ang sakit na nararamdaman kaysa sa kaya mong dalhin. Kapag sobrang bigat ng nararamdaman, mahirap ding makita ang ibang puwedeng gawin."
+        },
+        {
+          "type": "heading",
+          "text": "Puwede itong gumaan"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ang pinakamatitinding sandali ay madalas lumilipas sa loob ng ilang minuto o oras. Puwedeng mas magtagal ang sakit na pinanggagalingan nito, pero gumagaan ito sa paglipas ng panahon at kapag may sumusuporta. Maraming tao ang nakaramdam ng ganito kabigat at bumuti rin ang pakiramdam kalaunan."
+        },
+        {
+          "type": "heading",
+          "text": "Paano makakatulong ang app na ito"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Plano: mga sarili mong hakbang na susundin kapag dumating ang ganitong isip.",
+            "Gabay: maiikling pahina tungkol sa pagharap dito, pagbangon at pagtulong sa iba.",
+            "Agarang Tulong: mga taong puwede mong tawagan o i-text ngayon mismo."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Hindi kapalit ang app na ito ng pag-aalaga ng doktor, therapist o iba pang propesyonal."
+        }
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Pagharap",
+      "headline": "Kapag naiisip mong magpakamatay",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Subukan ang isang bagay sa pahinang ito. Hindi mo kailangang gawin ang lahat. Kung sa tingin mo ay baka gawin mo ang naiisip mo, humingi ng tulong ngayon."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Bigyan ito ng oras"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mangako sa sarili mo na hindi mo gagawin ang naiisip mo sa susunod na 24 oras. Kung parang masyado itong matagal, magsimula sa sampung minuto. Tapos mangako ulit. Magkaiba ang pag-iisip at ang paggawa, at wala kang kailangang pagpasyahan ngayong araw."
+        },
+        {
+          "type": "heading",
+          "text": "Lumayo sa panganib"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pumunta sa lugar na walang mga bagay na puwede mong gamitin para saktan ang sarili mo, o ipaalis ang mga ito sa iba. Umiwas sa alak at droga. Puwedeng mas mahirapan kang manatiling ligtas dahil sa mga ito."
+        },
+        {
+          "type": "heading",
+          "text": "Magpasama sa iba"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sabihin ito sa taong pinagkakatiwalaan mo, at manatili sa tabi niya o makipag-usap sa kaniya sa telepono. Puwede mong sabihin: “Naiisip kong magpakamatay. Samahan mo muna ako.” Kung hindi makakatulong ang isa, subukan ang iba."
+        },
+        {
+          "type": "planSection",
+          "section": "contacts"
+        },
+        {
+          "type": "heading",
+          "text": "Sundin ang safety plan mo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Magsimula sa itaas at ituloy pababa. Gawin ang isang bagay na nakatulong na dati. Tingnan ang mga dahilan mo para mabuhay. Pumunta sa lugar na may ibang tao. Kung kulang pa ito, buksan ang Agarang Tulong."
+        },
+        {
+          "type": "planSection",
+          "section": "coping"
+        },
+        {
+          "type": "planSection",
+          "section": "reasonsToLive"
+        },
+        {
+          "type": "heading",
+          "text": "Gawin ang kabaligtaran"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kapag mabigat ang loob mo, puwede kang matulak sa mga bagay na lalong magpapabigat dito. Kung gusto mong mapag-isa, umupo malapit sa ibang tao. Kung gusto mong humiga lang, bumangon kahit limang minuto."
+        },
+        {
+          "type": "heading",
+          "text": "Lutasin ang isang maliit na problema"
+        },
+        {
+          "type": "paragraph",
+          "text": "Isulat ang mga gumugulo sa isip mo. Piliin ang pinakamaliit na problema at magpatulong dito. Makakapaghintay ang mas malalaki hanggang mas malinaw na ang isip mo."
+        }
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Pagbangon",
+      "headline": "Pagbangon pagkatapos ng crisis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Hindi agad-agad ang pagbuti, at puwedeng bumalik ang mahihirap na araw. Hindi ibig sabihin nito na nabigo ka. Kung bumalik ang ganitong isip, gamitin ang safety plan mo o buksan ang Agarang Tulong."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Humingi ng tulong sa propesyonal"
+        },
+        {
+          "type": "paragraph",
+          "text": "Makakatulong ang doktor, therapist o psychiatrist. Ang pag-iisip na magpakamatay ay madalas may kinalaman sa depression, iba pang kondisyon o mabibigat na pangyayari sa buhay. Maraming tao ang natutulungan ng therapy at gamot. Sa support group, puwede mong makilala ang mga taong nakakaintindi."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kung nagsimula ka o nagpalit ng antidepressant at lumala ang pakiramdam mo, sabihin agad sa doktor mo. Huwag itong itigil nang ikaw lang ang nagpasya."
+        },
+        {
+          "type": "heading",
+          "text": "Panatilihin ang simpleng routine"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gumising at matulog sa halos parehong oras araw-araw. Magplano ng ilang maliliit na bagay, gaya ng pagkain, pagligo o paglalakad."
+        },
+        {
+          "type": "heading",
+          "text": "Alagaan ang sarili mo"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Bigyan ang sarili mo ng sapat na oras para matulog.",
+            "Kumain sa tamang oras.",
+            "Igalaw ang katawan, kahit ilang minuto lang.",
+            "Magpaaraw kahit sandali.",
+            "Makipag-ugnayan sa mga taong sumusuporta sa iyo."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Kilalanin ang mga warning sign mo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pansinin ang mga naiisip, nararamdaman, tao, lugar o sitwasyon na nauuna sa crisis, at isulat ang mga ito sa safety plan mo. Iwasan ang mga kaya mong iwasan. Para sa iba, pagpasyahan na kung ano ang gagawin mo."
+        },
+        {
+          "type": "planSection",
+          "section": "warningSigns"
+        },
+        {
+          "type": "heading",
+          "text": "Mag-ingat sa"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Matagal na pag-iisa.",
+            "Alak at droga.",
+            "Mga bagay na karaniwang nagpapalala ng pakiramdam mo.",
+            "Paulit-ulit na pag-iisip na magpakamatay. Kapag nangyari ito, makipag-usap sa iba o gawin ang isang bagay sa safety plan mo."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Paggawa ng Safety Plan",
+      "headline": "Paano gumawa ng safety plan",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ang safety plan ay maikling listahan ng mga hakbang para sa oras na naiisip mong magpakamatay. Magsimula sa unang hakbang at magpatuloy hanggang maramdaman mong ligtas ka na. Puwede mong buksan ang Agarang Tulong kahit kailan."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Paano magsimula"
+        },
+        {
+          "type": "paragraph",
+          "text": "Isulat ang plano mo kapag mas kalmado ka na. Kung puwede, gawin ito kasama ang therapist, doktor o counselor sa hotline. Puwede ka ring magsimula nang mag-isa at ipakita ito sa iba sa ibang araw. Ayon sa mga pag-aaral, ang paggawa ng safety plan ay puwedeng makatulong sa mga tao na hindi gawin ang naiisip nilang pagpapakamatay."
+        },
+        {
+          "type": "heading",
+          "text": "Ano ang isusulat"
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Mga Warning Sign: mga naiisip, nararamdaman, sitwasyon o ikinikilos na nagsasabi sa iyo na baka nagsisimula na ang crisis.",
+            "Mga Paraan para Makayanan: mga kaya mong gawin nang mag-isa para hindi mo gawin ang naiisip mo.",
+            "Mga Dahilan para Mabuhay: ang mga tao, bagay at pangarap na pinakamahalaga sa iyo.",
+            "Mga Contact: mga kaibigan, kapamilya at propesyonal na puwede mong tawagan.",
+            "Mga Lugar na Panlibang: mga ligtas na lugar na may ibang tao.",
+            "Gawing Ligtas ang Paligid: paano mo ilalayo ang mga bagay na puwede mong gamitin para saktan ang sarili mo, at sino ang tutulong.",
+            "Iba Pa: anumang gusto mo pang tandaan."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Para manatiling kapaki-pakinabang"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Gamitin ang sarili mong mga salita.",
+            "Piliin ang mga hakbang na talagang kaya mong gawin sa masamang araw.",
+            "Baguhin ang plano kapag may hindi na nakakatulong.",
+            "Sabihin sa taong pinagkakatiwalaan mo na may safety plan ka."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Kung puwede, gamitin ang safety plan kasabay ng pag-aalaga ng propesyonal. Hindi ito kapalit ng pag-aalagang iyon."
+        }
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Pag-iwas sa Suicide",
+      "headline": "Pagtulong sa taong nag-iisip na magpakamatay",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ang mga taong nag-iisip na magpakamatay ay madalas gustong matigil ang sakit na nararamdaman, hindi ang mamatay. Makakatulong ka sa pagtatanong, pakikinig at patuloy na pakikipag-ugnayan."
+        },
+        {
+          "type": "heading",
+          "text": "Kung nasa panganib siya ngayon"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Tawagan ang emergency number, o samahan siya sa emergency room.",
+            "Samahan mo siya, o humanap ng makakasama niya.",
+            "Ilayo ang mga bagay na puwede niyang gamitin para saktan ang sarili niya, kung magagawa mo ito nang ligtas."
+          ]
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Mga warning sign"
+        },
+        {
+          "type": "paragraph",
+          "text": "Seryosohin ang bawat sign, lalo na kung bago ito o tumitindi."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Sinasabing gusto nang mamatay, o naghahanap ng paraan para gawin ito.",
+            "Pakiramdam na wala nang pag-asa, walang malabasan, hindi na kaya ang sakit o pabigat sa iba.",
+            "Lumalayo sa mga tao, o nawawalan ng gana sa mga bagay na mahalaga sa kaniya.",
+            "Mas madalas uminom ng alak o gumamit ng droga.",
+            "Malaking pagbabago sa mood, tulog o pagkain.",
+            "Matinding kaba o galit, o paggawa ng mga delikadong bagay.",
+            "Nagpapaalam, o ipinamimigay ang mahahalagang gamit.",
+            "Biglang kalmado pagkatapos ng napakabigat na panahon."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Magtanong nang diretso"
+        },
+        {
+          "type": "paragraph",
+          "text": "Puwede mong itanong: “Naiisip mo bang magpakamatay?” Ayon sa mga pag-aaral, hindi pinapalala ng pagtatanong ang pag-iisip na magpakamatay."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kung oo ang sagot niya, itanong kung may plano na siya, kung may naisip na siyang oras, o kung nasa kaniya na ang mga bagay na gagamitin. Kung mayroon siya ng alinman dito, humingi agad ng tulong. Kung wala, kailangan pa rin niya ng suporta sa lalong madaling panahon."
+        },
+        {
+          "type": "heading",
+          "text": "Makinig"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Manatiling kalmado, at hayaan siyang magkuwento tungkol sa nararamdaman niya.",
+            "Sabihin mong mahalaga siya sa iyo at may makukuhang tulong.",
+            "Huwag manghusga, makipagtalo o hamunin siyang gawin ito.",
+            "Huwag mangakong ililihim mo ito."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Tulungan siyang manatiling ligtas"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Mag-alok na itago o ikandado ang mga bagay na puwede niyang gamitin para saktan ang sarili niya.",
+            "Tulungan siyang humanap ng doktor o therapist. Mag-alok na samahan siya.",
+            "Tumawag sa hotline para humingi ng payo. Puwede mo itong gawin kahit hindi ikaw ang nasa crisis.",
+            "Patuloy siyang kumustahin, kahit tapos na ang crisis."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Kung umiinom siya ng antidepressant"
+        },
+        {
+          "type": "paragraph",
+          "text": "Maraming tao ang natutulungan ng antidepressant. Pero sa ilan, karamihan ay wala pang 25 taong gulang, puwedeng dumalas ang pag-iisip na magpakamatay sa mga unang linggo o kapag binago ang dose. Bantayan siyang mabuti, at sabihin sa doktor niya ang anumang pagbabago. Hindi niya ito dapat itigil nang siya lang ang nagpasya."
+        },
+        {
+          "type": "heading",
+          "text": "Alagaan din ang sarili mo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Puwedeng maging mabigat ang pagsuporta sa iba. Magpahinga, at ikuwento sa iba ang nararamdaman mo. Makakatulong ka, pero hindi mo kontrolado ang gagawin ng ibang tao."
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Gawing Ligtas ang Paligid",
+      "headline": "Gawing ligtas ang paligid mo",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Madalas lumilipas ang pinakamatitinding udyok. Kapag malayo ang mga delikadong bagay, may oras para lumipas ito. Kung hindi mo nararamdamang ligtas ka kung nasaan ka, pumunta sa ibang tao o buksan ang Agarang Tulong."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Magpatulong sa iba"
+        },
+        {
+          "type": "paragraph",
+          "text": "Hilingin sa taong pinagkakatiwalaan mo na kunin o ikandado ang mga bagay na ito. Kung may naisip kang paraan para saktan ang sarili mo, sabihin mo sa kaniya para alam niya kung ano ang uunahing ilayo. Puwede mong sabihin: “Puwede bang itago mo muna ang ilang gamit ko hanggang mas ligtas na ang pakiramdam ko?”"
+        },
+        {
+          "type": "heading",
+          "text": "Ano ang ilalayo"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Gamot: kaunti lang ang itabi sa bahay. Puwedeng itago ng taong pinagkakatiwalaan mo ang iba at ibigay sa iyo ayon sa reseta. Huwag itigil ang gamot na kailangan mo. Makakatulong ang pharmacist sa pagkuha ng mas kaunting gamot at sa mga gamot na hindi mo na ginagamit.",
+            "Baril: pinakaligtas kung wala ito sa bahay mo at nasa lugar na legal at secure. Kung hindi puwede, ibang tao dapat ang magkandado nito at magtago ng susi.",
+            "Alak at droga: kaunti lang hangga’t maaari ang nasa bahay, o wala talaga.",
+            "Matatalim na bagay: ipatago o ipakandado ang mga ito sa iba.",
+            "Anumang iba pang naisip mong gamitin."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Lumayo sa mga hindi ligtas na lugar"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kung may lugar kung saan baka saktan mo ang sarili mo, iwasan mo muna ito, o pumunta lang kapag may kasama."
+        },
+        {
+          "type": "heading",
+          "text": "Ilagay ito sa safety plan mo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sa Plano, sa ilalim ng Gawing Ligtas ang Paligid, isulat kung ano ang ilalayo mo at sino ang tutulong. Huwag munang bawiin ang mga bagay na ito hanggang matagal-tagal mo nang nararamdamang ligtas ka. Pagpasyahan ito kasama ng taong tumutulong sa iyo."
+        },
+        {
+          "type": "planSection",
+          "section": "environment"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Mga Mapagkukunan ng Tulong",
+      "headline": "Iba pang tulong",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Para makipag-usap sa iba ngayon, buksan ang Agarang Tulong."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Mga hotline sa buong mundo"
+        },
+        {
+          "type": "link",
+          "text": "Find A Helpline: maghanap ayon sa bansa (maraming wika)",
+          "url": "https://findahelpline.com/"
+        },
+        {
+          "type": "heading",
+          "text": "Para sa iyo"
+        },
+        {
+          "type": "link",
+          "text": "World Health Organization: gabay na may mga larawan para sa pagharap sa stress, may kasamang audio na pagsasanay (maraming wika)",
+          "url": "https://www.who.int/publications/i/item/9789240003927"
+        },
+        {
+          "type": "link",
+          "text": "Now Matters Now: mga paraan para sa napakahirap na sandali (sa Ingles)",
+          "url": "https://nowmattersnow.org/learn-skills/"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: ano ang gagawin kapag naiisip mong magpakamatay (sa Ingles)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"
+        },
+        {
+          "type": "heading",
+          "text": "Para sa pagtulong sa iba"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: paano tumulong at makipag-usap sa iba (sa Ingles)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"
+        },
+        {
+          "type": "link",
+          "text": "International Association for Suicide Prevention: suporta sa oras ng crisis (sa Ingles)",
+          "url": "https://www.iasp.info/suicidalthoughts/"
+        },
+        {
+          "type": "note",
+          "text": "Ibang organisasyon ang nagpapatakbo ng mga website na ito, at may ads ang ilan. Baka para sa ibang bansa ang mga numero roon. Para sa mga numero sa bansa mo, gamitin ang Agarang Tulong."
+        }
+      ]
+    }
+  ]
+}

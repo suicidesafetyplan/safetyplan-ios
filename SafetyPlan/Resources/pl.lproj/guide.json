@@ -1,0 +1,202 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Na początek",
+      "headline": "Nie jesteś z tym w pojedynkę",
+      "blocks": [
+        { "type": "paragraph", "text": "Jeśli myślisz o samobójstwie, możesz dostać pomoc już teraz. Zakładka Pilna pomoc pokazuje, z kim możesz się skontaktować." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Inni też tak się czuli" },
+        { "type": "paragraph", "text": "W badaniu z 17 krajów około 9 na 100 dorosłych osób miało kiedyś w życiu poważne myśli o samobójstwie. Takie myśli nie oznaczają słabości i nie są Twoją winą." },
+        { "type": "heading", "text": "Dlaczego tak się dzieje" },
+        { "type": "paragraph", "text": "Takie myśli często pojawiają się, gdy ból wydaje się większy niż to, jak umiemy sobie z nim radzić. Silny ból sprawia też, że trudno dostrzec inne wyjścia." },
+        { "type": "heading", "text": "Może być lepiej" },
+        { "type": "paragraph", "text": "Najtrudniejsze chwile często mijają w ciągu minut lub godzin. Ból, który za nimi stoi, może trwać dłużej, ale z czasem i ze wsparciem może słabnąć. Wiele osób czuło się równie źle, a potem poczuło się lepiej." },
+        { "type": "heading", "text": "Jak może pomóc ta aplikacja" },
+        { "type": "bullets", "items": [
+          "Plan: Twoje własne kroki do zachowania bezpieczeństwa, gdy przyjdą te myśli.",
+          "Poradnik: krótkie teksty o tym, jak sobie radzić, jak wracać do sił i jak pomóc komuś innemu.",
+          "Pilna pomoc: osoby i miejsca, z którymi możesz się skontaktować od razu."
+        ] },
+        { "type": "note", "text": "Ta aplikacja nie zastępuje opieki lekarskiej, terapii ani innej pomocy specjalistycznej." }
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Jak sobie radzić",
+      "headline": "Jak sobie radzić z myślami samobójczymi",
+      "blocks": [
+        { "type": "paragraph", "text": "Spróbuj jednej rzeczy z tej strony. Nie musisz robić wszystkiego. Jeśli czujesz, że możesz ulec tym myślom, szukaj pomocy teraz." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Daj sobie czas" },
+        { "type": "paragraph", "text": "Obiecaj sobie, że przez następne 24 godziny nic sobie nie zrobisz. Jeśli to za długo, zacznij od dziesięciu minut. Potem obiecaj to sobie jeszcze raz. Myśl to nie czyn i nie musisz dziś o niczym decydować." },
+        { "type": "heading", "text": "Odsuń się od niebezpieczeństwa" },
+        { "type": "paragraph", "text": "Idź tam, gdzie nie ma rzeczy, którymi możesz zrobić sobie krzywdę, albo poproś kogoś, żeby je zabrał. Unikaj alkoholu i narkotyków. Przez nie trudniej zachować bezpieczeństwo." },
+        { "type": "heading", "text": "Bądź z kimś" },
+        { "type": "paragraph", "text": "Powiedz o tym komuś, komu ufasz, i zostań blisko tej osoby albo w kontakcie telefonicznym. Możesz powiedzieć: „Mam myśli samobójcze. Proszę, zostań ze mną”. Jeśli jedna osoba nie może pomóc, spróbuj z kolejną." },
+        { "type": "planSection", "section": "contacts" },
+        { "type": "heading", "text": "Korzystaj ze swojego planu bezpieczeństwa" },
+        { "type": "paragraph", "text": "Zacznij od góry i idź po kolei. Zrób coś, co już kiedyś pomogło. Spójrz na swoje powody, by żyć. Idź tam, gdzie są ludzie. Jeśli to nie wystarczy, otwórz zakładkę Pilna pomoc." },
+        { "type": "planSection", "section": "coping" },
+        { "type": "planSection", "section": "reasonsToLive" },
+        { "type": "heading", "text": "Zrób coś odwrotnego" },
+        { "type": "paragraph", "text": "Zły nastrój może popychać Cię do rzeczy, po których jest jeszcze gorzej. Jeśli chcesz się odizolować, usiądź w pobliżu ludzi. Jeśli chcesz zostać w łóżku, wstań na pięć minut." },
+        { "type": "heading", "text": "Rozwiąż jeden mały problem" },
+        { "type": "paragraph", "text": "Zapisz, co Cię martwi. Wybierz najmniejszy problem i poproś kogoś o pomoc. Większe mogą poczekać, aż łatwiej będzie Ci myśleć." }
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Powrót do sił",
+      "headline": "Powrót do sił po kryzysie",
+      "blocks": [
+        { "type": "paragraph", "text": "Zdrowienie wymaga czasu, a trudne dni mogą wracać. To nie jest porażka. Jeśli te myśli wrócą, skorzystaj ze swojego planu bezpieczeństwa albo otwórz zakładkę Pilna pomoc." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Skorzystaj z pomocy specjalistów" },
+        { "type": "paragraph", "text": "Pomóc może lekarz, psychoterapeuta lub psychiatra. Myśli samobójcze często wiążą się z depresją, innymi chorobami lub trudnymi wydarzeniami w życiu. Terapia i leki pomagają wielu osobom. W grupie wsparcia możesz spotkać ludzi, którzy to rozumieją." },
+        { "type": "paragraph", "text": "Jeśli po rozpoczęciu brania leku przeciwdepresyjnego albo po zmianie leku lub dawki czujesz się gorzej, od razu powiedz o tym lekarzowi. Nie odstawiaj leku na własną rękę." },
+        { "type": "heading", "text": "Trzymaj się prostego rytmu dnia" },
+        { "type": "paragraph", "text": "Wstawaj i kładź się spać codziennie mniej więcej o tej samej porze. Zaplanuj kilka drobnych rzeczy, takich jak posiłek, prysznic czy spacer." },
+        { "type": "heading", "text": "Zadbaj o siebie" },
+        { "type": "bullets", "items": [
+          "Daj sobie dość czasu na sen.",
+          "Jedz regularnie.",
+          "Ruszaj się, choćby przez kilka minut.",
+          "Spędzaj trochę czasu w świetle dziennym.",
+          "Utrzymuj kontakt z ludźmi, którzy Cię wspierają."
+        ] },
+        { "type": "heading", "text": "Poznaj swoje sygnały ostrzegawcze" },
+        { "type": "paragraph", "text": "Zwróć uwagę na myśli, nastroje, ludzi, miejsca lub sytuacje, które pojawiają się przed kryzysem, i zapisz je w swoim planie bezpieczeństwa. Czego możesz, tego unikaj. Na resztę przygotuj sobie sposób: zdecyduj, co wtedy zrobisz." },
+        { "type": "planSection", "section": "warningSigns" },
+        { "type": "heading", "text": "Na co uważać" },
+        { "type": "bullets", "items": [
+          "Długa samotność.",
+          "Alkohol i narkotyki.",
+          "Rzeczy, po których zwykle czujesz się gorzej.",
+          "Ciągłe wracanie myślami do samobójstwa. Jeśli tak się dzieje, porozmawiaj z kimś albo zrób coś ze swojego planu bezpieczeństwa."
+        ] }
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Plan bezpieczeństwa",
+      "headline": "Jak zrobić plan bezpieczeństwa",
+      "blocks": [
+        { "type": "paragraph", "text": "Plan bezpieczeństwa to krótka lista kroków na czas, gdy masz myśli samobójcze. Zacznij od pierwszego kroku i idź dalej, aż poczujesz się bezpiecznie. Zakładkę Pilna pomoc możesz otworzyć w każdej chwili." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Jak zacząć" },
+        { "type": "paragraph", "text": "Napisz plan bezpieczeństwa, kiedy czujesz się spokojniej. Jeśli możesz, zrób to z terapeutą, lekarzem lub osobą dyżurującą w telefonie zaufania. Możesz też zacząć samodzielnie i pokazać plan komuś później. Badania wykazały, że plan bezpieczeństwa może pomóc nie ulec myślom samobójczym." },
+        { "type": "heading", "text": "Co zapisać" },
+        { "type": "numbered", "items": [
+          "Sygnały ostrzegawcze: myśli, uczucia, sytuacje lub zachowania, które mówią Ci, że może zaczynać się kryzys.",
+          "Sposoby radzenia sobie: rzeczy, które możesz zrobić samodzielnie i które pomagają Ci nie ulec tym myślom.",
+          "Powody, by żyć: ludzie, sprawy i nadzieje, które są dla Ciebie najważniejsze.",
+          "Kontakty: przyjaciele, rodzina i specjaliści, do których możesz zadzwonić.",
+          "Miejsca, by oderwać myśli: bezpieczne miejsca, w których są inni ludzie.",
+          "Bezpieczne otoczenie: jak odsuniesz od siebie rzeczy, którymi możesz zrobić sobie krzywdę, i kto w tym pomoże.",
+          "Inne: wszystko, o czym jeszcze chcesz pamiętać."
+        ] },
+        { "type": "heading", "text": "Żeby plan pomagał" },
+        { "type": "bullets", "items": [
+          "Pisz własnymi słowami.",
+          "Wybierz kroki, które naprawdę dasz radę zrobić w zły dzień.",
+          "Zmień plan, kiedy coś przestaje pomagać.",
+          "Powiedz komuś, komu ufasz, że masz plan bezpieczeństwa."
+        ] },
+        { "type": "note", "text": "Jeśli możesz, korzystaj z planu bezpieczeństwa razem z pomocą specjalistów. Plan jej nie zastępuje." }
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Jak pomóc komuś",
+      "headline": "Jak pomóc komuś, kto myśli o samobójstwie",
+      "blocks": [
+        { "type": "paragraph", "text": "Osoby, które myślą o samobójstwie, często chcą, żeby skończył się ból, a nie życie. Możesz pomóc, pytając, słuchając i pozostając w kontakcie." },
+        { "type": "heading", "text": "Jeśli ta osoba jest teraz w niebezpieczeństwie" },
+        { "type": "bullets", "items": [
+          "Zadzwoń pod numer alarmowy albo jedź z nią na szpitalny oddział ratunkowy.",
+          "Zostań z nią albo znajdź kogoś, kto może z nią być.",
+          "Zabierz rzeczy, którymi może zrobić sobie krzywdę, jeśli możesz to zrobić bezpiecznie."
+        ] },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Sygnały ostrzegawcze" },
+        { "type": "paragraph", "text": "Traktuj poważnie każdy sygnał, zwłaszcza jeśli jest nowy lub coraz silniejszy." },
+        { "type": "bullets", "items": [
+          "Mówienie, że chce umrzeć, lub szukanie sposobów, by to zrobić.",
+          "Poczucie beznadziei, sytuacji bez wyjścia, bólu nie do zniesienia lub bycia ciężarem dla innych.",
+          "Unikanie ludzi lub utrata zainteresowania tym, co było ważne.",
+          "Picie większej ilości alkoholu lub częstsze sięganie po narkotyki.",
+          "Duże zmiany nastroju, snu lub jedzenia.",
+          "Silny lęk lub złość albo podejmowanie niebezpiecznego ryzyka.",
+          "Żegnanie się lub oddawanie ważnych rzeczy.",
+          "Nagły spokój po bardzo złym okresie."
+        ] },
+        { "type": "heading", "text": "Zapytaj wprost" },
+        { "type": "paragraph", "text": "Możesz powiedzieć: „Czy masz myśli samobójcze?”. Badania pokazują, że takie pytanie nie nasila tych myśli." },
+        { "type": "paragraph", "text": "Jeśli odpowie, że tak, zapytaj, czy wie, jak i kiedy chce to zrobić i czy ma to, czego chce użyć. Jeśli choć na jedno z tych pytań odpowie „tak”, od razu szukaj pomocy. Jeśli nie, nadal potrzebuje wsparcia, i to wkrótce." },
+        { "type": "heading", "text": "Słuchaj" },
+        { "type": "bullets", "items": [
+          "Zachowaj spokój i pozwól tej osobie mówić o tym, co czuje.",
+          "Powiedz, że Ci na niej zależy i że można dostać pomoc.",
+          "Nie oceniaj, nie kłóć się i nie prowokuj do działania.",
+          "Nie obiecuj, że zachowasz to w tajemnicy."
+        ] },
+        { "type": "heading", "text": "Pomóż jej zachować bezpieczeństwo" },
+        { "type": "bullets", "items": [
+          "Zaproponuj, że przechowasz lub zamkniesz rzeczy, którymi może zrobić sobie krzywdę.",
+          "Pomóż jej znaleźć lekarza lub terapeutę. Zaproponuj, że pójdziesz razem z nią.",
+          "Zadzwoń pod telefon zaufania i poproś o radę. Możesz to zrobić, nawet jeśli to nie Ty jesteś w kryzysie.",
+          "Pytaj, jak się czuje, także po kryzysie."
+        ] },
+        { "type": "heading", "text": "Jeśli bierze lek przeciwdepresyjny" },
+        { "type": "paragraph", "text": "Leki przeciwdepresyjne pomagają wielu osobom. U niektórych, głównie przed 25. rokiem życia, myśli samobójcze mogą się jednak nasilić w pierwszych tygodniach lub przy zmianie dawki. Bądź uważnie obok i mów lekarzowi tej osoby o każdej zmianie. Nie powinna odstawiać leku na własną rękę." },
+        { "type": "heading", "text": "Zadbaj o siebie" },
+        { "type": "paragraph", "text": "Wspieranie kogoś bywa trudne. Odpoczywaj i porozmawiaj z kimś o tym, co czujesz. Możesz pomóc, ale nie masz wpływu na wszystko, co zrobi druga osoba." }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Bezpieczne otoczenie",
+      "headline": "Jak zadbać o bezpieczne otoczenie",
+      "blocks": [
+        { "type": "paragraph", "text": "Najsilniejsze impulsy często mijają. Gdy niebezpieczne rzeczy są daleko, zyskujesz czas, żeby impuls minął. Jeśli tam, gdzie jesteś, nie czujesz się bezpiecznie, idź do kogoś albo otwórz zakładkę Pilna pomoc." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Poproś kogoś o pomoc" },
+        { "type": "paragraph", "text": "Poproś kogoś, komu ufasz, żeby zabrał niebezpieczne rzeczy lub zamknął je na klucz. Jeśli myślisz o konkretnym sposobie zrobienia sobie krzywdy, powiedz o tym, żeby było wiadomo, co zabrać najpierw. Możesz powiedzieć: „Czy możesz przechować dla mnie parę rzeczy, aż poczuję się bezpieczniej?”." },
+        { "type": "heading", "text": "Co usunąć z zasięgu" },
+        { "type": "bullets", "items": [
+          "Leki: trzymaj w domu tylko niewielką ilość. Zaufana osoba może przechować resztę i dawać Ci to, co przepisał lekarz. Nie odstawiaj leków, których potrzebujesz. W aptece pomogą Ci z mniejszymi opakowaniami i z lekami, których już nie używasz.",
+          "Broń palna: najbezpieczniej trzymać ją poza domem, w legalnym i zabezpieczonym miejscu. Jeśli to niemożliwe, ktoś inny powinien ją zamknąć i zachować klucz.",
+          "Alkohol i narkotyki: trzymaj w domu jak najmniej albo wcale.",
+          "Ostre przedmioty: poproś kogoś, żeby je przechował lub zamknął.",
+          "Wszystko inne, czego użycie przyszło Ci na myśl."
+        ] },
+        { "type": "heading", "text": "Omijaj niebezpieczne miejsca" },
+        { "type": "paragraph", "text": "Jeśli jest miejsce, w którym możesz zrobić sobie krzywdę, na razie go unikaj albo idź tam tylko z kimś." },
+        { "type": "heading", "text": "Zapisz to w planie bezpieczeństwa" },
+        { "type": "paragraph", "text": "W zakładce Plan, w części Bezpieczne otoczenie, zapisz, co odsuniesz i kto pomoże. Nie bierz tych rzeczy z powrotem, dopóki przez jakiś czas nie będziesz czuć się bezpiecznie. Zdecydujcie o tym razem z osobą, która Ci pomaga." },
+        { "type": "planSection", "section": "environment" }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Przydatne strony",
+      "headline": "Więcej pomocy",
+      "blocks": [
+        { "type": "paragraph", "text": "Żeby porozmawiać z kimś teraz, otwórz zakładkę Pilna pomoc." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Telefony zaufania na świecie" },
+        { "type": "link", "text": "Find A Helpline: wyszukiwanie według kraju (wiele języków)", "url": "https://findahelpline.com/" },
+        { "type": "heading", "text": "Dla Ciebie" },
+        { "type": "link", "text": "Światowa Organizacja Zdrowia: ilustrowany poradnik radzenia sobie ze stresem z ćwiczeniami audio (wiele języków)", "url": "https://www.who.int/publications/i/item/9789240003927" },
+        { "type": "link", "text": "Now Matters Now: umiejętności na bardzo trudne chwile (po angielsku)", "url": "https://nowmattersnow.org/learn-skills/" },
+        { "type": "link", "text": "HelpGuide: jak radzić sobie z myślami samobójczymi (po angielsku)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal" },
+        { "type": "heading", "text": "Dla osób, które chcą pomóc komuś innemu" },
+        { "type": "link", "text": "HelpGuide: jak pomóc i jak rozmawiać (po angielsku)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips" },
+        { "type": "link", "text": "International Association for Suicide Prevention: wsparcie w kryzysie (po angielsku)", "url": "https://www.iasp.info/suicidalthoughts/" },
+        { "type": "note", "text": "Te strony prowadzą inne organizacje, a na niektórych są reklamy. Podane tam numery telefonów mogą być z innego kraju. Numery w Twoim kraju znajdziesz w zakładce Pilna pomoc." }
+      ]
+    }
+  ]
+}

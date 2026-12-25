@@ -1,0 +1,202 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Za začetek",
+      "headline": "Niste sami",
+      "blocks": [
+        { "type": "paragraph", "text": "Če razmišljate o samomoru, lahko dobite pomoč takoj. Zavihek Pomoč v stiski pokaže, na koga se lahko obrnete." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Tudi drugi so se tako počutili" },
+        { "type": "paragraph", "text": "V raziskavi v 17 državah je približno 9 od 100 odraslih kdaj v življenju resno razmišljalo o samomoru. Take misli ne pomenijo šibkosti in niso vaša krivda." },
+        { "type": "heading", "text": "Zakaj se to zgodi" },
+        { "type": "paragraph", "text": "Take misli pogosto pridejo, ko se bolečina zdi večja od tega, kar zmoremo. Zaradi hude bolečine je tudi težko videti druge možnosti." },
+        { "type": "heading", "text": "Lahko postane bolje" },
+        { "type": "paragraph", "text": "Najhujši trenutki pogosto minejo v nekaj minutah ali urah. Bolečina za njimi lahko traja dlje, vendar se s časom in podporo lahko omili. Mnogim je bilo tako hudo, pozneje pa jim je bilo bolje." },
+        { "type": "heading", "text": "Kako vam lahko pomaga ta aplikacija" },
+        { "type": "bullets", "items": [
+          "Načrt: vaš varnostni načrt z lastnimi koraki za takrat, ko pridejo te misli.",
+          "Vodnik: kratka besedila o tem, kako prebroditi hude trenutke, kako okrevati in kako pomagati nekomu drugemu.",
+          "Pomoč v stiski: ljudje, na katere se lahko obrnete takoj."
+        ] },
+        { "type": "note", "text": "Ta aplikacija ne nadomešča pomoči zdravnika, terapevta ali drugega strokovnjaka." }
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Kako prebroditi hude trenutke",
+      "headline": "Kaj lahko naredite, ko razmišljate o samomoru",
+      "blocks": [
+        { "type": "paragraph", "text": "Poskusite eno stvar s te strani. Ni vam treba narediti vsega. Če čutite, da bi si lahko kaj naredili, poiščite pomoč takoj." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Dajte si čas" },
+        { "type": "paragraph", "text": "Obljubite si, da si v naslednjih 24 urah ne boste nič naredili. Če se vam to zdi predolgo, začnite z desetimi minutami. Potem si to obljubite znova. Misel ni dejanje in danes vam ni treba o ničemer odločati." },
+        { "type": "heading", "text": "Umaknite se od nevarnosti" },
+        { "type": "paragraph", "text": "Pojdite nekam, kjer ni stvari, s katerimi bi si lahko škodovali, ali prosite nekoga, naj jih odnese. Izogibajte se alkoholu in drogam. Z njimi je težje ostati na varnem." },
+        { "type": "heading", "text": "Bodite z nekom" },
+        { "type": "paragraph", "text": "Povejte nekomu, ki mu zaupate, in ostanite v njegovi bližini ali z njim po telefonu. Lahko rečete: »Razmišljam o samomoru. Prosim, ostani z mano.« Če ena oseba ne more pomagati, poskusite z drugo." },
+        { "type": "planSection", "section": "contacts" },
+        { "type": "heading", "text": "Sledite svojemu varnostnemu načrtu" },
+        { "type": "paragraph", "text": "Začnite na vrhu in pojdite navzdol. Naredite nekaj, kar je že kdaj pomagalo. Poglejte svoje razloge za življenje. Pojdite nekam med ljudi. Če to ni dovolj, odprite zavihek Pomoč v stiski." },
+        { "type": "planSection", "section": "coping" },
+        { "type": "planSection", "section": "reasonsToLive" },
+        { "type": "heading", "text": "Naredite nasprotno" },
+        { "type": "paragraph", "text": "Slabo razpoloženje vas lahko vleče k stvarem, po katerih je še huje. Če bi se radi umaknili od vseh, sedite nekam blizu ljudi. Če bi radi ostali v postelji, vstanite za pet minut." },
+        { "type": "heading", "text": "Rešite eno majhno težavo" },
+        { "type": "paragraph", "text": "Zapišite, kaj vas teži. Izberite najmanjšo težavo in prosite nekoga, naj vam pri njej pomaga. Večje lahko počakajo, dokler ne boste lažje razmišljali." }
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Okrevanje",
+      "headline": "Okrevanje po krizi",
+      "blocks": [
+        { "type": "paragraph", "text": "Okrevanje potrebuje čas in težki dnevi se lahko vrnejo. To ne pomeni neuspeha. Če se misli vrnejo, uporabite svoj varnostni načrt ali odprite zavihek Pomoč v stiski." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Poiščite strokovno pomoč" },
+        { "type": "paragraph", "text": "Pomaga lahko zdravnik, terapevt ali psihiater. Misli na samomor so pogosto povezane z depresijo, drugimi boleznimi ali težkimi dogodki v življenju. Terapija in zdravila pomagajo mnogim. V podporni skupini lahko spoznate ljudi, ki to razumejo." },
+        { "type": "paragraph", "text": "Če se po začetku ali spremembi zdravljenja z antidepresivom počutite slabše, to takoj povejte svojemu zdravniku. Zdravila ne prenehajte jemati na svojo roko." },
+        { "type": "heading", "text": "Držite se preprostega ritma" },
+        { "type": "paragraph", "text": "Vstajajte in hodite spat vsak dan ob približno istem času. Načrtujte nekaj majhnih stvari, na primer obrok, prho ali sprehod." },
+        { "type": "heading", "text": "Poskrbite zase" },
+        { "type": "bullets", "items": [
+          "Vzemite si dovolj časa za spanje.",
+          "Jejte redno.",
+          "Gibajte se, četudi samo nekaj minut.",
+          "Nekaj časa preživite na dnevni svetlobi.",
+          "Ostanite v stiku z ljudmi, ki vas podpirajo."
+        ] },
+        { "type": "heading", "text": "Spoznajte svoje opozorilne znake" },
+        { "type": "paragraph", "text": "Bodite pozorni na misli, razpoloženja, ljudi, kraje ali okoliščine, ki se pojavijo pred krizo, in jih zapišite v svoj varnostni načrt. Čemur se lahko, se izognite. Za ostalo se odločite, kaj boste naredili." },
+        { "type": "planSection", "section": "warningSigns" },
+        { "type": "heading", "text": "Na kaj morate paziti" },
+        { "type": "bullets", "items": [
+          "Dolgo časa brez družbe.",
+          "Alkohol in droge.",
+          "Stvari, po katerih se običajno počutite slabše.",
+          "Misli na samomor, ki se kar naprej vračajo. V tem primeru se z nekom pogovorite ali naredite nekaj iz svojega varnostnega načrta."
+        ] }
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Varnostni načrt",
+      "headline": "Kako pripraviti varnostni načrt",
+      "blocks": [
+        { "type": "paragraph", "text": "Varnostni načrt je kratek seznam korakov za takrat, ko razmišljate o samomoru. Začnite s prvim korakom in nadaljujte, dokler se ne počutite varno. Zavihek Pomoč v stiski lahko odprete kadar koli." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Kako začeti" },
+        { "type": "paragraph", "text": "Varnostni načrt napišite, ko vam je lažje. Če lahko, ga pripravite s terapevtom, z zdravnikom ali s svetovalcem na telefonu za pomoč. Začnete lahko tudi sami in ga nekomu pokažete pozneje. Raziskave so pokazale, da varnostni načrt lahko pomaga, da človek ne popusti mislim na samomor." },
+        { "type": "heading", "text": "Kaj zapisati" },
+        { "type": "numbered", "items": [
+          "Opozorilni znaki: misli, občutki, okoliščine ali vedenje, po katerih prepoznate, da se morda začenja kriza.",
+          "Kaj mi pomaga: kaj lahko naredite sami, da mislim ne bi popustili.",
+          "Razlogi za življenje: ljudje, stvari in upanja, ki so vam najpomembnejši.",
+          "Stiki: prijatelji, družina in strokovnjaki, ki jih lahko pokličete.",
+          "Kje pridem na druge misli: varni kraji, kjer so tudi drugi ljudje.",
+          "Varno okolje: kako boste umaknili stvari, s katerimi bi si lahko škodovali, in kdo vam bo pri tem pomagal.",
+          "Drugo: vse ostalo, kar si želite zapomniti."
+        ] },
+        { "type": "heading", "text": "Da bo načrt pomagal" },
+        { "type": "bullets", "items": [
+          "Pišite s svojimi besedami.",
+          "Izberite korake, ki jih res zmorete tudi na slab dan.",
+          "Ko kaj neha pomagati, spremenite načrt.",
+          "Povejte nekomu, ki mu zaupate, da imate varnostni načrt."
+        ] },
+        { "type": "note", "text": "Če lahko, varnostni načrt uporabljajte skupaj s strokovno pomočjo. Načrt je ne nadomešča." }
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Kako pomagati drugemu",
+      "headline": "Kako pomagati nekomu, ki razmišlja o samomoru",
+      "blocks": [
+        { "type": "paragraph", "text": "Ljudje, ki razmišljajo o samomoru, pogosto želijo, da bi minila bolečina, ne življenje. Pomagate lahko tako, da vprašate, poslušate in ostanete v stiku." },
+        { "type": "heading", "text": "Če je oseba zdaj v nevarnosti" },
+        { "type": "bullets", "items": [
+          "Pokličite številko za klic v sili ali pojdite z njo v urgentni center.",
+          "Ostanite z njo ali poiščite nekoga, ki lahko.",
+          "Umaknite stvari, s katerimi bi si lahko škodovala, če lahko to storite varno."
+        ] },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Opozorilni znaki" },
+        { "type": "paragraph", "text": "Vsak znak vzemite resno, še posebej, če je nov ali vse močnejši." },
+        { "type": "bullets", "items": [
+          "Govori, da želi umreti, ali išče načine, kako bi to storila.",
+          "Čuti brezup, brezizhodnost ali neznosno bolečino ali ima občutek, da je drugim v breme.",
+          "Umika se ljudem ali izgublja zanimanje za stvari, ki so ji bile pomembne.",
+          "Pije več alkohola ali jemlje več drog.",
+          "Močno se ji spremenijo razpoloženje, spanje ali prehranjevanje.",
+          "Čuti hudo tesnobo ali jezo ali nevarno tvega.",
+          "Poslavlja se ali razdaja stvari, ki so ji pomembne.",
+          "Po zelo hudem obdobju se nenadoma umiri."
+        ] },
+        { "type": "heading", "text": "Vprašajte naravnost" },
+        { "type": "paragraph", "text": "Lahko rečete: »Ali razmišljaš o samomoru?« Raziskave kažejo, da takšno vprašanje teh misli ne poslabša." },
+        { "type": "paragraph", "text": "Če odgovori z da, vprašajte, ali ve, kako in kdaj bi to storila, in ali ima stvari, ki bi jih uporabila. Če karkoli od tega drži, takoj poiščite pomoč. Če ne, vseeno kmalu potrebuje podporo." },
+        { "type": "heading", "text": "Poslušajte" },
+        { "type": "bullets", "items": [
+          "Ostanite mirni in pustite, da govori o tem, kako se počuti.",
+          "Povejte ji, da vam je mar zanjo in da pomoč obstaja.",
+          "Ne obsojajte, ne prepirajte se in je ne izzivajte k dejanju.",
+          "Ne obljubljajte, da boste to ohranili v skrivnosti."
+        ] },
+        { "type": "heading", "text": "Pomagajte ji ostati na varnem" },
+        { "type": "bullets", "items": [
+          "Ponudite, da boste shranili ali zaklenili stvari, s katerimi bi si lahko škodovala.",
+          "Pomagajte ji najti zdravnika ali terapevta. Ponudite, da greste z njo.",
+          "Za nasvet pokličite telefon za pomoč v stiski. To lahko naredite, tudi če niste v krizi vi.",
+          "Še naprej jo sprašujte, kako je, tudi po krizi."
+        ] },
+        { "type": "heading", "text": "Če jemlje antidepresiv" },
+        { "type": "paragraph", "text": "Antidepresivi pomagajo mnogim. Pri nekaterih, večinoma mlajših od 25 let, pa se misli na samomor lahko okrepijo v prvih tednih ali ob spremembi odmerka. Bodite pozorni in vsako spremembo povejte njenemu zdravniku. Zdravila naj ne preneha jemati na svojo roko." },
+        { "type": "heading", "text": "Poskrbite tudi zase" },
+        { "type": "paragraph", "text": "Podpirati nekoga je lahko težko. Počivajte in se z nekom pogovorite o tem, kako se počutite. Lahko pomagate, ne morete pa nadzorovati, kaj naredi nekdo drug." }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Varno okolje",
+      "headline": "Kako poskrbeti za varno okolje",
+      "blocks": [
+        { "type": "paragraph", "text": "Najmočnejši vzgibi pogosto minejo. Če so nevarne stvari daleč, imate več časa, da vzgib mine. Če se tam, kjer ste, ne počutite varno, pojdite k nekomu ali odprite zavihek Pomoč v stiski." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Prosite nekoga za pomoč" },
+        { "type": "paragraph", "text": "Prosite nekoga, ki mu zaupate, naj nevarne stvari odnese ali zaklene. Če razmišljate o določenem načinu, kako bi si škodovali, mu to povejte, da bo vedel, kaj odnesti najprej. Lahko rečete: »Mi lahko shraniš nekaj stvari, dokler mi ne bo lažje in bolj varno?«" },
+        { "type": "heading", "text": "Kaj umakniti" },
+        { "type": "bullets", "items": [
+          "Zdravila: doma imejte samo majhno količino. Preostalo lahko hrani nekdo, ki mu zaupate, in vam daje, kar imate predpisano. Ne prenehajte jemati zdravil, ki jih potrebujete. V lekarni vam lahko pomagajo z manjšimi količinami in z zdravili, ki jih ne uporabljate več.",
+          "Strelno orožje: najvarneje je, da ni doma, ampak na zakonitem in varnem mestu. Če to ni mogoče, naj ga zaklene nekdo drug in obdrži ključ.",
+          "Alkohol in droge: doma imejte čim manj ali nič.",
+          "Ostri predmeti: prosite nekoga, naj jih shrani ali zaklene.",
+          "Vse drugo, kar ste pomislili uporabiti."
+        ] },
+        { "type": "heading", "text": "Izogibajte se nevarnim krajem" },
+        { "type": "paragraph", "text": "Če obstaja kraj, kjer bi si lahko škodovali, se mu za zdaj izogibajte ali pojdite tja samo z nekom." },
+        { "type": "heading", "text": "Zapišite v svoj varnostni načrt" },
+        { "type": "paragraph", "text": "V zavihku Načrt, v delu Varno okolje, zapišite, kaj boste umaknili in kdo vam bo pomagal. Stvari ne jemljite nazaj, dokler se nekaj časa ne počutite varno. O tem se odločite skupaj z osebo, ki vam pomaga." },
+        { "type": "planSection", "section": "environment" }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Koristne strani",
+      "headline": "Več pomoči",
+      "blocks": [
+        { "type": "paragraph", "text": "Če se želite z nekom pogovoriti zdaj, odprite zavihek Pomoč v stiski." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Telefoni za pomoč po svetu" },
+        { "type": "link", "text": "Find A Helpline: iskanje po državah (veliko jezikov)", "url": "https://findahelpline.com/" },
+        { "type": "heading", "text": "Za vas" },
+        { "type": "link", "text": "Svetovna zdravstvena organizacija: slikovni vodnik za obvladovanje stresa z zvočnimi vajami (veliko jezikov)", "url": "https://www.who.int/publications/i/item/9789240003927" },
+        { "type": "link", "text": "Now Matters Now: veščine za zelo težke trenutke (v angleščini)", "url": "https://nowmattersnow.org/learn-skills/" },
+        { "type": "link", "text": "HelpGuide: kaj narediti, ko razmišljate o samomoru (v angleščini)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal" },
+        { "type": "heading", "text": "Za pomoč nekomu drugemu" },
+        { "type": "link", "text": "HelpGuide: kako pomagati in kako se pogovoriti (v angleščini)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips" },
+        { "type": "link", "text": "International Association for Suicide Prevention: podpora v krizi (v angleščini)", "url": "https://www.iasp.info/suicidalthoughts/" },
+        { "type": "note", "text": "Te spletne strani vodijo druge organizacije in na nekaterih so oglasi. Telefonske številke na njih so lahko za drugo državo. Številke za svojo državo najdete v zavihku Pomoč v stiski." }
+      ]
+    }
+  ]
+}

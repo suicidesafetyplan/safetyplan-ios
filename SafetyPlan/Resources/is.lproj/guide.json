@@ -1,0 +1,202 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Yfirlit",
+      "headline": "Enginn þarf að vera einn með svona hugsanir",
+      "blocks": [
+        {"type": "paragraph", "text": "Ef þú ert með sjálfsvígshugsanir getur þú fengið hjálp núna. Undir „Hjálp strax“ sérðu hverja þú getur haft samband við."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Öðrum hefur liðið svona"},
+        {"type": "paragraph", "text": "Í rannsókn sem náði til 17 landa höfðu um 9 af hverjum 100 fullorðnum einhvern tíma á ævinni hugsað alvarlega um sjálfsvíg. Slíkar hugsanir eru ekki merki um veikleika og þær eru ekki þér að kenna."},
+        {"type": "heading", "text": "Af hverju þetta gerist"},
+        {"type": "paragraph", "text": "Þessar hugsanir koma oft þegar sársaukinn virðist meiri en þú ræður við. Mikill sársauki getur líka gert erfitt að sjá aðrar leiðir."},
+        {"type": "heading", "text": "Þetta getur batnað"},
+        {"type": "paragraph", "text": "Erfiðustu stundirnar líða oft hjá á nokkrum mínútum eða klukkustundum. Sársaukinn að baki getur varað lengur, en hann getur minnkað með tíma og stuðningi. Mörgum hefur liðið svona illa og síðar liðið betur."},
+        {"type": "heading", "text": "Hvernig appið getur hjálpað"},
+        {"type": "bullets", "items": [
+          "Áætlun: þín eigin skref til að fylgja þegar hugsanirnar koma.",
+          "Fræðsla: stuttar síður um hvað þú getur gert, um bata og um að hjálpa öðrum.",
+          "Hjálp strax: fólk sem þú getur haft samband við núna."
+        ]},
+        {"type": "note", "text": "Appið kemur ekki í staðinn fyrir hjálp frá lækni, sálfræðingi eða öðru fagfólki."}
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Þegar þetta er erfitt",
+      "headline": "Að takast á við sjálfsvígshugsanir",
+      "blocks": [
+        {"type": "paragraph", "text": "Prófaðu eitt af því sem er á þessari síðu. Þú þarft ekki að gera það allt. Ef þú gætir látið undan hugsununum skaltu fá hjálp núna."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Gefðu þessu tíma"},
+        {"type": "paragraph", "text": "Lofaðu þér því að láta ekki undan þessum hugsunum næstu 24 klukkustundirnar. Ef það virðist of langur tími skaltu byrja á tíu mínútum. Lofaðu því svo aftur. Hugsun er ekki það sama og að gera eitthvað, og þú þarft ekki að ákveða neitt í dag."},
+        {"type": "heading", "text": "Farðu frá hættunni"},
+        {"type": "paragraph", "text": "Farðu þangað sem engir hlutir eru sem þú gætir skaðað þig með, eða biddu einhvern að taka þá. Slepptu áfengi og vímuefnum. Þau geta gert erfiðara að gæta öryggis."},
+        {"type": "heading", "text": "Vertu með einhverjum"},
+        {"type": "paragraph", "text": "Segðu einhverjum sem þú treystir frá þessu og vertu nálægt þeirri manneskju eða í símanum með henni. Þú getur sagt: „Ég er með sjálfsvígshugsanir. Viltu vera hjá mér?“ Ef ein manneskja getur ekki hjálpað skaltu leita til annarrar."},
+        {"type": "planSection", "section": "contacts"},
+        {"type": "heading", "text": "Fylgdu öryggisáætluninni þinni"},
+        {"type": "paragraph", "text": "Byrjaðu efst og haltu áfram niður. Gerðu eitthvað sem hefur hjálpað áður. Skoðaðu ástæður þínar til að lifa. Farðu þangað sem annað fólk er. Ef þetta dugar ekki skaltu opna „Hjálp strax“."},
+        {"type": "planSection", "section": "coping"},
+        {"type": "planSection", "section": "reasonsToLive"},
+        {"type": "heading", "text": "Gerðu hið gagnstæða"},
+        {"type": "paragraph", "text": "Þegar þér líður illa getur þig langað að gera hluti sem gera líðanina verri. Ef þig langar í einveru skaltu setjast nálægt fólki. Ef þig langar að vera áfram í rúminu skaltu fara á fætur í fimm mínútur."},
+        {"type": "heading", "text": "Leystu eitt lítið vandamál"},
+        {"type": "paragraph", "text": "Skrifaðu niður það sem veldur þér áhyggjum. Veldu minnsta vandamálið og biddu einhvern að hjálpa þér með það. Þau stærri geta beðið þar til þú átt auðveldara með að hugsa skýrt."}
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Bati",
+      "headline": "Bati eftir mjög erfiðan tíma",
+      "blocks": [
+        {"type": "paragraph", "text": "Það tekur tíma að líða betur og erfiðir dagar geta komið aftur. Það þýðir ekki að þér hafi mistekist. Ef hugsanirnar koma aftur skaltu nota öryggisáætlunina þína eða opna „Hjálp strax“."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Fáðu hjálp hjá fagfólki"},
+        {"type": "paragraph", "text": "Læknir, sálfræðingur eða geðlæknir getur hjálpað. Sjálfsvígshugsanir tengjast oft þunglyndi, öðrum veikindum eða erfiðum atburðum í lífinu. Samtalsmeðferð og lyf hjálpa mörgum. Í stuðningshópi getur þú hitt fólk sem skilur þig."},
+        {"type": "paragraph", "text": "Ef þér líður verr eftir að þú byrjar á þunglyndislyfi eða eftir að því er breytt skaltu láta lækninn þinn vita strax. Ekki hætta á lyfinu upp á eigin spýtur."},
+        {"type": "heading", "text": "Hafðu einfalda reglu á deginum"},
+        {"type": "paragraph", "text": "Farðu á fætur og í háttinn á svipuðum tíma á hverjum degi. Ákveddu nokkra litla hluti, til dæmis máltíð, sturtu eða göngutúr."},
+        {"type": "heading", "text": "Hugsaðu vel um þig"},
+        {"type": "bullets", "items": [
+          "Gefðu þér nægan tíma til að sofa.",
+          "Borðaðu reglulega.",
+          "Hreyfðu þig, þótt það sé bara í nokkrar mínútur.",
+          "Vertu svolítið úti í dagsbirtu.",
+          "Haltu sambandi við fólk sem styður þig."
+        ]},
+        {"type": "heading", "text": "Þekktu viðvörunarmerkin þín"},
+        {"type": "paragraph", "text": "Taktu eftir því hvaða hugsanir, skap, fólk, staðir eða aðstæður koma á undan því að þér líður mjög illa og skrifaðu það í öryggisáætlunina þína. Forðastu það sem þú getur. Ákveddu hvað þú ætlar að gera þegar þú mætir hinu."},
+        {"type": "planSection", "section": "warningSigns"},
+        {"type": "heading", "text": "Farðu varlega með"},
+        {"type": "bullets", "items": [
+          "Langa einveru.",
+          "Áfengi og vímuefni.",
+          "Það sem veldur því oftast að þér líður verr.",
+          "Hugsanir um sjálfsvíg sem koma aftur og aftur. Ef það gerist skaltu tala við einhvern eða gera eitthvað úr öryggisáætluninni þinni."
+        ]}
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Öryggisáætlun",
+      "headline": "Hvernig þú gerir öryggisáætlun",
+      "blocks": [
+        {"type": "paragraph", "text": "Öryggisáætlun er stuttur listi yfir skref til að fylgja þegar þú ert með sjálfsvígshugsanir. Byrjaðu á fyrsta skrefinu og haltu áfram þar til þú finnur til öryggis. Þú getur opnað „Hjálp strax“ hvenær sem er."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Hvernig þú byrjar"},
+        {"type": "paragraph", "text": "Skrifaðu áætlunina þegar þér líður skár. Gerðu hana með sálfræðingi, lækni eða ráðgjafa hjá hjálparsíma ef þú getur. Þú getur líka byrjað án aðstoðar og sýnt einhverjum hana seinna. Rannsóknir hafa sýnt að öryggisáætlun getur hjálpað fólki að láta ekki undan sjálfsvígshugsunum."},
+        {"type": "heading", "text": "Hvað þú skrifar"},
+        {"type": "numbered", "items": [
+          "Viðvörunarmerki: hugsanir, tilfinningar, aðstæður eða hegðun sem segja þér að þér gæti farið að líða mjög illa.",
+          "Það sem ég get gert: það sem þú getur gert án aðstoðar og hjálpar þér að láta ekki undan hugsununum.",
+          "Ástæður til að lifa: fólkið, hlutirnir og vonirnar sem skipta þig mestu máli.",
+          "Tengiliðir: vinir, fjölskylda og fagfólk sem þú getur hringt í.",
+          "Staðir til að dreifa huganum: öruggir staðir þar sem annað fólk er.",
+          "Öruggt umhverfi: hvernig þú heldur hlutum sem þú gætir skaðað þig með fjarri þér og hver hjálpar þér við það.",
+          "Annað: allt annað sem þú vilt muna."
+        ]},
+        {"type": "heading", "text": "Láttu áætlunina nýtast þér"},
+        {"type": "bullets", "items": [
+          "Notaðu þín eigin orð.",
+          "Veldu skref sem þú getur í raun tekið á slæmum degi.",
+          "Breyttu áætluninni þegar eitthvað hættir að hjálpa.",
+          "Segðu einhverjum sem þú treystir að þú sért með öryggisáætlun."
+        ]},
+        {"type": "note", "text": "Notaðu öryggisáætlunina samhliða hjálp frá fagfólki ef þú getur. Hún kemur ekki í staðinn fyrir þá hjálp."}
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Að hjálpa öðrum",
+      "headline": "Að hjálpa manneskju með sjálfsvígshugsanir",
+      "blocks": [
+        {"type": "paragraph", "text": "Fólk með sjálfsvígshugsanir vill oft ekki deyja heldur að sársaukinn hætti. Þú getur hjálpað með því að spyrja, hlusta og halda sambandi."},
+        {"type": "heading", "text": "Ef manneskjan er í hættu núna"},
+        {"type": "bullets", "items": [
+          "Hringdu í neyðarnúmerið eða farðu með henni á bráðamóttöku.",
+          "Vertu hjá henni eða finndu einhvern sem getur það.",
+          "Fjarlægðu hluti sem hún gæti skaðað sig með ef þú getur gert það án hættu."
+        ]},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Viðvörunarmerki"},
+        {"type": "paragraph", "text": "Taktu öll merki alvarlega, sérstaklega ef þau eru ný eða verða sterkari."},
+        {"type": "bullets", "items": [
+          "Að tala um að vilja deyja eða leita að leiðum til þess.",
+          "Vonleysi, óbærilegur sársauki eða sú tilfinning að engin leið sé út eða að vera byrði á öðrum.",
+          "Að draga sig í hlé eða missa áhuga á því sem hefur skipt máli.",
+          "Meiri notkun áfengis eða vímuefna.",
+          "Miklar breytingar á skapi, svefni eða matarvenjum.",
+          "Mikill kvíði eða reiði, eða að taka hættulega áhættu.",
+          "Að kveðja fólk eða gefa frá sér mikilvæga hluti.",
+          "Skyndileg ró eftir mjög erfiðan tíma."
+        ]},
+        {"type": "heading", "text": "Spurðu beint"},
+        {"type": "paragraph", "text": "Þú getur spurt: „Ertu með sjálfsvígshugsanir?“ Rannsóknir sýna að sjálfsvígshugsanir versna ekki við að spurt sé."},
+        {"type": "paragraph", "text": "Ef svarið er já skaltu spyrja hvort manneskjan sé með áætlun um það, hafi ákveðið tíma eða sé með hlutina sem hún myndi nota. Ef eitthvað af þessu á við skaltu fá hjálp strax. Ef ekki þarf hún samt stuðning fljótlega."},
+        {"type": "heading", "text": "Hlustaðu"},
+        {"type": "bullets", "items": [
+          "Haltu ró þinni og leyfðu henni að tala um hvernig henni líður.",
+          "Segðu henni að þér þyki vænt um hana og að hægt sé að fá hjálp.",
+          "Ekki dæma, ekki þræta og aldrei mana hana til að gera það.",
+          "Ekki lofa að halda þessu leyndu."
+        ]},
+        {"type": "heading", "text": "Hjálpaðu til við að tryggja öryggi hennar"},
+        {"type": "bullets", "items": [
+          "Bjóðstu til að geyma eða læsa inni hluti sem hún gæti skaðað sig með.",
+          "Hjálpaðu henni að finna lækni eða sálfræðing. Bjóðstu til að fara með henni.",
+          "Hringdu í hjálparsíma til að fá ráð. Þú getur gert það þótt þér líði ekki illa.",
+          "Haltu áfram að spyrja hvernig henni líður, líka þegar það versta er liðið hjá."
+        ]},
+        {"type": "heading", "text": "Ef manneskjan tekur þunglyndislyf"},
+        {"type": "paragraph", "text": "Þunglyndislyf hjálpa mörgum. En hjá sumum, aðallega fólki undir 25 ára, geta sjálfsvígshugsanir aukist fyrstu vikurnar eða þegar skammtinum er breytt. Fylgstu vel með og láttu lækninn vita af öllum breytingum. Manneskjan ætti ekki að hætta á lyfinu upp á eigin spýtur."},
+        {"type": "heading", "text": "Hugsaðu líka um þig"},
+        {"type": "paragraph", "text": "Það getur verið erfitt að styðja aðra. Hvíldu þig og talaðu við einhvern um hvernig þér líður. Þú getur hjálpað en þú getur ekki stjórnað því hvað önnur manneskja gerir."}
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Öruggt umhverfi",
+      "headline": "Að gera umhverfið öruggt",
+      "blocks": [
+        {"type": "paragraph", "text": "Sterkasta löngunin líður oft hjá. Ef hættulegir hlutir eru langt í burtu fær löngunin tíma til að líða hjá. Ef þú finnur ekki til öryggis þar sem þú ert skaltu fara til einhvers eða opna „Hjálp strax“."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Biddu einhvern um hjálp"},
+        {"type": "paragraph", "text": "Biddu einhvern sem þú treystir að fjarlægja hluti eða læsa þá inni. Ef þú hefur hugsað um ákveðna leið til að skaða þig skaltu segja frá því, svo að ljóst sé hvað þarf að fara fyrst. Þú getur sagt: „Geturðu geymt nokkra hluti fyrir mig þar til ég finn til meira öryggis?“"},
+        {"type": "heading", "text": "Hvað þarf að fjarlægja"},
+        {"type": "bullets", "items": [
+          "Lyf: hafðu aðeins lítið heima. Einhver sem þú treystir getur geymt afganginn og látið þig fá það sem læknirinn hefur ávísað. Ekki hætta á lyfjum sem þú þarft. Í apóteki getur þú fengið hjálp við að fá minna magn í einu og við að losna við lyf sem þú notar ekki lengur.",
+          "Skotvopn: öruggast er að hafa þau ekki heima, heldur á löglegum og öruggum stað. Ef það er ekki hægt ætti einhver annar að læsa þau inni og geyma lykilinn.",
+          "Áfengi og vímuefni: hafðu sem minnst heima, helst ekkert.",
+          "Beittir hlutir: biddu einhvern að geyma þá eða læsa þá inni.",
+          "Allt annað sem þú hefur hugsað um að nota."
+        ]},
+        {"type": "heading", "text": "Haltu þig frá hættulegum stöðum"},
+        {"type": "paragraph", "text": "Ef einhver staður er þar sem þú gætir skaðað þig skaltu forðast hann í bili eða fara þangað aðeins með öðrum."},
+        {"type": "heading", "text": "Skrifaðu það í öryggisáætlunina"},
+        {"type": "paragraph", "text": "Undir „Áætlun“, í hlutanum „Öruggt umhverfi“, skrifar þú hvað þú ætlar að fjarlægja og hver hjálpar þér. Ekki taka hlutina til baka fyrr en þú hefur fundið til öryggis í nokkurn tíma. Ákveddu það með manneskjunni sem hjálpar þér."},
+        {"type": "planSection", "section": "environment"}
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Tenglar",
+      "headline": "Meiri hjálp",
+      "blocks": [
+        {"type": "paragraph", "text": "Ef þú vilt tala við einhvern núna skaltu opna „Hjálp strax“."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Hjálparsímar um allan heim"},
+        {"type": "link", "text": "Find A Helpline: leit eftir löndum (mörg tungumál)", "url": "https://findahelpline.com/"},
+        {"type": "heading", "text": "Fyrir þig"},
+        {"type": "link", "text": "Alþjóðaheilbrigðismálastofnunin: myndskreyttur leiðarvísir um að takast á við streitu, með hljóðæfingum (mörg tungumál)", "url": "https://www.who.int/publications/i/item/9789240003927"},
+        {"type": "link", "text": "Now Matters Now: færni fyrir mjög erfiðar stundir (á ensku)", "url": "https://nowmattersnow.org/learn-skills/"},
+        {"type": "link", "text": "HelpGuide: að takast á við sjálfsvígshugsanir (á ensku)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"},
+        {"type": "heading", "text": "Til að hjálpa öðrum"},
+        {"type": "link", "text": "HelpGuide: hvernig þú hjálpar og talar við aðra (á ensku)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"},
+        {"type": "link", "text": "International Association for Suicide Prevention: stuðningur þegar þér líður mjög illa (á ensku)", "url": "https://www.iasp.info/suicidalthoughts/"},
+        {"type": "note", "text": "Aðrar stofnanir og samtök reka þessar vefsíður og sumar þeirra birta auglýsingar. Símanúmer þar geta verið fyrir annað land. Númer fyrir þitt land eru undir „Hjálp strax“."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Oorsig",
+      "headline": "Jy is nie alleen nie",
+      "blocks": [
+        {"type": "paragraph", "text": "As jy aan selfdood dink, kan jy nou hulp kry. Krisis wys wie jy kan kontak."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Ander mense het ook al so gevoel"},
+        {"type": "paragraph", "text": "In ’n studie van 17 lande het omtrent 9 uit elke 100 volwassenes al op ’n stadium in hul lewe ernstig aan selfdood gedink. Sulke gedagtes beteken nie dat jy swak is nie, en dit is nie jou skuld nie."},
+        {"type": "heading", "text": "Hoekom dit gebeur"},
+        {"type": "paragraph", "text": "Hierdie gedagtes kom dikwels wanneer die pyn groter voel as wat jy kan hanteer. Erge pyn kan dit ook moeilik maak om ander uitweë te sien."},
+        {"type": "heading", "text": "Dit kan beter word"},
+        {"type": "paragraph", "text": "Die ergste oomblikke gaan dikwels binne minute of ure verby. Die pyn daaragter kan langer duur, maar met tyd en ondersteuning kan dit ligter word. Baie mense het al so sleg gevoel en later beter gevoel."},
+        {"type": "heading", "text": "Hoe hierdie toep kan help"},
+        {"type": "bullets", "items": [
+          "Plan: jou eie stappe vir wanneer die gedagtes kom.",
+          "Gids: kort bladsye oor hoe om dit te hanteer, hoe om te herstel en hoe om iemand anders te help.",
+          "Krisis: mense wat jy nou dadelik kan kontak."
+        ]},
+        {"type": "note", "text": "Hierdie toep vervang nie die sorg van ’n dokter, terapeut of ander kundige nie."}
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Hantering",
+      "headline": "Hoe om selfdoodgedagtes te hanteer",
+      "blocks": [
+        {"type": "paragraph", "text": "Probeer een ding op hierdie bladsy. Jy hoef nie alles te doen nie. As jy dalk aan hierdie gedagtes kan toegee, kry nou hulp."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Gee dit tyd"},
+        {"type": "paragraph", "text": "Belowe jouself dat jy die volgende 24 uur nie aan hierdie gedagtes sal toegee nie. As dit te lank voel, begin met tien minute. Belowe dit dan weer. ’n Gedagte is nie ’n daad nie, en jy hoef vandag niks te besluit nie."},
+        {"type": "heading", "text": "Kom weg van gevaar"},
+        {"type": "paragraph", "text": "Gaan na ’n plek sonder dinge waarmee jy jouself kan seermaak, of vra iemand om dit weg te neem. Bly weg van alkohol en dwelms. Dit kan dit moeiliker maak om veilig te bly."},
+        {"type": "heading", "text": "Wees by iemand"},
+        {"type": "paragraph", "text": "Vertel iemand wat jy vertrou, en bly naby daardie persoon of op die foon met hulle. Jy kan sê: “Ek het selfdoodgedagtes. Bly asseblief by my.” As een mens nie kan help nie, probeer iemand anders."},
+        {"type": "planSection", "section": "contacts"},
+        {"type": "heading", "text": "Volg jou veiligheidsplan"},
+        {"type": "paragraph", "text": "Begin bo en werk ondertoe. Doen iets wat al voorheen gehelp het. Kyk na jou redes om te lewe. Gaan na ’n plek waar daar mense is. As dit nie genoeg is nie, maak Krisis oop."},
+        {"type": "planSection", "section": "coping"},
+        {"type": "planSection", "section": "reasonsToLive"},
+        {"type": "heading", "text": "Doen die teenoorgestelde"},
+        {"type": "paragraph", "text": "Wanneer jy af voel, kan jy dinge begin doen wat dit erger maak. As jy alleen wil wees, gaan sit naby mense. As jy in die bed wil bly, staan vir vyf minute op."},
+        {"type": "heading", "text": "Los een klein probleem op"},
+        {"type": "paragraph", "text": "Skryf neer wat jou pla. Kies die kleinste probleem en vra iemand om jou daarmee te help. Die groter probleme kan wag totdat jy helderder kan dink."}
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Herstel",
+      "headline": "Herstel ná ’n krisis",
+      "blocks": [
+        {"type": "paragraph", "text": "Dit neem tyd om beter te word, en moeilike dae kan terugkom. Dit beteken nie dat jy misluk het nie. As die gedagtes terugkom, gebruik jou veiligheidsplan of maak Krisis oop."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Kry professionele hulp"},
+        {"type": "paragraph", "text": "’n Dokter, terapeut of psigiater kan help. Selfdoodgedagtes hou dikwels verband met depressie, ander toestande of moeilike gebeure in die lewe. Terapie en medisyne help baie mense. ’n Ondersteuningsgroep kan jou in aanraking bring met mense wat verstaan."},
+        {"type": "paragraph", "text": "As jy slegter voel nadat jy ’n antidepressant begin neem het of nadat dit verander is, sê dadelik vir jou dokter. Moenie op jou eie ophou om dit te neem nie."},
+        {"type": "heading", "text": "Hou by ’n eenvoudige roetine"},
+        {"type": "paragraph", "text": "Staan elke dag omtrent dieselfde tyd op en gaan slaap omtrent dieselfde tyd. Beplan ’n paar klein dingetjies, soos ’n ete, ’n stort of ’n stappie."},
+        {"type": "heading", "text": "Sorg vir jouself"},
+        {"type": "bullets", "items": [
+          "Gee jouself genoeg tyd om te slaap.",
+          "Eet gereeld.",
+          "Beweeg jou lyf, al is dit net ’n paar minute.",
+          "Wees elke dag ’n rukkie in daglig.",
+          "Bly in kontak met mense wat jou ondersteun."
+        ]},
+        {"type": "heading", "text": "Ken jou waarskuwingstekens"},
+        {"type": "paragraph", "text": "Let op watter gedagtes, buie, mense, plekke of situasies voor ’n krisis kom, en skryf dit in jou veiligheidsplan neer. Vermy dié wat jy kan. Besluit wat jy met die ander gaan doen."},
+        {"type": "planSection", "section": "warningSigns"},
+        {"type": "heading", "text": "Wees versigtig vir"},
+        {"type": "bullets", "items": [
+          "Lank alleen wees.",
+          "Alkohol en dwelms.",
+          "Dinge wat jou gewoonlik slegter laat voel.",
+          "Oor en oor aan selfdood dink. As dit gebeur, praat met iemand of doen iets uit jou veiligheidsplan."
+        ]}
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Veiligheidsplan",
+      "headline": "Hoe om ’n veiligheidsplan te maak",
+      "blocks": [
+        {"type": "paragraph", "text": "’n Veiligheidsplan is ’n kort lys stappe vir wanneer jy selfdoodgedagtes het. Begin by die eerste stap en hou aan totdat jy veilig voel. Jy kan Krisis enige tyd oopmaak."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Hoe om te begin"},
+        {"type": "paragraph", "text": "Skryf jou plan wanneer jy kalmer voel. As jy kan, maak dit saam met ’n terapeut, ’n dokter of ’n berader van ’n hulplyn. Jy kan ook op jou eie begin en dit later vir iemand wys. Studies het gevind dat ’n veiligheidsplan mense kan help om nie aan selfdoodgedagtes toe te gee nie."},
+        {"type": "heading", "text": "Wat om te skryf"},
+        {"type": "numbered", "items": [
+          "Waarskuwingstekens: gedagtes, gevoelens, situasies of gedrag wat vir jou sê dat ’n krisis dalk aan die kom is.",
+          "Hanteringstrategieë: dinge wat jy op jou eie kan doen en wat jou help om nie aan die gedagtes toe te gee nie.",
+          "Redes om te lewe: die mense, dinge en hoop wat vir jou die belangrikste is.",
+          "Kontakte: vriende, familie en kundiges wat jy kan bel.",
+          "Plekke vir afleiding: veilige plekke waar daar ander mense is.",
+          "Veilige omgewing: hoe jy dinge waarmee jy jouself kan seermaak, sal weghou, en wie sal help.",
+          "Ander notas: enigiets anders wat jy wil onthou."
+        ]},
+        {"type": "heading", "text": "Sorg dat dit bruikbaar bly"},
+        {"type": "bullets", "items": [
+          "Gebruik jou eie woorde.",
+          "Kies stappe wat jy regtig op ’n slegte dag kan doen.",
+          "Verander die plan wanneer iets nie meer help nie.",
+          "Vertel vir iemand wat jy vertrou dat jy ’n veiligheidsplan het."
+        ]},
+        {"type": "note", "text": "As jy kan, gebruik jou veiligheidsplan saam met professionele sorg. Dit vervang nie daardie sorg nie."}
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Selfdoodvoorkoming",
+      "headline": "Hoe om iemand te help wat aan selfdood dink",
+      "blocks": [
+        {"type": "paragraph", "text": "Mense wat aan selfdood dink, wil dikwels hê die pyn moet ophou, nie doodgaan nie. Jy kan help deur te vra, te luister en in kontak te bly."},
+        {"type": "heading", "text": "As die persoon nou in gevaar is"},
+        {"type": "bullets", "items": [
+          "Bel die noodnommer, of gaan saam na ’n hospitaal se noodafdeling.",
+          "Bly by die persoon, of kry iemand wat kan.",
+          "Neem dinge weg waarmee die persoon hulself kan seermaak, as jy dit veilig kan doen."
+        ]},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Waarskuwingstekens"},
+        {"type": "paragraph", "text": "Neem elke teken ernstig op, veral as dit nuut is of sterker word."},
+        {"type": "bullets", "items": [
+          "Praat oor wil doodgaan, of soek na maniere om dit te doen.",
+          "Voel hopeloos, vasgekeer, in ondraaglike pyn of ’n las vir ander.",
+          "Bly weg van mense, of verloor belangstelling in dinge wat saak maak.",
+          "Gebruik meer alkohol of dwelms.",
+          "Groot veranderinge in gemoed, slaap of eetgewoontes.",
+          "Erge angs of woede, of neem gevaarlike kanse.",
+          "Groet mense asof dit die laaste keer is, of gee belangrike dinge weg.",
+          "Skielike kalmte ná ’n baie slegte tyd."
+        ]},
+        {"type": "heading", "text": "Vra reguit"},
+        {"type": "paragraph", "text": "Jy kan sê: “Het jy selfdoodgedagtes?” Studies wys dat so ’n vraag nie selfdoodgedagtes erger maak nie."},
+        {"type": "paragraph", "text": "As die antwoord ja is, vra of daar ’n plan of ’n tyd is, en of die persoon reeds die dinge het wat hulle sou gebruik. As enige hiervan waar is, kry dadelik hulp. Indien nie, is ondersteuning steeds gou nodig."},
+        {"type": "heading", "text": "Luister"},
+        {"type": "bullets", "items": [
+          "Bly kalm, en laat die persoon praat oor hoe hulle voel.",
+          "Sê dat jy omgee en dat daar hulp is.",
+          "Moenie oordeel, stry of die persoon uitdaag om dit te doen nie.",
+          "Moenie belowe om dit geheim te hou nie."
+        ]},
+        {"type": "heading", "text": "Help die persoon om veilig te bly"},
+        {"type": "bullets", "items": [
+          "Bied aan om dinge waarmee die persoon hulself kan seermaak, te hou of toe te sluit.",
+          "Help om ’n dokter of terapeut te kry. Bied aan om saam te gaan.",
+          "Bel ’n hulplyn vir raad. Jy kan dit doen al is jy nie self in ’n krisis nie.",
+          "Hou aan vra hoe dit gaan, ook ná die krisis."
+        ]},
+        {"type": "heading", "text": "As die persoon ’n antidepressant neem"},
+        {"type": "paragraph", "text": "Antidepressante help baie mense. Maar by sommige, meestal mense onder 25, kan selfdoodgedagtes in die eerste weke of wanneer die dosis verander, toeneem. Hou die persoon fyn dop, en vertel hulle dokter van enige verandering. Die persoon moenie op hul eie ophou om dit te neem nie."},
+        {"type": "heading", "text": "Sorg ook vir jouself"},
+        {"type": "paragraph", "text": "Dit kan moeilik wees om iemand te ondersteun. Rus, en praat met iemand oor hoe jy voel. Jy kan help, maar jy kan nie beheer wat ’n ander mens doen nie."}
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Veilige omgewing",
+      "headline": "Hoe om jou omgewing veilig te maak",
+      "blocks": [
+        {"type": "paragraph", "text": "Die sterkste drange gaan dikwels verby. As gevaarlike dinge ver weg is, gee dit jou tyd totdat die drang verbygaan. As jy nie veilig voel waar jy is nie, gaan na iemand anders toe of maak Krisis oop."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Vra iemand om te help"},
+        {"type": "paragraph", "text": "Vra iemand wat jy vertrou om dinge weg te neem of toe te sluit. As jy al aan ’n manier gedink het om jouself seer te maak, vertel vir daardie persoon, sodat hulle weet wat eerste moet weg. Jy kan sê: “Kan jy ’n paar goed vir my hou totdat ek veiliger voel?”"},
+        {"type": "heading", "text": "Wat om weg te neem"},
+        {"type": "bullets", "items": [
+          "Medisyne: hou net ’n bietjie by die huis. Iemand wat jy vertrou, kan die res hou en vir jou gee wat voorgeskryf is. Moenie ophou met medisyne wat jy nodig het nie. ’n Apteker kan help met kleiner hoeveelhede op ’n slag en met medisyne wat jy nie meer gebruik nie.",
+          "Vuurwapens: die veiligste keuse is om dit weg van jou huis af te hou, op ’n wettige en veilige plek. As dit nie moontlik is nie, moet iemand anders dit toesluit en die sleutel hou.",
+          "Alkohol en dwelms: hou so min as moontlik by die huis, of niks.",
+          "Skerp voorwerpe: vra iemand om dit te hou of toe te sluit.",
+          "Enigiets anders wat jy al gedink het om te gebruik."
+        ]},
+        {"type": "heading", "text": "Bly weg van onveilige plekke"},
+        {"type": "paragraph", "text": "As daar ’n plek is waar jy jouself dalk kan seermaak, bly eers daar weg, of gaan net saam met iemand."},
+        {"type": "heading", "text": "Skryf dit in jou veiligheidsplan"},
+        {"type": "paragraph", "text": "Skryf in Plan, onder Veilige omgewing, wat jy gaan wegneem en wie gaan help. Moenie dinge terugneem voordat jy al ’n hele ruk veilig voel nie. Besluit dit saam met die persoon wat jou help."},
+        {"type": "planSection", "section": "environment"}
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Hulpbronne",
+      "headline": "Nog hulp",
+      "blocks": [
+        {"type": "paragraph", "text": "Maak Krisis oop om nou met iemand te praat."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Hulplyne regoor die wêreld"},
+        {"type": "link", "text": "Find A Helpline: soek volgens land (baie tale)", "url": "https://findahelpline.com/"},
+        {"type": "heading", "text": "Vir jou"},
+        {"type": "link", "text": "Wêreldgesondheidsorganisasie: ’n prentegids oor hoe om stres te hanteer, met klankoefeninge (baie tale)", "url": "https://www.who.int/publications/i/item/9789240003927"},
+        {"type": "link", "text": "Now Matters Now: vaardighede vir baie moeilike oomblikke (in Engels)", "url": "https://nowmattersnow.org/learn-skills/"},
+        {"type": "link", "text": "HelpGuide: hoe om selfdoodgedagtes te hanteer (in Engels)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"},
+        {"type": "heading", "text": "Om iemand anders te help"},
+        {"type": "link", "text": "HelpGuide: hoe om iemand te help en met hulle te praat (in Engels)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"},
+        {"type": "link", "text": "International Association for Suicide Prevention: ondersteuning in ’n krisis (in Engels)", "url": "https://www.iasp.info/suicidalthoughts/"},
+        {"type": "note", "text": "Ander organisasies bestuur hierdie webwerwe, en sommige wys advertensies. Telefoonnommers daar is dalk vir ’n ander land. Gebruik Krisis vir nommers in jou land."}
+      ]
+    }
+  ]
+}

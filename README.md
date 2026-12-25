@@ -1,7 +1,7 @@
 # Suicide Safety Plan - iOS
 > Suicide Safety Plan is a free mobile application for suicide prevention.
 
-[iOS](https://apps.apple.com/app/id1003891579) | [Android](https://play.google.com/store/apps/details?id=com.moodtools.crisis.app) | [Website](http://suicidesafetyplan.app/) | [Contact](mailto:moodtools@gmail.com)
+[iOS](https://apps.apple.com/app/id1003891579) | [Android](https://play.google.com/store/apps/details?id=com.moodtools.crisis.app) | [Website](http://suicidesafetyplan.app/) | [Contact](mailto:support@inquiryhealth.com)
 
 This app is a mobile adaptation of a [Suicide Safety Plan](https://www.verywellmind.com/suicide-safety-plan-1067524), which is a suicide prevention tool that is widely used in healthcare facilities around the world. Safety plans allow people who struggle with suicidal ideation to follow their plan during a crisis and stay safe.
 
@@ -22,7 +22,7 @@ We hope this project will foster collaboration between mental health professiona
 
 If you are interested in helping out, please visit the Issues page to see the outstanding ToDos.  
 
-If you are a **mental health professional**, please feel free to create issues and participate in open issues. If you are unfamiliar with GitHub but still want to contribute, please send us an email at <moodtools@gmail.com>.
+If you are a **mental health professional**, please feel free to create issues and participate in open issues. If you are unfamiliar with GitHub but still want to contribute, please send us an email at <support@inquiryhealth.com>.
 
 If you are a **software developer**, pull requests are welcome! Keep in mind that we have both an iOS and Android version in separate repos and please check out the [Contributing Guidelines](contributing.md). 
 

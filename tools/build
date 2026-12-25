@@ -1,0 +1,12 @@
+#!/bin/sh
+# Builds the app for the simulator. Extra arguments go to xcodebuild, e.g. tools/build -configuration Release
+# SP_ACTION=test runs the unit tests (tools/test does that). SP_DD changes the derived data folder.
+cd "$(dirname "$0")/.." || exit 1
+log="${TMPDIR:-/tmp}/safetyplan-${SP_ACTION:-build}.log"
+lockf -k /tmp/sp-ios.lock xcodebuild "${SP_ACTION:-build}" -project SafetyPlan.xcodeproj -scheme SafetyPlan \
+  -destination "id=${SP_SIMULATOR:-2312E157-912C-4BC9-94EC-5B7560EC04BD}" -parallel-testing-enabled NO \
+  -derivedDataPath "${SP_DD:-build/DerivedData}" "$@" > "$log" 2>&1
+code=$?
+cut -c1-400 "$log" | grep -E "error: |\*\* .* \*\*|^4\.\s+While|✘|Test run with|Restarting after|Fatal error" | grep -v "swift-frontend\|builtin-" | sort -u | head -60
+echo "Log: $log"
+exit $code

@@ -1,0 +1,477 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Ülevaade",
+      "headline": "Sa ei ole üksi",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Kui sa mõtled enesetapule, saad kohe abi. Vahekaardil Kriisiabi näed, kellega saad ühendust võtta."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Ka teised on nii tundnud"
+        },
+        {
+          "type": "paragraph",
+          "text": "17 riigis tehtud uuringus oli umbes 9 täiskasvanut 100-st mingil ajal oma elus tõsiselt enesetapule mõelnud. Sellised mõtted ei tähenda, et sa oled nõrk, ja see ei ole sinu süü."
+        },
+        {
+          "type": "heading",
+          "text": "Miks need mõtted tulevad"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sageli tulevad need mõtted siis, kui hingevalu tundub suurem kui sinu jõud ja oskused sellega toime tulla. Tugeva valu ajal võib olla raske näha ka teisi võimalusi."
+        },
+        {
+          "type": "heading",
+          "text": "Võib hakata kergem"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kõige raskemad hetked lähevad sageli mööda minutite või tundidega. Valu nende taga võib kesta kauem, kuid aja ja toega võib see leeveneda. Paljudel inimestel on olnud sama halb ja hiljem on neil hakanud parem."
+        },
+        {
+          "type": "heading",
+          "text": "Kuidas see rakendus saab aidata"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Plaan: sinu enda sammud selleks ajaks, kui mõtted tulevad.",
+            "Nõuanded: lühikesed lehed toimetulekust, taastumisest ja teise inimese aitamisest.",
+            "Kriisiabi: inimesed, kellega saad kohe ühendust võtta."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "See rakendus ei asenda arsti, terapeudi ega muu spetsialisti abi."
+        }
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Toimetulek",
+      "headline": "Kuidas enesetapumõtetega toime tulla",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Proovi sellelt lehelt ühte asja. Kõike ei pea tegema. Kui on võimalik, et tegutsed nende mõtete ajel, otsi kohe abi."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Anna endale aega"
+        },
+        {
+          "type": "paragraph",
+          "text": "Luba endale, et sa ei tegutse nende mõtete ajel järgmise 24 tunni jooksul. Kui see tundub liiga pikk aeg, alusta kümnest minutist. Seejärel luba uuesti. Mõte ei ole tegu ja sa ei pea täna midagi otsustama."
+        },
+        {
+          "type": "heading",
+          "text": "Mine ohust eemale"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mine kohta, kus ei ole asju, millega võiksid endale viga teha, või palu kellelgi need ära viia. Hoia eemale alkoholist ja narkootikumidest. Nende mõjul võib olla raskem end hoida."
+        },
+        {
+          "type": "heading",
+          "text": "Ole kellegagi koos"
+        },
+        {
+          "type": "paragraph",
+          "text": "Räägi kellelegi, keda usaldad, ja püsi tema lähedal või telefoni teel temaga ühenduses. Võid öelda: „Mul on enesetapumõtted. Palun ole praegu minuga.“ Kui üks inimene ei saa aidata, proovi kedagi teist."
+        },
+        {
+          "type": "planSection",
+          "section": "contacts"
+        },
+        {
+          "type": "heading",
+          "text": "Järgi oma turvaplaani"
+        },
+        {
+          "type": "paragraph",
+          "text": "Alusta algusest ja liigu samm-sammult edasi. Tee midagi, mis on varem aidanud. Vaata oma põhjuseid elada. Mine kohta, kus on inimesi. Kui sellest ei piisa, ava Kriisiabi."
+        },
+        {
+          "type": "planSection",
+          "section": "coping"
+        },
+        {
+          "type": "planSection",
+          "section": "reasonsToLive"
+        },
+        {
+          "type": "heading",
+          "text": "Tee vastupidi"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kui meeleolu on halb, võib tekkida soov teha asju, mis teevad enesetunde veel halvemaks. Kui tahad olla üksi, istu teiste inimeste lähedal. Kui tahad voodisse jääda, tõuse viieks minutiks üles."
+        },
+        {
+          "type": "heading",
+          "text": "Lahenda üks väike mure"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kirjuta üles, mis sind vaevab. Vali kõige väiksem mure ja palu kellelgi end selle juures aidata. Suuremad võivad oodata, kuni mõte on jälle selgem."
+        }
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Taastumine",
+      "headline": "Taastumine pärast kriisi",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Paranemine võtab aega ja rasked päevad võivad tagasi tulla. See ei tähenda, et sa oled läbi kukkunud. Kui mõtted tulevad tagasi, kasuta oma turvaplaani või ava Kriisiabi."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Otsi spetsialisti tuge"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aidata saab arst, terapeut või psühhiaater. Enesetapumõtted on sageli seotud depressiooni, teiste haiguste või raskete elusündmustega. Teraapia ja ravimid aitavad paljusid inimesi. Tugirühmas võid kohtuda inimestega, kes mõistavad."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kui sul hakkab halvem pärast seda, kui alustad antidepressandi võtmist või kui ravimit või annust muudetakse, räägi sellest kohe oma arstile. Ära lõpeta ravimi võtmist omal käel."
+        },
+        {
+          "type": "heading",
+          "text": "Hoia kinni lihtsast päevarütmist"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tõuse ja mine magama iga päev umbes samal ajal. Plaani päeva mõni väike asi, näiteks söögikord, dušš või jalutuskäik."
+        },
+        {
+          "type": "heading",
+          "text": "Hoolitse enda eest"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Anna endale piisavalt aega magada.",
+            "Söö korrapäraselt.",
+            "Liiguta end, kas või mõni minut.",
+            "Veeda aega päevavalguses.",
+            "Hoia ühendust inimestega, kes sind toetavad."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Tunne oma ohumärke"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pane tähele mõtteid, meeleolusid, inimesi, kohti või olukordi, mis eelnevad kriisile, ja kirjuta need oma turvaplaani. Väldi neid, mida saad. Teiste puhul otsusta ette, mida teed."
+        },
+        {
+          "type": "planSection",
+          "section": "warningSigns"
+        },
+        {
+          "type": "heading",
+          "text": "Ole ettevaatlik"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Pikalt üksi olemine.",
+            "Alkohol ja narkootikumid.",
+            "Asjad, mis teevad su enesetunde tavaliselt halvemaks.",
+            "Ikka ja jälle enesetapule mõtlemine. Kui nii juhtub, räägi kellegagi või tee midagi oma turvaplaanist."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Turvaplaan",
+      "headline": "Kuidas koostada turvaplaani",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Turvaplaan on lühike loetelu sammudest selleks ajaks, kui sul on enesetapumõtted. Alusta esimesest sammust ja jätka, kuni tunned end turvaliselt. Kriisiabi saad avada igal ajal."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Kuidas alustada"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kirjuta plaan siis, kui oled rahulikum. Kui saad, koosta see koos terapeudi, arsti või abitelefoni nõustajaga. Võid ka ise alustada ja plaani hiljem kellelegi näidata. Uuringud on leidnud, et turvaplaan võib aidata inimestel mitte tegutseda enesetapumõtete ajel."
+        },
+        {
+          "type": "heading",
+          "text": "Mida kirjutada"
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Ohumärgid: mõtted, tunded, olukorrad või teod, mis annavad märku, et kriis võib olla algamas.",
+            "Toimetulekuvõtted: mida saad ise teha, et mitte nende mõtete ajel tegutseda.",
+            "Põhjused elada: inimesed, asjad ja lootused, mis on sulle kõige tähtsamad.",
+            "Kontaktid: sõbrad, pereliikmed ja spetsialistid, kellele saad helistada.",
+            "Kohad, mis viivad mõtted mujale: turvalised kohad, kus on teisi inimesi.",
+            "Turvalisem ümbrus: kuidas hoiad endast eemal asjad, millega võiksid endale viga teha, ja kes sind selles aitab.",
+            "Muu: kõik muu, mida tahad meeles pidada."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Hoia plaan kasulikuna"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Kasuta oma sõnu.",
+            "Vali sammud, mis on sulle ka halval päeval päriselt jõukohased.",
+            "Muuda plaani, kui miski enam ei aita.",
+            "Räägi kellelegi, keda usaldad, et sul on turvaplaan."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Kui saad, kasuta turvaplaani koos spetsialisti abiga. See ei asenda seda abi."
+        }
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Enesetappude ennetamine",
+      "headline": "Kuidas aidata inimest, kes mõtleb enesetapule",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Inimesed, kes mõtlevad enesetapule, tahavad sageli, et valu lõpeks, mitte surra. Sa saad aidata, kui küsid, kuulad ja hoiad ühendust."
+        },
+        {
+          "type": "heading",
+          "text": "Kui inimene on praegu ohus"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Helista hädaabinumbril või mine koos temaga erakorralise meditsiini osakonda.",
+            "Jää tema juurde või leia keegi, kes saab jääda.",
+            "Vii ära asjad, millega ta võiks endale viga teha, kui saad seda ohutult teha."
+          ]
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Ohumärgid"
+        },
+        {
+          "type": "paragraph",
+          "text": "Võta iga märki tõsiselt, eriti kui see on uus või muutub tugevamaks."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Räägib soovist surra või otsib selleks võimalusi.",
+            "Tunneb lootusetust, väljapääsmatust või talumatut valu või arvab, et on teistele koormaks.",
+            "Hoiab inimestest eemale või kaotab huvi talle oluliste asjade vastu.",
+            "Tarvitab rohkem alkoholi või narkootikume.",
+            "Meeleolu, uni või söömine muutub palju.",
+            "On väga ärev või vihane või võtab ohtlikke riske.",
+            "Jätab hüvasti või annab ära talle tähtsaid asju.",
+            "On pärast väga rasket aega järsku rahulik."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Küsi otse"
+        },
+        {
+          "type": "paragraph",
+          "text": "Võid küsida: „Kas sul on enesetapumõtteid?“ Uuringud näitavad, et küsimine ei muuda enesetapumõtteid hullemaks."
+        },
+        {
+          "type": "paragraph",
+          "text": "Kui ta vastab jah, küsi, kas tal on plaan, aeg või vahendid, mida ta kasutaks. Kui tal on midagi neist olemas, otsi kohe abi. Kui ei ole, vajab ta ikkagi peagi tuge."
+        },
+        {
+          "type": "heading",
+          "text": "Kuula"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Jää rahulikuks ja lase tal rääkida, mida ta tunneb.",
+            "Ütle, et hoolid temast ja et abi on olemas.",
+            "Ära mõista hukka, ära vaidle ega ässita teda tegutsema.",
+            "Ära luba seda saladuses hoida."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Aita tal end hoida"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Paku, et hoiad enda käes või luku taga asju, millega ta võiks endale viga teha.",
+            "Aita tal leida arst või terapeut. Paku, et lähed kaasa.",
+            "Helista abitelefonile ja küsi nõu. Sa võid helistada ka siis, kui sa ise ei ole kriisis.",
+            "Küsi ikka ja jälle, kuidas tal läheb, ka pärast kriisi."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Kui ta võtab antidepressanti"
+        },
+        {
+          "type": "paragraph",
+          "text": "Antidepressandid aitavad paljusid inimesi. Mõnel, enamasti alla 25-aastastel, võivad enesetapumõtted aga esimestel nädalatel või annuse muutmisel sageneda. Jälgi teda tähelepanelikult ja räägi igast muutusest tema arstile. Ravimi võtmist ei tohiks omal käel lõpetada."
+        },
+        {
+          "type": "heading",
+          "text": "Hoolitse enda eest"
+        },
+        {
+          "type": "paragraph",
+          "text": "Teise inimese toetamine võib olla raske. Puhka ja räägi kellegagi oma tunnetest. Sa saad aidata, kuid sa ei saa juhtida seda, mida teine inimene teeb."
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Turvalisem ümbrus",
+      "headline": "Kuidas muuta oma ümbrus turvalisemaks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Kõige tugevam tung läheb sageli mööda. Kui ohtlikud asjad on kaugel, on sul aega oodata, kuni see möödub. Kui sa ei tunne end seal, kus oled, turvaliselt, mine teise inimese juurde või ava Kriisiabi."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Palu kellelgi aidata"
+        },
+        {
+          "type": "paragraph",
+          "text": "Palu kellelgi, keda usaldad, asjad ära viia või luku taha panna. Kui oled mõelnud mõnele viisile endale viga teha, räägi sellest talle, et ta teaks, mis kõigepealt ära viia. Võid öelda: „Kas sa saaksid mõned asjad enda käes hoida, kuni tunnen end turvalisemalt?“"
+        },
+        {
+          "type": "heading",
+          "text": "Mida ära viia"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Ravimid: hoia kodus ainult väikest kogust. Keegi, keda usaldad, saab ülejäänud enda käes hoida ja anda sulle seda, mis on välja kirjutatud. Ära lõpeta vajaliku ravimi võtmist. Apteeker saab aidata väiksemate koguste ja ravimitega, mida sa enam ei kasuta.",
+            "Tulirelvad: kõige turvalisem on hoida neid kodust eemal, seaduslikus ja lukustatud kohas. Kui see ei ole võimalik, peaks keegi teine need luku taha panema ja võtit enda käes hoidma.",
+            "Alkohol ja narkootikumid: hoia kodus võimalikult vähe või üldse mitte.",
+            "Teravad esemed: palu kellelgi neid enda käes hoida või luku taha panna.",
+            "Kõik muu, mille kasutamisele oled mõelnud."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Hoia ohtlikest kohtadest eemale"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kui on koht, kus võiksid endale viga teha, väldi seda praegu või mine sinna ainult koos kellegagi."
+        },
+        {
+          "type": "heading",
+          "text": "Kirjuta see oma turvaplaani"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kirjuta vahekaardil Plaan jaotisesse Turvalisem ümbrus, mida sa ära viid ja kes aitab. Ära võta asju tagasi enne, kui oled end mõnda aega turvaliselt tundnud. Otsusta see koos inimesega, kes sind aitab."
+        },
+        {
+          "type": "planSection",
+          "section": "environment"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Lisainfo",
+      "headline": "Veel abi",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Kui tahad kellegagi kohe rääkida, ava Kriisiabi."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Abitelefonid üle maailma"
+        },
+        {
+          "type": "link",
+          "text": "Find A Helpline: otsing riigi järgi (paljudes keeltes)",
+          "url": "https://findahelpline.com/"
+        },
+        {
+          "type": "heading",
+          "text": "Sulle"
+        },
+        {
+          "type": "link",
+          "text": "Maailma Terviseorganisatsioon (WHO): piltidega juhend stressiga toimetulekuks koos heliharjutustega (paljudes keeltes)",
+          "url": "https://www.who.int/publications/i/item/9789240003927"
+        },
+        {
+          "type": "link",
+          "text": "Now Matters Now: oskused väga raskeks hetkeks (inglise keeles)",
+          "url": "https://nowmattersnow.org/learn-skills/"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: kuidas enesetapumõtetega toime tulla (inglise keeles)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"
+        },
+        {
+          "type": "heading",
+          "text": "Teise inimese aitamiseks"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: kuidas aidata ja kuidas rääkida (inglise keeles)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"
+        },
+        {
+          "type": "link",
+          "text": "International Association for Suicide Prevention: tugi kriisi korral (inglise keeles)",
+          "url": "https://www.iasp.info/suicidalthoughts/"
+        },
+        {
+          "type": "note",
+          "text": "Neid veebilehti haldavad teised organisatsioonid ja mõnel neist on reklaame. Sealsed telefoninumbrid võivad olla mõne teise riigi omad. Oma riigi numbrid leiad vahekaardilt Kriisiabi."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,477 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Gambaran Keseluruhan",
+      "headline": "Anda tidak keseorangan",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Jika anda sedang terfikir untuk bunuh diri, anda boleh mendapat bantuan sekarang. Bantuan Segera menunjukkan siapa yang boleh anda hubungi."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Orang lain juga pernah rasa begini"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dalam satu kajian di 17 negara, kira-kira 9 daripada setiap 100 orang dewasa pernah benar-benar terfikir untuk bunuh diri dalam hidup mereka. Fikiran seperti ini tidak bermakna anda lemah, dan ini bukan salah anda."
+        },
+        {
+          "type": "heading",
+          "text": "Mengapa ini berlaku"
+        },
+        {
+          "type": "paragraph",
+          "text": "Fikiran ini sering datang apabila kesakitan terasa lebih besar daripada kemampuan kita untuk menanganinya. Kesakitan yang kuat juga boleh membuatkan pilihan lain sukar dilihat."
+        },
+        {
+          "type": "heading",
+          "text": "Keadaan boleh menjadi lebih baik"
+        },
+        {
+          "type": "paragraph",
+          "text": "Saat yang paling berat sering berlalu dalam beberapa minit atau beberapa jam. Kesakitan di sebaliknya mungkin lebih lama, tetapi boleh reda dengan masa dan sokongan. Ramai orang pernah rasa seteruk ini dan kemudian rasa lebih baik."
+        },
+        {
+          "type": "heading",
+          "text": "Bagaimana aplikasi ini boleh membantu"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Pelan: langkah anda sendiri untuk diikuti apabila fikiran itu datang.",
+            "Panduan: halaman ringkas tentang cara menangani, pulih dan membantu orang lain.",
+            "Bantuan Segera: orang yang boleh anda hubungi sekarang juga."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Aplikasi ini tidak menggantikan rawatan doktor, ahli terapi atau pakar lain."
+        }
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Menangani",
+      "headline": "Menangani fikiran untuk bunuh diri",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cuba satu perkara di halaman ini. Anda tidak perlu buat semuanya. Jika anda mungkin akan bertindak mengikut fikiran ini, dapatkan bantuan sekarang."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Beri masa"
+        },
+        {
+          "type": "paragraph",
+          "text": "Berjanjilah dengan diri sendiri bahawa anda tidak akan bertindak mengikut fikiran ini dalam 24 jam akan datang. Jika itu terasa terlalu lama, mulakan dengan sepuluh minit. Kemudian berjanji sekali lagi. Fikiran bukan tindakan, dan anda tidak perlu memutuskan apa-apa hari ini."
+        },
+        {
+          "type": "heading",
+          "text": "Jauhkan diri daripada bahaya"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pergi ke tempat yang tiada benda yang boleh anda gunakan untuk mencederakan diri, atau minta seseorang mengalihkannya. Jauhi alkohol dan dadah. Kedua-duanya boleh menyukarkan anda untuk kekal selamat."
+        },
+        {
+          "type": "heading",
+          "text": "Berada dengan seseorang"
+        },
+        {
+          "type": "paragraph",
+          "text": "Beritahu seseorang yang anda percayai, dan kekal dekat dengannya atau terus bercakap dengannya di telefon. Anda boleh kata: “Saya terfikir untuk bunuh diri. Tolong temankan saya.” Jika seorang tidak dapat membantu, cuba orang lain."
+        },
+        {
+          "type": "planSection",
+          "section": "contacts"
+        },
+        {
+          "type": "heading",
+          "text": "Ikut pelan keselamatan diri anda"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mulakan dari atas dan teruskan ke bawah. Buat sesuatu yang pernah membantu. Lihat sebab anda untuk hidup. Pergi ke tempat yang ada orang lain. Jika ini tidak cukup, buka Bantuan Segera."
+        },
+        {
+          "type": "planSection",
+          "section": "coping"
+        },
+        {
+          "type": "planSection",
+          "section": "reasonsToLive"
+        },
+        {
+          "type": "heading",
+          "text": "Buat yang sebaliknya"
+        },
+        {
+          "type": "paragraph",
+          "text": "Perasaan yang murung boleh mendorong anda membuat perkara yang memburukkan keadaan. Jika anda mahu bersendirian, duduk dekat dengan orang lain. Jika anda mahu terus berada di atas katil, bangun selama lima minit."
+        },
+        {
+          "type": "heading",
+          "text": "Selesaikan satu masalah kecil"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tulis apa yang merunsingkan anda. Pilih masalah yang paling kecil dan minta seseorang membantu anda menyelesaikannya. Masalah yang lebih besar boleh tunggu sehingga anda dapat berfikir dengan lebih jelas."
+        }
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Pulih",
+      "headline": "Pulih selepas krisis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Untuk menjadi lebih baik memerlukan masa, dan hari yang sukar mungkin datang lagi. Itu tidak bermakna anda gagal. Jika fikiran itu kembali, gunakan pelan keselamatan diri anda atau buka Bantuan Segera."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Dapatkan bantuan profesional"
+        },
+        {
+          "type": "paragraph",
+          "text": "Doktor, ahli terapi atau pakar psikiatri boleh membantu. Fikiran untuk bunuh diri sering berkait dengan kemurungan, masalah kesihatan lain atau peristiwa berat dalam hidup. Terapi dan ubat membantu ramai orang. Kumpulan sokongan boleh menemukan anda dengan orang yang memahami."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jika anda mula mengambil atau menukar ubat antidepresan dan rasa lebih teruk, beritahu doktor anda dengan segera. Jangan berhenti mengambilnya atas keputusan sendiri."
+        },
+        {
+          "type": "heading",
+          "text": "Kekalkan rutin yang mudah"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bangun dan tidur pada waktu yang lebih kurang sama setiap hari. Rancang beberapa perkara kecil, seperti makan, mandi atau berjalan kaki."
+        },
+        {
+          "type": "heading",
+          "text": "Jaga diri anda"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Beri diri anda masa yang cukup untuk tidur.",
+            "Makan pada waktunya.",
+            "Gerakkan badan, walaupun beberapa minit sahaja.",
+            "Luangkan masa di bawah cahaya siang.",
+            "Terus berhubung dengan orang yang menyokong anda."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Kenali tanda amaran anda"
+        },
+        {
+          "type": "paragraph",
+          "text": "Perhatikan fikiran, perasaan, orang, tempat atau situasi yang muncul sebelum krisis, dan tuliskannya dalam pelan keselamatan diri anda. Elakkan yang boleh dielakkan. Untuk yang lain, tentukan apa yang akan anda buat."
+        },
+        {
+          "type": "planSection",
+          "section": "warningSigns"
+        },
+        {
+          "type": "heading",
+          "text": "Berhati-hati dengan"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Bersendirian terlalu lama.",
+            "Alkohol dan dadah.",
+            "Perkara yang biasanya membuatkan anda rasa lebih teruk.",
+            "Asyik terfikir tentang bunuh diri. Jika ini berlaku, bercakap dengan seseorang atau buat sesuatu daripada pelan keselamatan diri anda."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Pelan Keselamatan Diri",
+      "headline": "Cara membuat pelan keselamatan diri",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pelan keselamatan diri ialah senarai ringkas langkah untuk digunakan apabila anda terfikir untuk bunuh diri. Mulakan dengan langkah pertama dan teruskan sehingga anda rasa selamat. Anda boleh membuka Bantuan Segera pada bila-bila masa."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Cara bermula"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tulis pelan anda apabila anda rasa lebih tenang. Jika boleh, buat bersama ahli terapi, doktor atau kaunselor talian bantuan. Anda juga boleh mula sendiri dan menunjukkannya kepada seseorang kemudian. Kajian mendapati bahawa membuat pelan keselamatan diri boleh membantu seseorang supaya tidak bertindak mengikut fikiran untuk bunuh diri."
+        },
+        {
+          "type": "heading",
+          "text": "Apa yang perlu ditulis"
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Tanda Amaran: fikiran, perasaan, situasi atau tingkah laku yang memberitahu anda bahawa krisis mungkin sedang bermula.",
+            "Cara Menangani: perkara yang boleh anda buat sendiri supaya tidak bertindak mengikut fikiran itu.",
+            "Sebab untuk Hidup: orang, perkara dan harapan yang paling bermakna bagi anda.",
+            "Kenalan: kawan, keluarga, doktor dan kaunselor yang boleh anda telefon.",
+            "Tempat Mengalih Fikiran: tempat selamat yang ada orang lain.",
+            "Jadikan Persekitaran Selamat: cara anda menjauhkan benda yang boleh digunakan untuk mencederakan diri, dan siapa yang akan membantu.",
+            "Lain-lain: apa-apa lagi yang anda mahu ingat."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Pastikan pelan terus berguna"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Gunakan perkataan anda sendiri.",
+            "Pilih langkah yang benar-benar boleh anda buat pada hari yang teruk.",
+            "Ubah pelan apabila ada sesuatu yang tidak lagi membantu.",
+            "Beritahu seseorang yang anda percayai bahawa anda ada pelan keselamatan diri."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Jika boleh, gunakan pelan keselamatan diri bersama rawatan profesional. Pelan ini tidak menggantikan rawatan itu."
+        }
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Pencegahan Bunuh Diri",
+      "headline": "Membantu orang yang terfikir untuk bunuh diri",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Orang yang terfikir untuk bunuh diri selalunya mahu kesakitan itu berhenti, bukan mahu mati. Anda boleh membantu dengan bertanya, mendengar dan terus berhubung."
+        },
+        {
+          "type": "heading",
+          "text": "Jika dia dalam bahaya sekarang"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Telefon nombor kecemasan, atau bawa dia ke jabatan kecemasan.",
+            "Temankan dia, atau cari orang yang boleh menemaninya.",
+            "Alihkan benda yang boleh dia gunakan untuk mencederakan diri, jika anda boleh melakukannya dengan selamat."
+          ]
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Tanda amaran"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ambil serius setiap tanda, terutamanya jika tanda itu baru muncul atau semakin kuat."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Bercakap tentang mahu mati, atau mencari cara untuk melakukannya.",
+            "Rasa putus asa, terperangkap, sakit yang tidak tertanggung atau menjadi beban kepada orang lain.",
+            "Menjauhkan diri daripada orang lain, atau hilang minat terhadap perkara yang penting baginya.",
+            "Lebih banyak mengambil alkohol atau dadah.",
+            "Perubahan besar pada perasaan, tidur atau pemakanan.",
+            "Rasa cemas atau marah yang kuat, atau melakukan perkara yang berbahaya.",
+            "Mengucapkan selamat tinggal, atau memberikan barang penting miliknya kepada orang lain.",
+            "Tiba-tiba tenang selepas tempoh yang sangat berat."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Tanya terus terang"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anda boleh tanya: “Awak ada terfikir untuk bunuh diri?” Kajian menunjukkan bahawa bertanya tidak menjadikan fikiran untuk bunuh diri lebih teruk."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jika dia jawab ya, tanya sama ada dia sudah ada rancangan, masa atau benda yang akan digunakan. Jika ada mana-mana satu, dapatkan bantuan dengan segera. Jika tiada, dia masih perlukan sokongan secepat mungkin."
+        },
+        {
+          "type": "heading",
+          "text": "Dengar"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Bertenang, dan biarkan dia bercerita tentang perasaannya.",
+            "Beritahu dia bahawa anda ambil berat dan bantuan ada untuknya.",
+            "Jangan menghakimi, bertengkar atau mencabarnya untuk bertindak.",
+            "Jangan berjanji untuk merahsiakannya."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Bantu dia kekal selamat"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Tawarkan diri untuk menyimpan atau mengunci benda yang boleh dia gunakan untuk mencederakan diri.",
+            "Bantu dia mencari doktor atau ahli terapi. Tawarkan diri untuk pergi bersamanya.",
+            "Telefon talian bantuan untuk mendapatkan nasihat. Anda boleh berbuat demikian walaupun anda sendiri tidak dalam krisis.",
+            "Terus bertanya khabarnya, juga selepas krisis berlalu."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Jika dia mengambil antidepresan"
+        },
+        {
+          "type": "paragraph",
+          "text": "Antidepresan membantu ramai orang. Tetapi bagi sesetengah orang, kebanyakannya yang berumur bawah 25 tahun, fikiran untuk bunuh diri boleh meningkat dalam minggu-minggu pertama atau apabila dos berubah. Perhatikan dengan teliti, dan beritahu doktornya tentang apa-apa perubahan. Dia tidak patut berhenti mengambil ubat atas keputusan sendiri."
+        },
+        {
+          "type": "heading",
+          "text": "Jaga diri anda juga"
+        },
+        {
+          "type": "paragraph",
+          "text": "Menyokong seseorang boleh terasa berat. Berehatlah, dan ceritakan perasaan anda kepada seseorang. Anda boleh membantu, tetapi anda tidak boleh mengawal apa yang dilakukan oleh orang lain."
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Jadikan Persekitaran Selamat",
+      "headline": "Jadikan persekitaran anda selamat",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dorongan yang paling kuat sering berlalu. Menjauhkan benda berbahaya memberi anda masa sehingga dorongan itu berlalu. Jika anda rasa tidak selamat di tempat anda sekarang, pergi kepada orang lain atau buka Bantuan Segera."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Minta bantuan seseorang"
+        },
+        {
+          "type": "paragraph",
+          "text": "Minta seseorang yang anda percayai mengalihkan atau mengunci benda-benda itu. Jika anda pernah terfikir tentang cara untuk mencederakan diri, beritahu dia, supaya dia tahu apa yang perlu dialihkan dahulu. Anda boleh kata: “Boleh tolong simpankan beberapa barang saya sampai saya rasa lebih selamat?”"
+        },
+        {
+          "type": "heading",
+          "text": "Apa yang perlu dialihkan"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Ubat: simpan sedikit sahaja di rumah. Seseorang yang anda percayai boleh menyimpan bakinya dan memberikannya kepada anda mengikut preskripsi. Jangan berhenti mengambil ubat yang anda perlukan. Ahli farmasi boleh membantu dengan bekalan yang lebih sedikit dan ubat yang tidak lagi digunakan.",
+            "Senjata api: pilihan paling selamat ialah menyimpannya di luar rumah anda, di tempat yang sah dan berkunci. Jika tidak boleh, orang lain patut menguncinya dan memegang kuncinya.",
+            "Alkohol dan dadah: simpan sesedikit mungkin di rumah, atau langsung tiada.",
+            "Benda tajam: minta seseorang menyimpannya atau menguncinya.",
+            "Apa-apa lagi yang pernah anda terfikir untuk gunakan."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Jauhi tempat yang tidak selamat"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jika ada tempat di mana anda mungkin mencederakan diri, elakkan tempat itu buat masa ini, atau pergi hanya jika ditemani."
+        },
+        {
+          "type": "heading",
+          "text": "Masukkan dalam pelan keselamatan diri anda"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dalam Pelan, di bahagian Jadikan Persekitaran Selamat, tulis apa yang akan anda alihkan dan siapa yang akan membantu. Jangan ambil semula benda-benda itu sehingga anda sudah rasa selamat untuk beberapa waktu. Buat keputusan ini bersama orang yang membantu anda."
+        },
+        {
+          "type": "planSection",
+          "section": "environment"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Sumber",
+      "headline": "Bantuan lain",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Untuk bercakap dengan seseorang sekarang, buka Bantuan Segera."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Talian bantuan di seluruh dunia"
+        },
+        {
+          "type": "link",
+          "text": "Find A Helpline: cari mengikut negara (pelbagai bahasa)",
+          "url": "https://findahelpline.com/"
+        },
+        {
+          "type": "heading",
+          "text": "Untuk anda"
+        },
+        {
+          "type": "link",
+          "text": "Pertubuhan Kesihatan Sedunia (WHO): panduan bergambar untuk menangani tekanan, dengan latihan audio (pelbagai bahasa)",
+          "url": "https://www.who.int/publications/i/item/9789240003927"
+        },
+        {
+          "type": "link",
+          "text": "Now Matters Now: kemahiran untuk saat yang sangat sukar (dalam bahasa Inggeris)",
+          "url": "https://nowmattersnow.org/learn-skills/"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: menangani fikiran untuk bunuh diri (dalam bahasa Inggeris)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"
+        },
+        {
+          "type": "heading",
+          "text": "Untuk membantu orang lain"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: cara membantu dan bercakap dengan seseorang (dalam bahasa Inggeris)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"
+        },
+        {
+          "type": "link",
+          "text": "Persatuan Antarabangsa untuk Pencegahan Bunuh Diri: sokongan semasa krisis (dalam bahasa Inggeris)",
+          "url": "https://www.iasp.info/suicidalthoughts/"
+        },
+        {
+          "type": "note",
+          "text": "Laman web ini dikendalikan oleh organisasi lain, dan sebahagiannya memaparkan iklan. Nombor telefon di situ mungkin untuk negara lain. Untuk nombor di negara anda, gunakan Bantuan Segera."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Overzicht",
+      "headline": "Je bent niet alleen",
+      "blocks": [
+        {"type": "paragraph", "text": "Denk je aan zelfdoding? Je kunt nu hulp krijgen. Bij ‘Directe hulp’ zie je met wie je contact kunt opnemen."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Anderen hebben zich ook zo gevoeld"},
+        {"type": "paragraph", "text": "In een onderzoek in 17 landen had ongeveer 9 op de 100 volwassenen ooit serieus aan zelfdoding gedacht. Zulke gedachten betekenen niet dat je zwak bent. En het is niet jouw schuld."},
+        {"type": "heading", "text": "Hoe het komt"},
+        {"type": "paragraph", "text": "Deze gedachten komen vaak als de pijn groter voelt dan wat je aankunt. Door hevige pijn kun je ook moeilijker zien welke andere mogelijkheden er zijn."},
+        {"type": "heading", "text": "Het kan beter worden"},
+        {"type": "paragraph", "text": "De zwaarste momenten gaan vaak binnen minuten of uren voorbij. De pijn erachter kan langer duren, maar kan met tijd en steun minder worden. Veel mensen hebben zich zo slecht gevoeld en voelden zich later beter."},
+        {"type": "heading", "text": "Hoe deze app kan helpen"},
+        {"type": "bullets", "items": [
+          "Plan: je eigen stappen voor als de gedachten komen.",
+          "Gids: korte pagina’s over wat je kunt doen, hoe het verdergaat na een crisis en hoe je iemand anders helpt.",
+          "Directe hulp: mensen met wie je nu contact kunt opnemen."
+        ]},
+        {"type": "note", "text": "Deze app vervangt geen hulp van een arts, therapeut of andere hulpverlener."}
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Wat nu helpt",
+      "headline": "Omgaan met gedachten aan zelfdoding",
+      "blocks": [
+        {"type": "paragraph", "text": "Probeer één ding op deze pagina. Je hoeft niet alles te doen. Ben je bang dat je aan de gedachten toegeeft? Zoek dan nu hulp."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Geef het tijd"},
+        {"type": "paragraph", "text": "Beloof jezelf dat je de komende 24 uur niet toegeeft aan deze gedachten. Voelt dat te lang? Begin dan met tien minuten. Beloof het daarna opnieuw. Een gedachte is geen daad, en je hoeft vandaag niets te beslissen."},
+        {"type": "heading", "text": "Ga weg van gevaar"},
+        {"type": "paragraph", "text": "Ga naar een plek waar niets is waarmee je jezelf iets kunt aandoen, of vraag iemand om die spullen weg te halen. Drink geen alcohol en gebruik geen drugs. Daardoor kan het moeilijker worden om veilig te blijven."},
+        {"type": "heading", "text": "Zoek iemand op"},
+        {"type": "paragraph", "text": "Vertel het aan iemand die je vertrouwt. Blijf bij die persoon in de buurt of aan de telefoon. Je kunt zeggen: ‘Ik denk aan zelfdoding. Blijf alsjeblieft bij me.’ Kan die persoon niet helpen? Probeer dan iemand anders."},
+        {"type": "planSection", "section": "contacts"},
+        {"type": "heading", "text": "Volg je veiligheidsplan"},
+        {"type": "paragraph", "text": "Begin bovenaan en ga stap voor stap verder. Doe iets wat eerder heeft geholpen. Kijk naar je redenen om te leven. Ga ergens heen waar andere mensen zijn. Is dit niet genoeg? Open dan ‘Directe hulp’."},
+        {"type": "planSection", "section": "coping"},
+        {"type": "planSection", "section": "reasonsToLive"},
+        {"type": "heading", "text": "Doe het tegenovergestelde"},
+        {"type": "paragraph", "text": "Als je somber bent, wil je soms dingen doen die het erger maken. Wil je alleen zijn? Ga dan bij andere mensen in de buurt zitten. Wil je in bed blijven? Sta dan vijf minuten op."},
+        {"type": "heading", "text": "Los één klein probleem op"},
+        {"type": "paragraph", "text": "Schrijf op wat je dwarszit. Kies het kleinste probleem en vraag iemand om je daarbij te helpen. De grotere problemen kunnen wachten tot je weer helderder kunt denken."}
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Na een crisis",
+      "headline": "Verder na een crisis",
+      "blocks": [
+        {"type": "paragraph", "text": "Het kost tijd om je beter te voelen, en moeilijke dagen kunnen terugkomen. Dat betekent niet dat je hebt gefaald. Komen de gedachten terug? Gebruik dan je veiligheidsplan of open ‘Directe hulp’."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Zoek professionele hulp"},
+        {"type": "paragraph", "text": "Een huisarts, therapeut of psychiater kan je helpen. Gedachten aan zelfdoding hangen vaak samen met een depressie, andere aandoeningen of moeilijke gebeurtenissen. Therapie en medicijnen helpen veel mensen. In een lotgenotengroep ontmoet je mensen die je begrijpen."},
+        {"type": "paragraph", "text": "Voel je je slechter nadat je bent begonnen met een antidepressivum of nadat het is aangepast? Vertel het meteen aan je arts. Stop er niet zelf mee."},
+        {"type": "heading", "text": "Houd je dag eenvoudig"},
+        {"type": "paragraph", "text": "Sta elke dag rond dezelfde tijd op en ga rond dezelfde tijd naar bed. Plan een paar kleine dingen, zoals een maaltijd, een douche of een wandeling."},
+        {"type": "heading", "text": "Zorg voor jezelf"},
+        {"type": "bullets", "items": [
+          "Neem genoeg tijd om te slapen.",
+          "Eet op vaste tijden.",
+          "Beweeg, al is het maar een paar minuten.",
+          "Zorg dat je elke dag wat daglicht krijgt.",
+          "Houd contact met mensen die je steunen."
+        ]},
+        {"type": "heading", "text": "Ken je waarschuwingssignalen"},
+        {"type": "paragraph", "text": "Let op welke gedachten, stemmingen, mensen, plekken of situaties er vóór een crisis zijn, en schrijf ze in je veiligheidsplan. Vermijd wat je kunt vermijden. Bedenk voor de rest wat je dan gaat doen."},
+        {"type": "planSection", "section": "warningSigns"},
+        {"type": "heading", "text": "Wees voorzichtig met"},
+        {"type": "bullets", "items": [
+          "Lang alleen zijn.",
+          "Alcohol en drugs.",
+          "Dingen waardoor je je meestal slechter voelt.",
+          "Steeds maar blijven denken aan zelfdoding. Praat dan met iemand of doe iets uit je veiligheidsplan."
+        ]}
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Veiligheidsplan",
+      "headline": "Zo maak je een veiligheidsplan",
+      "blocks": [
+        {"type": "paragraph", "text": "Een veiligheidsplan is een korte lijst met stappen voor als je aan zelfdoding denkt. Begin met de eerste stap en ga door tot je je veilig voelt. Je kunt ‘Directe hulp’ altijd openen."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Hoe je begint"},
+        {"type": "paragraph", "text": "Schrijf je plan op een moment dat je rustiger bent. Doe het als het kan samen met een therapeut, een arts of iemand van een hulplijn. Je kunt ook alleen beginnen en het later aan iemand laten zien. Uit onderzoek blijkt dat een veiligheidsplan mensen kan helpen om niet toe te geven aan gedachten aan zelfdoding."},
+        {"type": "heading", "text": "Wat je opschrijft"},
+        {"type": "numbered", "items": [
+          "Waarschuwingssignalen: gedachten, gevoelens, situaties of gedrag waaraan je merkt dat er misschien een crisis begint.",
+          "Wat ik zelf kan doen: dingen die je in je eentje kunt doen en die je helpen om niet aan de gedachten toe te geven.",
+          "Redenen om te leven: de mensen, dingen en wensen die het belangrijkst voor je zijn.",
+          "Contacten: vrienden, familie en hulpverleners die je kunt bellen.",
+          "Plekken voor afleiding: veilige plekken waar andere mensen zijn.",
+          "Omgeving veilig maken: hoe je spullen waarmee je jezelf iets kunt aandoen uit de buurt houdt, en wie je daarbij helpt.",
+          "Overig: alles wat je verder wilt onthouden."
+        ]},
+        {"type": "heading", "text": "Zorg dat je er iets aan hebt"},
+        {"type": "bullets", "items": [
+          "Gebruik je eigen woorden.",
+          "Kies stappen die je op een slechte dag echt kunt doen.",
+          "Pas het plan aan als iets niet meer helpt.",
+          "Vertel iemand die je vertrouwt dat je een veiligheidsplan hebt."
+        ]},
+        {"type": "note", "text": "Gebruik je veiligheidsplan als het kan samen met professionele hulp. Het vervangt die hulp niet."}
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Zelfdoding voorkomen",
+      "headline": "Iemand helpen die aan zelfdoding denkt",
+      "blocks": [
+        {"type": "paragraph", "text": "Mensen die aan zelfdoding denken, willen vaak niet dood. Ze willen dat de pijn stopt. Je kunt helpen door ernaar te vragen, te luisteren en contact te houden."},
+        {"type": "heading", "text": "Als iemand nu in gevaar is"},
+        {"type": "bullets", "items": [
+          "Bel het noodnummer of ga samen naar de spoedafdeling van een ziekenhuis.",
+          "Blijf bij de ander, of zoek iemand die dat kan doen.",
+          "Haal spullen weg waarmee de ander zichzelf iets kan aandoen, als dat voor jou veilig kan."
+        ]},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Waarschuwingssignalen"},
+        {"type": "paragraph", "text": "Neem elk signaal serieus, vooral als het nieuw is of sterker wordt."},
+        {"type": "bullets", "items": [
+          "Zeggen dood te willen, of zoeken naar manieren om dat te doen.",
+          "Geen hoop meer hebben, geen uitweg zien, ondraaglijke pijn hebben of denken anderen tot last te zijn.",
+          "Zich terugtrekken, of geen interesse meer hebben in dingen die eerst belangrijk waren.",
+          "Meer alcohol of drugs gebruiken.",
+          "Grote veranderingen in stemming, slapen of eten.",
+          "Erg angstig of boos zijn, of gevaarlijke risico’s nemen.",
+          "Afscheid nemen, of belangrijke spullen weggeven.",
+          "Plotseling rustig zijn na een heel zware tijd."
+        ]},
+        {"type": "heading", "text": "Vraag het rechtstreeks"},
+        {"type": "paragraph", "text": "Je kunt vragen: ‘Denk je aan zelfdoding?’ Uit onderzoek blijkt dat die vraag de gedachten niet erger maakt."},
+        {"type": "paragraph", "text": "Is het antwoord ja? Vraag dan of er al een plan of een moment is, en of de ander de spullen heeft om het mee te doen. Is een van die dingen zo? Zoek dan meteen hulp. Zo niet, dan heeft de ander toch snel steun nodig."},
+        {"type": "heading", "text": "Luister"},
+        {"type": "bullets", "items": [
+          "Blijf rustig en laat de ander vertellen hoe het gaat.",
+          "Zeg dat je om de ander geeft en dat er hulp is.",
+          "Oordeel niet, ga niet in discussie en daag de ander nooit uit om het te doen.",
+          "Beloof niet dat je het geheimhoudt."
+        ]},
+        {"type": "heading", "text": "Help de ander veilig te blijven"},
+        {"type": "bullets", "items": [
+          "Bied aan om spullen waarmee de ander zichzelf iets kan aandoen te bewaren of achter slot te doen.",
+          "Help met het zoeken naar een arts of therapeut. Bied aan om mee te gaan.",
+          "Bel een hulplijn voor advies. Dat kan ook als je zelf niet in crisis bent.",
+          "Blijf vragen hoe het gaat, ook na de crisis."
+        ]},
+        {"type": "heading", "text": "Als iemand een antidepressivum gebruikt"},
+        {"type": "paragraph", "text": "Antidepressiva helpen veel mensen. Maar bij sommigen, vooral onder de 25 jaar, kunnen gedachten aan zelfdoding toenemen in de eerste weken of als de dosis verandert. Let goed op en vertel de arts over elke verandering. De ander moet niet op eigen houtje met het medicijn stoppen."},
+        {"type": "heading", "text": "Zorg ook voor jezelf"},
+        {"type": "paragraph", "text": "Iemand steunen kan zwaar zijn. Neem rust en praat met iemand over hoe jij je voelt. Je kunt helpen, maar je hebt niet in de hand wat een ander doet."}
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Omgeving veilig maken",
+      "headline": "Je omgeving veilig maken",
+      "blocks": [
+        {"type": "paragraph", "text": "De sterkste drang gaat vaak voorbij. Als gevaarlijke spullen ver weg zijn, geeft dat je tijd tot de drang minder wordt. Voel je je niet veilig waar je bent? Ga dan naar iemand toe of open ‘Directe hulp’."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Vraag iemand om hulp"},
+        {"type": "paragraph", "text": "Vraag iemand die je vertrouwt om spullen weg te halen of achter slot te doen. Heb je gedacht aan een manier om jezelf iets aan te doen? Vertel dat dan. Zo is duidelijk wat als eerste weg moet. Je kunt vragen: ‘Kun je een paar spullen voor me bewaren tot ik me veiliger voel?’"},
+        {"type": "heading", "text": "Wat je beter weghaalt"},
+        {"type": "bullets", "items": [
+          "Medicijnen: houd maar een klein beetje in huis. Iemand die je vertrouwt kan de rest bewaren en je geven wat is voorgeschreven. Stop niet met medicijnen die je nodig hebt. De apotheek kan helpen met kleinere hoeveelheden en met medicijnen die je niet meer gebruikt.",
+          "Vuurwapens: het veiligst is om ze niet in huis te hebben, maar op een wettelijk toegestane en beveiligde plek. Kan dat niet? Laat iemand anders ze dan achter slot doen en de sleutel bewaren.",
+          "Alcohol en drugs: houd zo weinig mogelijk in huis, of niets.",
+          "Scherpe voorwerpen: vraag iemand om ze te bewaren of achter slot te doen.",
+          "Al het andere waar je aan hebt gedacht."
+        ]},
+        {"type": "heading", "text": "Blijf weg van onveilige plekken"},
+        {"type": "paragraph", "text": "Is er een plek waar je jezelf iets zou kunnen aandoen? Blijf daar voorlopig weg, of ga er alleen samen met iemand heen."},
+        {"type": "heading", "text": "Zet het in je veiligheidsplan"},
+        {"type": "paragraph", "text": "Schrijf onder ‘Plan’, bij ‘Omgeving veilig maken’, wat je weghaalt en wie je daarbij helpt. Neem spullen pas terug als je je al een tijd veilig voelt. Beslis dat samen met degene die je helpt."},
+        {"type": "planSection", "section": "environment"}
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Meer informatie",
+      "headline": "Meer hulp",
+      "blocks": [
+        {"type": "paragraph", "text": "Wil je nu met iemand praten? Open dan ‘Directe hulp’."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Hulplijnen over de hele wereld"},
+        {"type": "link", "text": "Find A Helpline: zoeken per land (veel talen)", "url": "https://findahelpline.com/"},
+        {"type": "heading", "text": "Voor jou"},
+        {"type": "link", "text": "Wereldgezondheidsorganisatie: gids met tekeningen over omgaan met stress, met luisteroefeningen (veel talen)", "url": "https://www.who.int/publications/i/item/9789240003927"},
+        {"type": "link", "text": "Now Matters Now: vaardigheden voor heel zware momenten (in het Engels)", "url": "https://nowmattersnow.org/learn-skills/"},
+        {"type": "link", "text": "HelpGuide: omgaan met gedachten aan zelfdoding (in het Engels)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"},
+        {"type": "heading", "text": "Als je iemand anders wilt helpen"},
+        {"type": "link", "text": "HelpGuide: hoe je iemand helpt en het gesprek aangaat (in het Engels)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"},
+        {"type": "link", "text": "International Association for Suicide Prevention: steun in een crisis (in het Engels)", "url": "https://www.iasp.info/suicidalthoughts/"},
+        {"type": "note", "text": "Deze websites zijn van andere organisaties, en sommige tonen advertenties. Telefoonnummers daar kunnen voor een ander land zijn. Nummers voor jouw land vind je bij ‘Directe hulp’."}
+      ]
+    }
+  ]
+}

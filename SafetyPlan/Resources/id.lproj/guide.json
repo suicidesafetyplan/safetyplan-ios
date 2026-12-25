@@ -1,0 +1,477 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Gambaran Umum",
+      "headline": "Anda tidak sendirian",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Jika Anda sedang berpikir untuk bunuh diri, Anda bisa mendapat bantuan sekarang. Bantuan Segera menunjukkan siapa yang bisa Anda hubungi."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Orang lain juga pernah merasakannya"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dalam sebuah penelitian di 17 negara, sekitar 9 dari setiap 100 orang dewasa pernah sungguh-sungguh berpikir untuk bunuh diri. Punya pikiran seperti ini bukan berarti Anda lemah, dan ini bukan salah Anda."
+        },
+        {
+          "type": "heading",
+          "text": "Mengapa ini terjadi"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pikiran ini sering datang ketika rasa sakit terasa lebih besar daripada kemampuan kita menghadapinya. Rasa sakit yang berat juga bisa membuat pilihan lain sulit terlihat."
+        },
+        {
+          "type": "heading",
+          "text": "Keadaan bisa membaik"
+        },
+        {
+          "type": "paragraph",
+          "text": "Saat-saat yang paling berat sering berlalu dalam hitungan menit atau jam. Rasa sakit di baliknya mungkin bertahan lebih lama, tetapi bisa mereda seiring waktu dan dengan dukungan. Banyak orang pernah merasa seburuk ini, lalu kemudian merasa lebih baik."
+        },
+        {
+          "type": "heading",
+          "text": "Bagaimana aplikasi ini bisa membantu"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Rencana: langkah-langkah Anda sendiri untuk diikuti saat pikiran itu datang.",
+            "Panduan: halaman singkat tentang cara menghadapi, memulihkan diri, dan membantu orang lain.",
+            "Bantuan Segera: orang-orang yang bisa Anda hubungi saat ini juga."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Aplikasi ini tidak menggantikan perawatan dari dokter, terapis, atau tenaga profesional lainnya."
+        }
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Menghadapi",
+      "headline": "Menghadapi pikiran bunuh diri",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Coba satu hal di halaman ini. Anda tidak harus melakukan semuanya. Jika Anda mungkin akan mengikuti pikiran ini, cari bantuan sekarang."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Beri waktu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Berjanjilah pada diri sendiri untuk tidak mengikuti pikiran ini selama 24 jam ke depan. Jika itu terasa terlalu lama, mulailah dengan sepuluh menit. Lalu berjanjilah lagi. Pikiran bukanlah tindakan, dan Anda tidak harus memutuskan apa pun hari ini."
+        },
+        {
+          "type": "heading",
+          "text": "Menjauh dari bahaya"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pergilah ke tempat yang tidak ada benda yang bisa Anda pakai untuk menyakiti diri, atau minta seseorang menyingkirkannya. Jauhi alkohol dan narkoba. Keduanya bisa membuat Anda lebih sulit menjaga diri."
+        },
+        {
+          "type": "heading",
+          "text": "Bersama seseorang"
+        },
+        {
+          "type": "paragraph",
+          "text": "Beri tahu orang yang Anda percaya, dan tetaplah di dekatnya atau tetap bicara dengannya lewat telepon. Anda bisa berkata: “Aku sedang punya pikiran untuk bunuh diri. Tolong temani aku.” Jika satu orang tidak bisa membantu, coba orang lain."
+        },
+        {
+          "type": "planSection",
+          "section": "contacts"
+        },
+        {
+          "type": "heading",
+          "text": "Ikuti rencana keselamatan diri Anda"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mulailah dari atas, lalu lanjutkan ke bawah. Lakukan sesuatu yang pernah membantu. Lihat alasan Anda untuk hidup. Pergilah ke tempat yang ada orang lain. Jika ini belum cukup, buka Bantuan Segera."
+        },
+        {
+          "type": "planSection",
+          "section": "coping"
+        },
+        {
+          "type": "planSection",
+          "section": "reasonsToLive"
+        },
+        {
+          "type": "heading",
+          "text": "Lakukan kebalikannya"
+        },
+        {
+          "type": "paragraph",
+          "text": "Suasana hati yang buruk bisa mendorong Anda melakukan hal yang memperburuk keadaan. Jika Anda ingin menyendiri, duduklah di dekat orang lain. Jika Anda ingin terus di tempat tidur, bangunlah selama lima menit."
+        },
+        {
+          "type": "heading",
+          "text": "Selesaikan satu masalah kecil"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tulis apa yang membebani Anda. Pilih masalah yang paling kecil dan minta seseorang membantu Anda menyelesaikannya. Masalah yang lebih besar bisa menunggu sampai Anda bisa berpikir lebih jernih."
+        }
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Pemulihan",
+      "headline": "Pulih setelah krisis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Untuk membaik dibutuhkan waktu, dan hari-hari yang berat bisa datang lagi. Itu bukan berarti Anda gagal. Jika pikiran itu kembali, gunakan rencana keselamatan diri Anda atau buka Bantuan Segera."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Cari bantuan profesional"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dokter, terapis, atau psikiater bisa membantu. Pikiran bunuh diri sering berkaitan dengan depresi, kondisi kesehatan lain, atau peristiwa berat dalam hidup. Terapi dan obat membantu banyak orang. Kelompok dukungan bisa mempertemukan Anda dengan orang-orang yang mengerti."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jika Anda mulai minum atau mengganti obat antidepresan lalu merasa lebih buruk, segera beri tahu dokter Anda. Jangan berhenti meminumnya atas keputusan sendiri."
+        },
+        {
+          "type": "heading",
+          "text": "Jalani rutinitas sederhana"
+        },
+        {
+          "type": "paragraph",
+          "text": "Bangun dan tidurlah pada jam yang kurang lebih sama setiap hari. Rencanakan beberapa hal kecil, seperti makan, mandi, atau berjalan kaki."
+        },
+        {
+          "type": "heading",
+          "text": "Rawat diri Anda"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Beri diri Anda cukup waktu untuk tidur.",
+            "Makan secara teratur.",
+            "Gerakkan tubuh, walau hanya beberapa menit.",
+            "Luangkan waktu di bawah cahaya matahari.",
+            "Tetap berhubungan dengan orang-orang yang mendukung Anda."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Kenali tanda peringatan Anda"
+        },
+        {
+          "type": "paragraph",
+          "text": "Perhatikan pikiran, suasana hati, orang, tempat, atau situasi yang muncul sebelum krisis, lalu tulis di rencana keselamatan diri Anda. Hindari yang bisa dihindari. Untuk yang lain, tentukan apa yang akan Anda lakukan."
+        },
+        {
+          "type": "planSection",
+          "section": "warningSigns"
+        },
+        {
+          "type": "heading",
+          "text": "Hati-hati dengan"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Sendirian dalam waktu lama.",
+            "Alkohol dan narkoba.",
+            "Hal-hal yang biasanya membuat Anda merasa lebih buruk.",
+            "Terus-menerus memikirkan bunuh diri. Jika ini terjadi, bicaralah dengan seseorang atau lakukan sesuatu dari rencana keselamatan diri Anda."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Rencana Keselamatan Diri",
+      "headline": "Cara membuat rencana keselamatan diri",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rencana keselamatan diri adalah daftar singkat berisi langkah-langkah untuk saat Anda punya pikiran bunuh diri. Mulailah dari langkah pertama dan teruskan sampai Anda merasa aman. Anda bisa membuka Bantuan Segera kapan saja."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Cara memulai"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tulis rencana Anda saat Anda merasa lebih tenang. Jika bisa, buatlah bersama terapis, dokter, atau konselor hotline. Anda juga bisa mulai sendiri dan menunjukkannya kepada seseorang nanti. Penelitian menemukan bahwa membuat rencana keselamatan diri bisa membantu orang untuk tidak mengikuti pikiran bunuh diri."
+        },
+        {
+          "type": "heading",
+          "text": "Apa yang ditulis"
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Tanda Peringatan: pikiran, perasaan, situasi, atau perilaku yang memberi tahu Anda bahwa krisis mungkin mulai terjadi.",
+            "Cara Mengatasi: hal-hal yang bisa Anda lakukan sendiri agar tidak mengikuti pikiran itu.",
+            "Alasan untuk Hidup: orang, hal, dan harapan yang paling berarti bagi Anda.",
+            "Kontak: teman, keluarga, dan tenaga profesional yang bisa Anda telepon.",
+            "Tempat Mengalihkan Pikiran: tempat aman yang ada orang lain di sekitarnya.",
+            "Membuat Lingkungan Aman: cara Anda menjauhkan benda yang bisa dipakai untuk menyakiti diri, dan siapa yang akan membantu.",
+            "Lainnya: hal lain yang ingin Anda ingat."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Agar tetap berguna"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Gunakan kata-kata Anda sendiri.",
+            "Pilih langkah yang benar-benar bisa Anda lakukan di hari yang buruk.",
+            "Ubah rencana ketika ada yang tidak lagi membantu.",
+            "Beri tahu orang yang Anda percaya bahwa Anda punya rencana keselamatan diri."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Jika bisa, gunakan rencana keselamatan diri bersama perawatan profesional. Rencana ini tidak menggantikan perawatan itu."
+        }
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Pencegahan Bunuh Diri",
+      "headline": "Membantu orang yang berpikir untuk bunuh diri",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Orang yang berpikir untuk bunuh diri sering kali ingin rasa sakitnya berhenti, bukan ingin mati. Anda bisa membantu dengan bertanya, mendengarkan, dan tetap berhubungan."
+        },
+        {
+          "type": "heading",
+          "text": "Jika dia dalam bahaya sekarang"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Telepon nomor darurat, atau antar dia ke IGD.",
+            "Temani dia, atau cari orang yang bisa menemaninya.",
+            "Singkirkan benda yang bisa dia pakai untuk menyakiti diri, jika Anda bisa melakukannya dengan aman."
+          ]
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Tanda peringatan"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anggap serius setiap tanda, terutama jika tanda itu baru muncul atau makin kuat."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Berbicara tentang ingin mati, atau mencari cara untuk melakukannya.",
+            "Merasa putus asa, terjebak, sakit yang tak tertahankan, atau menjadi beban bagi orang lain.",
+            "Menjauh dari orang-orang, atau tidak lagi tertarik pada hal yang dia sukai.",
+            "Lebih banyak memakai alkohol atau narkoba.",
+            "Perubahan besar pada suasana hati, tidur, atau pola makan.",
+            "Rasa cemas atau marah yang kuat, atau melakukan hal-hal berbahaya.",
+            "Berpamitan, atau membagikan barang-barang penting miliknya.",
+            "Tiba-tiba tenang setelah masa yang sangat berat."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Tanyakan langsung"
+        },
+        {
+          "type": "paragraph",
+          "text": "Anda bisa bertanya: “Apakah kamu sedang berpikir untuk bunuh diri?” Penelitian menunjukkan bahwa bertanya tidak membuat pikiran bunuh diri bertambah parah."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jika dia menjawab ya, tanyakan apakah dia sudah punya rencana, waktunya, atau benda yang akan dipakai. Jika salah satunya ada, segera cari bantuan. Jika tidak, dia tetap perlu dukungan secepatnya."
+        },
+        {
+          "type": "heading",
+          "text": "Dengarkan"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Tetap tenang, dan biarkan dia bercerita tentang perasaannya.",
+            "Katakan bahwa Anda peduli dan bahwa bantuan tersedia.",
+            "Jangan menghakimi, mendebat, atau menantangnya untuk melakukannya.",
+            "Jangan berjanji untuk merahasiakannya."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Bantu dia tetap aman"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Tawarkan untuk menyimpan atau mengunci benda yang bisa dia pakai untuk menyakiti diri.",
+            "Bantu dia mencari dokter atau terapis. Tawarkan untuk menemaninya ke sana.",
+            "Telepon hotline untuk meminta saran. Anda bisa melakukannya walaupun Anda sendiri tidak sedang dalam krisis.",
+            "Terus tanyakan kabarnya, juga setelah krisis berlalu."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Jika dia minum antidepresan"
+        },
+        {
+          "type": "paragraph",
+          "text": "Antidepresan membantu banyak orang. Namun pada sebagian orang, terutama yang berusia di bawah 25 tahun, pikiran bunuh diri bisa meningkat pada minggu-minggu pertama atau saat dosisnya berubah. Perhatikan baik-baik, dan beri tahu dokternya jika ada perubahan apa pun. Jangan sampai dia berhenti minum obat atas keputusan sendiri."
+        },
+        {
+          "type": "heading",
+          "text": "Rawat diri Anda juga"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mendukung seseorang bisa terasa berat. Beristirahatlah, dan ceritakan perasaan Anda kepada seseorang. Anda bisa membantu, tetapi Anda tidak bisa mengendalikan apa yang dilakukan orang lain."
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Membuat Lingkungan Aman",
+      "headline": "Membuat lingkungan Anda aman",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dorongan yang paling kuat sering berlalu. Menjauhkan benda berbahaya memberi Anda waktu sampai dorongan itu berlalu. Jika Anda tidak merasa aman di tempat Anda sekarang, pergilah ke orang lain atau buka Bantuan Segera."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Minta bantuan seseorang"
+        },
+        {
+          "type": "paragraph",
+          "text": "Minta orang yang Anda percaya untuk menyingkirkan atau mengunci benda-benda itu. Jika Anda pernah memikirkan suatu cara untuk menyakiti diri, beri tahu dia, supaya dia tahu apa yang harus disingkirkan lebih dulu. Anda bisa berkata: “Bisa tolong simpankan beberapa barangku sampai aku merasa lebih aman?”"
+        },
+        {
+          "type": "heading",
+          "text": "Apa yang perlu disingkirkan"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Obat: simpan sedikit saja di rumah. Orang yang Anda percaya bisa menyimpan sisanya dan memberikannya sesuai resep. Jangan berhenti minum obat yang Anda perlukan. Apoteker bisa membantu soal obat dalam jumlah lebih sedikit dan obat yang tidak lagi dipakai.",
+            "Senjata api: pilihan paling aman adalah menyimpannya di luar rumah, di tempat yang legal dan terkunci. Jika tidak bisa, sebaiknya orang lain yang menguncinya dan memegang kuncinya.",
+            "Alkohol dan narkoba: simpan sesedikit mungkin di rumah, atau jangan sama sekali.",
+            "Benda tajam: minta seseorang menyimpannya atau menguncinya.",
+            "Benda lain yang pernah terpikir akan Anda pakai."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Jauhi tempat yang tidak aman"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jika ada tempat di mana Anda mungkin menyakiti diri, hindari dulu tempat itu, atau pergilah ke sana hanya jika ditemani."
+        },
+        {
+          "type": "heading",
+          "text": "Masukkan ke rencana keselamatan diri Anda"
+        },
+        {
+          "type": "paragraph",
+          "text": "Di Rencana, pada bagian Membuat Lingkungan Aman, tulis apa yang akan Anda singkirkan dan siapa yang akan membantu. Jangan ambil kembali benda-benda itu sebelum Anda merasa aman selama beberapa waktu. Putuskan hal ini bersama orang yang membantu Anda."
+        },
+        {
+          "type": "planSection",
+          "section": "environment"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Sumber Bantuan",
+      "headline": "Bantuan lainnya",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Untuk bicara dengan seseorang sekarang, buka Bantuan Segera."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Hotline di seluruh dunia"
+        },
+        {
+          "type": "link",
+          "text": "Find A Helpline: cari menurut negara (banyak bahasa)",
+          "url": "https://findahelpline.com/"
+        },
+        {
+          "type": "heading",
+          "text": "Untuk Anda"
+        },
+        {
+          "type": "link",
+          "text": "Organisasi Kesehatan Dunia (WHO): panduan bergambar untuk menghadapi stres, dengan latihan audio (banyak bahasa)",
+          "url": "https://www.who.int/publications/i/item/9789240003927"
+        },
+        {
+          "type": "link",
+          "text": "Now Matters Now: keterampilan untuk saat-saat yang sangat berat (dalam bahasa Inggris)",
+          "url": "https://nowmattersnow.org/learn-skills/"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: menghadapi pikiran bunuh diri (dalam bahasa Inggris)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"
+        },
+        {
+          "type": "heading",
+          "text": "Untuk membantu orang lain"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: cara membantu dan berbicara dengan seseorang (dalam bahasa Inggris)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"
+        },
+        {
+          "type": "link",
+          "text": "Asosiasi Internasional untuk Pencegahan Bunuh Diri: dukungan saat krisis (dalam bahasa Inggris)",
+          "url": "https://www.iasp.info/suicidalthoughts/"
+        },
+        {
+          "type": "note",
+          "text": "Situs-situs ini dikelola oleh organisasi lain, dan sebagian menampilkan iklan. Nomor telepon di sana mungkin untuk negara lain. Untuk nomor di negara Anda, gunakan Bantuan Segera."
+        }
+      ]
+    }
+  ]
+}

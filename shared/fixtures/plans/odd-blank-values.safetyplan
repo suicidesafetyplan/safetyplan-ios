@@ -1,0 +1,42 @@
+{
+  "format": "safetyplan",
+  "version": 1,
+  "updated": "2026-12-24T17:00:00Z",
+  "items": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "section": "contacts",
+      "text": "Null number",
+      "phone": null
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "section": "contacts",
+      "text": "Blank number",
+      "phone": "  "
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "section": "contacts",
+      "text": null,
+      "phone": "555 0100"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "section": "contacts",
+      "phone": "555 0101"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "section": "coping",
+      "text": "   "
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000006",
+      "section": "contacts",
+      "text": "",
+      "phone": ""
+    }
+  ],
+  "other": ""
+}

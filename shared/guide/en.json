@@ -1,0 +1,477 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Overview",
+      "headline": "You are not alone",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If you are thinking about suicide, you can get help now. Crisis shows who you can contact."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Other people have felt this way"
+        },
+        {
+          "type": "paragraph",
+          "text": "In a study of 17 countries, about 9 in every 100 adults had seriously thought about suicide at some point in their lives. Having these thoughts does not mean you are weak, and it is not your fault."
+        },
+        {
+          "type": "heading",
+          "text": "Why it happens"
+        },
+        {
+          "type": "paragraph",
+          "text": "These thoughts often come when pain feels bigger than your ways of coping with it. Strong pain can also make other choices hard to see."
+        },
+        {
+          "type": "heading",
+          "text": "It can get better"
+        },
+        {
+          "type": "paragraph",
+          "text": "The strongest moments often pass within minutes or hours. The pain behind them may last longer, but it can ease with time and support. Many people have felt this bad and later felt better."
+        },
+        {
+          "type": "heading",
+          "text": "How this app can help"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Plan: your own steps to follow when the thoughts come.",
+            "Guide: short pages about coping, recovering and helping someone else.",
+            "Crisis: people you can contact right now."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "This app does not replace care from a doctor, therapist or other professional."
+        }
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Coping",
+      "headline": "Coping with suicidal thoughts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Try one thing on this page. You don’t have to do all of it. If you might act on these thoughts, get help now."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Give it time"
+        },
+        {
+          "type": "paragraph",
+          "text": "Promise yourself you won’t act on these thoughts for the next 24 hours. If that feels too long, start with ten minutes. Then promise again. A thought is not an action, and you don’t have to decide anything today."
+        },
+        {
+          "type": "heading",
+          "text": "Move away from danger"
+        },
+        {
+          "type": "paragraph",
+          "text": "Go somewhere without things you could use to hurt yourself, or ask someone to take them away. Stay away from alcohol and drugs. They can make it harder to stay safe."
+        },
+        {
+          "type": "heading",
+          "text": "Be with someone"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tell someone you trust, and stay near them or on the phone with them. You can say: “I’m having thoughts of suicide. Please stay with me.” If one person can’t help, try another."
+        },
+        {
+          "type": "planSection",
+          "section": "contacts"
+        },
+        {
+          "type": "heading",
+          "text": "Follow your safety plan"
+        },
+        {
+          "type": "paragraph",
+          "text": "Start at the top and work down. Do something that has helped before. Look at your reasons to live. Go somewhere with people around. If this is not enough, open Crisis."
+        },
+        {
+          "type": "planSection",
+          "section": "coping"
+        },
+        {
+          "type": "planSection",
+          "section": "reasonsToLive"
+        },
+        {
+          "type": "heading",
+          "text": "Do the opposite"
+        },
+        {
+          "type": "paragraph",
+          "text": "A low mood can push you toward things that make it worse. If you want to be alone, sit near people. If you want to stay in bed, get up for five minutes."
+        },
+        {
+          "type": "heading",
+          "text": "Solve one small problem"
+        },
+        {
+          "type": "paragraph",
+          "text": "Write down what is troubling you. Choose the smallest problem and ask someone to help you with it. The bigger ones can wait until you can think more clearly."
+        }
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Recovering",
+      "headline": "Recovering after a crisis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Getting better takes time, and hard days can come back. That does not mean you have failed. If the thoughts return, use your safety plan or open Crisis."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Get professional support"
+        },
+        {
+          "type": "paragraph",
+          "text": "A doctor, therapist or psychiatrist can help. Suicidal thoughts are often linked to depression, other conditions or hard events in life. Therapy and medicine help many people. A support group can connect you with people who understand."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you start or change an antidepressant and feel worse, tell your doctor right away. Don’t stop taking it on your own."
+        },
+        {
+          "type": "heading",
+          "text": "Keep a simple routine"
+        },
+        {
+          "type": "paragraph",
+          "text": "Get up and go to bed at about the same time each day. Plan a few small things, such as a meal, a shower or a walk."
+        },
+        {
+          "type": "heading",
+          "text": "Take care of yourself"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Give yourself enough time to sleep.",
+            "Eat regular meals.",
+            "Move your body, even for a few minutes.",
+            "Spend some time in daylight.",
+            "Stay in touch with people who support you."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Know your warning signs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Notice the thoughts, moods, people, places or situations that come before a crisis, and write them in your safety plan. Avoid the ones you can. For the others, decide what you will do."
+        },
+        {
+          "type": "planSection",
+          "section": "warningSigns"
+        },
+        {
+          "type": "heading",
+          "text": "Be careful with"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Being alone for a long time.",
+            "Alcohol and drugs.",
+            "Things that usually make you feel worse.",
+            "Thinking about suicide over and over. If this happens, talk to someone or do something from your safety plan."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Safety Plan",
+      "headline": "How to make a safety plan",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A safety plan is a short list of steps for when you have thoughts of suicide. Start with the first step and keep going until you feel safe. You can open Crisis at any time."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "How to start"
+        },
+        {
+          "type": "paragraph",
+          "text": "Write your plan when you feel calmer. If you can, make it with a therapist, a doctor or a helpline counselor. You can also start on your own and show it to someone later. Studies have found that safety planning can help people not to act on suicidal thoughts."
+        },
+        {
+          "type": "heading",
+          "text": "What to write"
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Warning Signs: thoughts, feelings, situations or behaviors that tell you a crisis may be starting.",
+            "Coping Strategies: things you can do on your own that help you not to act on the thoughts.",
+            "Reasons to Live: the people, things and hopes that matter most to you.",
+            "Contacts: friends, family and professionals you can call.",
+            "Places for Distraction: safe places with other people around.",
+            "Making Environment Safe: how you will keep away things you could use to hurt yourself, and who will help.",
+            "Other: anything else you want to remember."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Keep it useful"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Use your own words.",
+            "Choose steps you can really do on a bad day.",
+            "Change the plan when something stops helping.",
+            "Tell someone you trust that you have a safety plan."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "If you can, use your safety plan together with professional care. It does not replace that care."
+        }
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Suicide Prevention",
+      "headline": "Helping someone who is thinking about suicide",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "People who think about suicide often want the pain to stop, not to die. You can help by asking, listening and staying in touch."
+        },
+        {
+          "type": "heading",
+          "text": "If they are in danger now"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Call the emergency number, or go with them to an emergency department.",
+            "Stay with them, or find someone who can.",
+            "Move things they could use to hurt themselves, if you can do it safely."
+          ]
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Warning signs"
+        },
+        {
+          "type": "paragraph",
+          "text": "Take every sign seriously, especially if it is new or getting stronger."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Talking about wanting to die, or looking for ways to do it.",
+            "Feeling hopeless, trapped, in unbearable pain or a burden to others.",
+            "Staying away from people, or losing interest in things they care about.",
+            "Using more alcohol or drugs.",
+            "Big changes in mood, sleep or eating.",
+            "Strong anxiety or anger, or taking dangerous risks.",
+            "Saying goodbye, or giving away important things.",
+            "Sudden calm after a very low time."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Ask directly"
+        },
+        {
+          "type": "paragraph",
+          "text": "You can say: “Are you having thoughts of suicide?” Studies show that asking does not make suicidal thoughts worse."
+        },
+        {
+          "type": "paragraph",
+          "text": "If they say yes, ask if they have a plan, a time, or the things they would use. If they have any of these, get help right away. If they don’t, they still need support soon."
+        },
+        {
+          "type": "heading",
+          "text": "Listen"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Stay calm, and let them talk about how they feel.",
+            "Tell them you care and that help is available.",
+            "Don’t judge, argue or dare them to act.",
+            "Don’t promise to keep it secret."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Help them stay safe"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Offer to keep or lock away things they could use to hurt themselves.",
+            "Help them find a doctor or therapist. Offer to go with them.",
+            "Call a helpline for advice. You can do this even if you are not in crisis.",
+            "Keep asking how they are, also after the crisis."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "If they take an antidepressant"
+        },
+        {
+          "type": "paragraph",
+          "text": "Antidepressants help many people. But for some, mostly those under 25, suicidal thoughts can increase in the first weeks or when the dose changes. Watch closely, and tell their doctor about any change. They should not stop taking it on their own."
+        },
+        {
+          "type": "heading",
+          "text": "Take care of yourself"
+        },
+        {
+          "type": "paragraph",
+          "text": "Supporting someone can be hard. Rest, and talk to someone about how you feel. You can help, but you can’t control what another person does."
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Making Environment Safe",
+      "headline": "Making your environment safe",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The strongest urges often pass. Keeping dangerous things far away gives you time for that to happen. If you don’t feel safe where you are, go to another person or open Crisis."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Ask someone to help"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ask someone you trust to take things away or lock them up. If you have thought about a way to hurt yourself, tell them, so they know what to move first. You can say: “Can you keep some things for me until I feel safer?”"
+        },
+        {
+          "type": "heading",
+          "text": "What to move"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Medicine: keep only a little at home. Someone you trust can keep the rest and give you what is prescribed. Don’t stop medicine you need. A pharmacist can help with smaller amounts and with medicine you no longer use.",
+            "Firearms: the safest choice is to keep them away from your home, in a legal and secure place. If that is not possible, someone else should lock them up and keep the key.",
+            "Alcohol and drugs: keep as little as possible at home, or none.",
+            "Sharp objects: ask someone to keep them, or to lock them away.",
+            "Anything else you have thought about using."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Stay away from unsafe places"
+        },
+        {
+          "type": "paragraph",
+          "text": "If there is a place where you might hurt yourself, avoid it for now, or go only with someone."
+        },
+        {
+          "type": "heading",
+          "text": "Put it in your safety plan"
+        },
+        {
+          "type": "paragraph",
+          "text": "In Plan, under Making Environment Safe, write what you will move and who will help. Don’t take things back until you have felt safe for some time. Decide this together with the person who helps you."
+        },
+        {
+          "type": "planSection",
+          "section": "environment"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Resources",
+      "headline": "More help",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To talk to someone now, open Crisis."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Helplines around the world"
+        },
+        {
+          "type": "link",
+          "text": "Find A Helpline: search by country (many languages)",
+          "url": "https://findahelpline.com/"
+        },
+        {
+          "type": "heading",
+          "text": "For you"
+        },
+        {
+          "type": "link",
+          "text": "World Health Organization: a picture guide to coping with stress, with audio exercises (many languages)",
+          "url": "https://www.who.int/publications/i/item/9789240003927"
+        },
+        {
+          "type": "link",
+          "text": "Now Matters Now: skills for very hard moments (in English)",
+          "url": "https://nowmattersnow.org/learn-skills/"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: coping with thoughts of suicide (in English)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"
+        },
+        {
+          "type": "heading",
+          "text": "For helping someone else"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: how to help and talk to someone (in English)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"
+        },
+        {
+          "type": "link",
+          "text": "International Association for Suicide Prevention: support in a crisis (in English)",
+          "url": "https://www.iasp.info/suicidalthoughts/"
+        },
+        {
+          "type": "note",
+          "text": "Other organizations run these websites, and some of them show ads. Phone numbers there may be for another country. For numbers in your country, use Crisis."
+        }
+      ]
+    }
+  ]
+}

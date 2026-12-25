@@ -1,0 +1,32 @@
+{
+  "format": "safetyplan",
+  "version": 1,
+  "updated": "2026-12-24T17:00:00Z",
+  "items": [
+    {
+      "section": "coping",
+      "text": "No id"
+    },
+    {
+      "id": "abc",
+      "section": "coping",
+      "text": "Id is not a UUID"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "section": "coping",
+      "text": "First"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "section": "coping",
+      "text": "Same id as First"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000abc",
+      "section": "coping",
+      "text": "Lowercase id"
+    }
+  ],
+  "other": ""
+}

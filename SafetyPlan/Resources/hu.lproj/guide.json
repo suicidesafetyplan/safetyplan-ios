@@ -1,0 +1,202 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Kezdésnek",
+      "headline": "Nincs egyedül",
+      "blocks": [
+        { "type": "paragraph", "text": "Ha öngyilkosságra gondol, most azonnal kaphat segítséget. A Krízis lapon látja, kihez fordulhat." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Mások is éreztek már így" },
+        { "type": "paragraph", "text": "Egy 17 országban végzett kutatás szerint 100 felnőttből körülbelül 9 gondolt már komolyan öngyilkosságra élete során. Az ilyen gondolatok nem jelentenek gyengeséget, és nem Ön tehet róluk." },
+        { "type": "heading", "text": "Miért történik ez" },
+        { "type": "paragraph", "text": "Ezek a gondolatok gyakran akkor jönnek, amikor a fájdalom nagyobbnak tűnik annál, mint amivel meg tudunk birkózni. Az erős fájdalomtól a többi lehetőséget is nehéz észrevenni." },
+        { "type": "heading", "text": "Lehet jobb" },
+        { "type": "paragraph", "text": "A legnehezebb pillanatok gyakran percek vagy órák alatt elmúlnak. A mögöttük lévő fájdalom tovább tarthat, de idővel és támogatással enyhülhet. Sokan érezték már magukat ilyen rosszul, és később jobban lettek." },
+        { "type": "heading", "text": "Miben segíthet ez az alkalmazás" },
+        { "type": "bullets", "items": [
+          "Terv: a biztonsági terve, saját lépésekkel arra az időre, amikor jönnek ezek a gondolatok.",
+          "Útmutató: rövid oldalak arról, hogyan lehet átvészelni a nehéz időt, felépülni és segíteni másoknak.",
+          "Krízis: akikhez most azonnal fordulhat."
+        ] },
+        { "type": "note", "text": "Ez az alkalmazás nem helyettesíti az orvos, a terapeuta vagy más szakember segítségét." }
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Átvészelni a nehéz időt",
+      "headline": "Mit tehet, ha öngyilkossági gondolatai vannak",
+      "blocks": [
+        { "type": "paragraph", "text": "Próbáljon ki egy dolgot erről az oldalról. Nem kell mindent megtennie. Ha úgy érzi, hogy kárt tehet magában, kérjen segítséget most." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Adjon időt magának" },
+        { "type": "paragraph", "text": "Ígérje meg magának, hogy a következő 24 órában nem tesz semmit maga ellen. Ha ez túl hosszúnak tűnik, kezdje tíz perccel. Aztán ígérje meg újra. Gondolni valamire nem ugyanaz, mint megtenni, és ma semmiről sem kell döntenie." },
+        { "type": "heading", "text": "Távolodjon el a veszélytől" },
+        { "type": "paragraph", "text": "Menjen olyan helyre, ahol nincsenek olyan dolgok, amelyekkel árthat magának, vagy kérjen meg valakit, hogy vigye el őket. Kerülje az alkoholt és a drogokat. Ezek mellett nehezebb biztonságban maradni." },
+        { "type": "heading", "text": "Legyen valakivel" },
+        { "type": "paragraph", "text": "Mondja el valakinek, akiben megbízik, és maradjon a közelében, vagy beszéljen vele telefonon. Mondhatja ezt: „Öngyilkossági gondolataim vannak. Kérlek, maradj velem.” Ha valaki nem tud segíteni, próbálja meg mással." },
+        { "type": "planSection", "section": "contacts" },
+        { "type": "heading", "text": "Kövesse a biztonsági tervét" },
+        { "type": "paragraph", "text": "Kezdje az elején, és haladjon lefelé. Tegyen meg valamit, ami már segített korábban. Nézze meg, amiért érdemes élni. Menjen emberek közé. Ha ez nem elég, nyissa meg a Krízis lapot." },
+        { "type": "planSection", "section": "coping" },
+        { "type": "planSection", "section": "reasonsToLive" },
+        { "type": "heading", "text": "Tegye az ellenkezőjét" },
+        { "type": "paragraph", "text": "A rossz hangulat olyan dolgok felé terelheti, amelyektől még rosszabb lesz. Ha el akar vonulni mindenkitől, üljön le emberek közelében. Ha ágyban akar maradni, keljen fel öt percre." },
+        { "type": "heading", "text": "Oldjon meg egy kis problémát" },
+        { "type": "paragraph", "text": "Írja le, mi bántja. Válassza ki a legkisebb problémát, és kérjen hozzá segítséget valakitől. A nagyobbak várhatnak, amíg tisztábban tud gondolkodni." }
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Felépülés",
+      "headline": "Felépülés krízis után",
+      "blocks": [
+        { "type": "paragraph", "text": "A felépüléshez idő kell, és a nehéz napok visszatérhetnek. Ez nem kudarc. Ha a gondolatok visszajönnek, használja a biztonsági tervét, vagy nyissa meg a Krízis lapot." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Kérjen segítséget szakembertől" },
+        { "type": "paragraph", "text": "Orvos, terapeuta vagy pszichiáter is segíthet. Az öngyilkossági gondolatok gyakran depresszióval, más betegséggel vagy nehéz életeseményekkel függnek össze. A terápia és a gyógyszer sok embernek segít. Egy támogató csoportban olyanokkal találkozhat, akik megértik ezt." },
+        { "type": "paragraph", "text": "Ha egy antidepresszáns elkezdése vagy módosítása után rosszabbul érzi magát, azonnal szóljon az orvosának. Ne hagyja abba a szedését az orvosa nélkül." },
+        { "type": "heading", "text": "Tartson egyszerű napirendet" },
+        { "type": "paragraph", "text": "Keljen és feküdjön minden nap nagyjából ugyanakkor. Tervezzen be néhány apró dolgot, például egy étkezést, egy zuhanyt vagy egy sétát." },
+        { "type": "heading", "text": "Vigyázzon magára" },
+        { "type": "bullets", "items": [
+          "Hagyjon elég időt az alvásra.",
+          "Egyen rendszeresen.",
+          "Mozogjon, akár csak néhány percet.",
+          "Töltsön egy kis időt napfényben.",
+          "Tartsa a kapcsolatot azokkal, akik támogatják."
+        ] },
+        { "type": "heading", "text": "Ismerje meg a figyelmeztető jeleit" },
+        { "type": "paragraph", "text": "Figyelje meg, milyen gondolatok, hangulatok, emberek, helyek vagy helyzetek előzik meg a krízist, és írja be őket a biztonsági tervébe. Amit lehet, kerüljön el. A többinél döntse el előre, mit fog tenni." },
+        { "type": "planSection", "section": "warningSigns" },
+        { "type": "heading", "text": "Mire figyeljen" },
+        { "type": "bullets", "items": [
+          "Ha sokáig van egyedül.",
+          "Alkohol és drogok.",
+          "Olyan dolgok, amelyektől általában rosszabbul érzi magát.",
+          "Ha újra meg újra öngyilkosságra gondol. Ilyenkor beszéljen valakivel, vagy tegyen meg valamit a biztonsági tervéből."
+        ] }
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Biztonsági terv",
+      "headline": "Hogyan készítsen biztonsági tervet",
+      "blocks": [
+        { "type": "paragraph", "text": "A biztonsági terv rövid lista azokról a lépésekről, amelyeket akkor tehet meg, ha öngyilkossági gondolatai vannak. Kezdje az első lépéssel, és folytassa, amíg biztonságban nem érzi magát. A Krízis lapot bármikor megnyithatja." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Hogyan kezdje el" },
+        { "type": "paragraph", "text": "Akkor írja meg a biztonsági tervét, amikor nyugodtabb. Ha lehet, készítse el terapeutával, orvossal vagy egy segélyvonal munkatársával. Elkezdheti egyedül is, és később megmutathatja valakinek. Kutatások szerint a biztonsági terv segíthet abban, hogy valaki ne engedjen az öngyilkossági gondolatoknak." },
+        { "type": "heading", "text": "Mit írjon bele" },
+        { "type": "numbered", "items": [
+          "Figyelmeztető jelek: gondolatok, érzések, helyzetek vagy viselkedés, amelyek jelzik, hogy krízis kezdődhet.",
+          "Ami segít átvészelni: amit egyedül megtehet azért, hogy ne engedjen ezeknek a gondolatoknak.",
+          "Amiért érdemes élni: az emberek, dolgok és remények, amelyek a legfontosabbak Önnek.",
+          "Akiket felhívhatok: barátok, családtagok és szakemberek, akiket felhívhat.",
+          "Ahol másra gondolhatok: biztonságos helyek, ahol mások is vannak.",
+          "Biztonságos környezet: hogyan tartja távol azokat a dolgokat, amelyekkel árthat magának, és ki segít ebben.",
+          "Egyéb: bármi más, amire emlékezni szeretne."
+        ] },
+        { "type": "heading", "text": "Hogy a terv segítsen" },
+        { "type": "bullets", "items": [
+          "Írja a saját szavaival.",
+          "Olyan lépéseket válasszon, amelyeket egy rossz napon is meg tud tenni.",
+          "Ha valami már nem segít, módosítsa a tervet.",
+          "Mondja el valakinek, akiben megbízik, hogy van biztonsági terve."
+        ] },
+        { "type": "note", "text": "Ha lehet, a biztonsági tervet szakember segítségével együtt használja. A terv nem helyettesíti azt." }
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Segíteni másnak",
+      "headline": "Hogyan segíthet annak, aki öngyilkosságra gondol",
+      "blocks": [
+        { "type": "paragraph", "text": "Aki öngyilkosságra gondol, gyakran azt szeretné, hogy a fájdalom érjen véget, nem az élete. Azzal segíthet, ha kérdez, meghallgatja, és tartja vele a kapcsolatot." },
+        { "type": "heading", "text": "Ha most veszélyben van" },
+        { "type": "bullets", "items": [
+          "Hívja a segélyhívó számot, vagy menjen el vele egy sürgősségi osztályra.",
+          "Maradjon vele, vagy keressen valakit, aki vele tud maradni.",
+          "Vigye el a közeléből, amivel árthat magának, ha ezt biztonságosan meg tudja tenni."
+        ] },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Figyelmeztető jelek" },
+        { "type": "paragraph", "text": "Vegyen komolyan minden jelet, különösen, ha új, vagy egyre erősebb." },
+        { "type": "bullets", "items": [
+          "Arról beszél, hogy meg akar halni, vagy ennek a módját keresi.",
+          "Reménytelennek vagy kilátástalannak érzi a helyzetét, elviselhetetlen fájdalma van, vagy úgy érzi, teher másoknak.",
+          "Kerüli az embereket, vagy már nem érdekli, ami korábban fontos volt neki.",
+          "Több alkoholt iszik, vagy több drogot használ.",
+          "Nagyon megváltozik a hangulata, az alvása vagy az étkezése.",
+          "Erősen szorong vagy dühös, vagy veszélyes kockázatot vállal.",
+          "Elbúcsúzik, vagy elajándékozza a fontos dolgait.",
+          "Egy nagyon rossz időszak után hirtelen megnyugszik."
+        ] },
+        { "type": "heading", "text": "Kérdezzen rá egyenesen" },
+        { "type": "paragraph", "text": "Mondhatja ezt: „Vannak öngyilkossági gondolataid?” Kutatások szerint a kérdéstől ezek a gondolatok nem lesznek erősebbek." },
+        { "type": "paragraph", "text": "Ha igennel válaszol, kérdezze meg, van-e terve, tudja-e, mikor tenné meg, és megvan-e hozzá, amit használna. Ha ezek közül bármelyik igaz, azonnal kérjen segítséget. Ha egyik sem, akkor is hamarosan támogatásra van szüksége." },
+        { "type": "heading", "text": "Hallgassa meg" },
+        { "type": "bullets", "items": [
+          "Maradjon nyugodt, és hagyja, hogy beszéljen arról, mit érez.",
+          "Mondja el neki, hogy fontos Önnek, és hogy van segítség.",
+          "Ne ítélkezzen, ne vitatkozzon, és ne provokálja, hogy megtegye.",
+          "Ne ígérje meg, hogy titokban tartja."
+        ] },
+        { "type": "heading", "text": "Segítsen neki biztonságban maradni" },
+        { "type": "bullets", "items": [
+          "Ajánlja fel, hogy megőrzi vagy elzárja azokat a dolgokat, amelyekkel árthat magának.",
+          "Segítsen neki orvost vagy terapeutát találni. Ajánlja fel, hogy elkíséri.",
+          "Kérjen tanácsot egy segélyvonalon. Akkor is hívhatja, ha nem Ön van krízisben.",
+          "Kérdezze meg újra és újra, hogy van, a krízis után is."
+        ] },
+        { "type": "heading", "text": "Ha antidepresszánst szed" },
+        { "type": "paragraph", "text": "Az antidepresszánsok sok embernek segítenek. Egyeseknél azonban, főleg 25 éves kor alatt, az első hetekben vagy az adag módosításakor erősödhetnek az öngyilkossági gondolatok. Figyeljen rá, és minden változást jelezzen az orvosának. A gyógyszert nem szabad az orvos nélkül abbahagynia." },
+        { "type": "heading", "text": "Vigyázzon magára is" },
+        { "type": "paragraph", "text": "Valakit támogatni nehéz lehet. Pihenjen, és beszéljen valakivel arról, mit érez. Segíthet, de nem irányíthatja, mit tesz a másik ember." }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Biztonságos környezet",
+      "headline": "Hogyan teheti biztonságossá a környezetét",
+      "blocks": [
+        { "type": "paragraph", "text": "A legerősebb késztetések gyakran elmúlnak. Ha a veszélyes dolgok messze vannak, időt nyer, amíg a késztetés elmúlik. Ha ott, ahol van, nem érzi magát biztonságban, menjen el valakihez, vagy nyissa meg a Krízis lapot." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Kérjen segítséget valakitől" },
+        { "type": "paragraph", "text": "Kérjen meg valakit, akiben megbízik, hogy vigye el vagy zárja el a veszélyes dolgokat. Ha arra gondolt, hogy valamilyen módon árt magának, mondja el neki, mire gondolt, hogy tudja, mit vigyen el először. Mondhatja ezt: „Megőriznél nekem néhány dolgot, amíg nagyobb biztonságban nem érzem magam?”" },
+        { "type": "heading", "text": "Mit vigyen vagy vitessen el" },
+        { "type": "bullets", "items": [
+          "Gyógyszerek: csak keveset tartson otthon. A többit megőrizheti valaki, akiben megbízik, és odaadhatja, amit felírtak Önnek. Ne hagyja abba a szükséges gyógyszer szedését. A gyógyszertárban segítenek, ha egyszerre csak kevés gyógyszert szeretne hazavinni, vagy ha olyan gyógyszere van, amit már nem szed.",
+          "Lőfegyverek: a legbiztonságosabb, ha nem otthon, hanem jogszerű és biztonságos helyen tartja őket. Ha ez nem lehetséges, más zárja el őket, és nála legyen a kulcs.",
+          "Alkohol és drogok: otthon a lehető legkevesebbet tartsa, vagy semmit.",
+          "Éles tárgyak: kérjen meg valakit, hogy őrizze meg vagy zárja el őket.",
+          "Bármi más, amit arra gondolt, hogy használna."
+        ] },
+        { "type": "heading", "text": "Kerülje a veszélyes helyeket" },
+        { "type": "paragraph", "text": "Ha van olyan hely, ahol árthat magának, most kerülje el, vagy csak valakivel menjen oda." },
+        { "type": "heading", "text": "Írja be a biztonsági tervébe" },
+        { "type": "paragraph", "text": "A Terv lapon, a Biztonságos környezet résznél írja le, mit tesz távolabb, és ki segít ebben. Ne vegyen vissza semmit, amíg egy ideje már biztonságban nem érzi magát. Döntsenek erről együtt azzal, aki segít Önnek." },
+        { "type": "planSection", "section": "environment" }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Hasznos oldalak",
+      "headline": "További segítség",
+      "blocks": [
+        { "type": "paragraph", "text": "Ha most szeretne beszélni valakivel, nyissa meg a Krízis lapot." },
+        { "type": "openCrisis" },
+        { "type": "heading", "text": "Segélyvonalak a világban" },
+        { "type": "link", "text": "Find A Helpline: keresés ország szerint (sok nyelven)", "url": "https://findahelpline.com/" },
+        { "type": "heading", "text": "Önnek" },
+        { "type": "link", "text": "Egészségügyi Világszervezet: képes útmutató a stressz kezeléséhez, hanganyagos gyakorlatokkal (sok nyelven)", "url": "https://www.who.int/publications/i/item/9789240003927" },
+        { "type": "link", "text": "Now Matters Now: készségek nagyon nehéz pillanatokra (angolul)", "url": "https://nowmattersnow.org/learn-skills/" },
+        { "type": "link", "text": "HelpGuide: mit tehet, ha öngyilkossági gondolatai vannak (angolul)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal" },
+        { "type": "heading", "text": "Ha másnak szeretne segíteni" },
+        { "type": "link", "text": "HelpGuide: hogyan segítsen és beszéljen valakivel (angolul)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips" },
+        { "type": "link", "text": "International Association for Suicide Prevention: támogatás krízisben (angolul)", "url": "https://www.iasp.info/suicidalthoughts/" },
+        { "type": "note", "text": "Ezeket az oldalakat más szervezetek működtetik, és némelyiken hirdetések is vannak. Az ott szereplő telefonszámok más országhoz tartozhatnak. Az Ön országában hívható számokat a Krízis lapon találja." }
+      ]
+    }
+  ]
+}

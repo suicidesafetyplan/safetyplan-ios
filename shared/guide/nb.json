@@ -1,0 +1,202 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Oversikt",
+      "headline": "Du er ikke alene",
+      "blocks": [
+        {"type": "paragraph", "text": "Hvis du har tanker om selvmord, kan du få hjelp nå. Under «Akutt hjelp» ser du hvem du kan kontakte."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Andre har også hatt det slik"},
+        {"type": "paragraph", "text": "I en undersøkelse fra 17 land hadde omtrent 9 av 100 voksne en eller annen gang i livet tenkt alvorlig på selvmord. Å ha slike tanker betyr ikke at du er svak, og det er ikke din feil."},
+        {"type": "heading", "text": "Hvorfor det skjer"},
+        {"type": "paragraph", "text": "Tankene kommer ofte når smerten føles større enn det du klarer å bære. Sterk smerte kan også gjøre det vanskelig å se andre muligheter."},
+        {"type": "heading", "text": "Det kan bli bedre"},
+        {"type": "paragraph", "text": "De verste øyeblikkene går ofte over i løpet av minutter eller timer. Smerten bak kan vare lenger, men den kan bli mindre med tid og støtte. Mange har hatt det så vondt og fått det bedre senere."},
+        {"type": "heading", "text": "Slik kan appen hjelpe"},
+        {"type": "bullets", "items": [
+          "Plan: dine egne steg å følge når tankene kommer.",
+          "Råd: korte sider om å komme seg gjennom vanskelige stunder, få det bedre og hjelpe andre.",
+          "Akutt hjelp: mennesker du kan kontakte med en gang."
+        ]},
+        {"type": "note", "text": "Appen erstatter ikke hjelp fra lege, terapeut eller andre fagfolk."}
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Når det er vanskelig",
+      "headline": "Når du har selvmordstanker",
+      "blocks": [
+        {"type": "paragraph", "text": "Prøv én ting på denne siden. Du trenger ikke å gjøre alt. Hvis du er redd for å følge tankene, må du få hjelp nå."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Gi det tid"},
+        {"type": "paragraph", "text": "Lov deg selv at du ikke skal følge tankene de neste 24 timene. Hvis det føles for lenge, kan du begynne med ti minutter. Så lover du det en gang til. En tanke er ikke en handling, og du trenger ikke å bestemme noe i dag."},
+        {"type": "heading", "text": "Kom deg bort fra fare"},
+        {"type": "paragraph", "text": "Gå til et sted der det ikke er ting du kan skade deg selv med, eller be en annen ta dem bort. Hold deg unna alkohol og andre rusmidler. De kan gjøre det vanskeligere å være trygg."},
+        {"type": "heading", "text": "Vær sammen med noen"},
+        {"type": "paragraph", "text": "Si det til en du stoler på, og bli i nærheten av personen, eller snakk sammen på telefonen. Du kan si: «Jeg har tanker om selvmord. Kan du være så snill å bli hos meg?» Hvis én ikke kan hjelpe, prøv en annen."},
+        {"type": "planSection", "section": "contacts"},
+        {"type": "heading", "text": "Følg sikkerhetsplanen din"},
+        {"type": "paragraph", "text": "Begynn øverst og jobb deg nedover. Gjør noe som har hjulpet før. Se på grunnene dine til å leve. Gå et sted der det er andre mennesker. Hvis det ikke er nok, åpne «Akutt hjelp»."},
+        {"type": "planSection", "section": "coping"},
+        {"type": "planSection", "section": "reasonsToLive"},
+        {"type": "heading", "text": "Gjør det motsatte"},
+        {"type": "paragraph", "text": "Når du har det vondt, kan du få lyst til å gjøre ting som gjør det verre. Hvis du vil være alene, sett deg i nærheten av andre. Hvis du vil bli i sengen, stå opp i fem minutter."},
+        {"type": "heading", "text": "Løs ett lite problem"},
+        {"type": "paragraph", "text": "Skriv ned det som plager deg. Velg det minste problemet, og be noen hjelpe deg med det. De større kan vente til du klarer å tenke klarere."}
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Etter en krise",
+      "headline": "Få det bedre etter en krise",
+      "blocks": [
+        {"type": "paragraph", "text": "Det tar tid å få det bedre, og vanskelige dager kan komme tilbake. Det betyr ikke at du har mislyktes. Hvis tankene kommer tilbake, bruk sikkerhetsplanen din eller åpne «Akutt hjelp»."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Få hjelp fra fagfolk"},
+        {"type": "paragraph", "text": "En lege, terapeut eller psykiater kan hjelpe deg. Selvmordstanker henger ofte sammen med depresjon, andre lidelser eller vonde hendelser i livet. Terapi og medisiner hjelper mange. I en støttegruppe kan du møte andre som forstår."},
+        {"type": "paragraph", "text": "Hvis du får det verre etter at du har begynt med antidepressiv medisin, eller etter at den er endret, må du si det til legen din med en gang. Ikke slutt med medisinen på egen hånd."},
+        {"type": "heading", "text": "Ha enkle rutiner"},
+        {"type": "paragraph", "text": "Stå opp og legg deg til omtrent samme tid hver dag. Planlegg noen få små ting, som et måltid, en dusj eller en tur."},
+        {"type": "heading", "text": "Ta vare på deg selv"},
+        {"type": "bullets", "items": [
+          "Gi deg selv nok tid til å sove.",
+          "Spis til faste tider.",
+          "Beveg deg, selv om det bare er noen få minutter.",
+          "Vær litt ute i dagslys.",
+          "Hold kontakten med mennesker som støtter deg."
+        ]},
+        {"type": "heading", "text": "Kjenn varselsignalene dine"},
+        {"type": "paragraph", "text": "Legg merke til hvilke tanker, stemninger, mennesker, steder eller situasjoner som kommer før en krise, og skriv dem i sikkerhetsplanen din. Unngå det du kan unngå. Bestem hva du vil gjøre når du møter de andre."},
+        {"type": "planSection", "section": "warningSigns"},
+        {"type": "heading", "text": "Vær forsiktig med"},
+        {"type": "bullets", "items": [
+          "Å være alene lenge.",
+          "Alkohol og andre rusmidler.",
+          "Ting som pleier å få deg til å føle deg verre.",
+          "Å tenke på selvmord om og om igjen. Hvis det skjer, snakk med noen eller gjør noe fra sikkerhetsplanen din."
+        ]}
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Sikkerhetsplan",
+      "headline": "Slik lager du en sikkerhetsplan",
+      "blocks": [
+        {"type": "paragraph", "text": "En sikkerhetsplan er en kort liste med steg for når du har selvmordstanker. Begynn med det første steget, og fortsett til du føler deg trygg. Du kan åpne «Akutt hjelp» når som helst."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Slik begynner du"},
+        {"type": "paragraph", "text": "Skriv planen når du er roligere. Lag den gjerne sammen med en terapeut, en lege eller en som svarer på en hjelpetelefon. Du kan også begynne på egen hånd og vise den til noen senere. Studier har vist at en sikkerhetsplan kan hjelpe folk å ikke følge selvmordstanker."},
+        {"type": "heading", "text": "Hva du kan skrive"},
+        {"type": "numbered", "items": [
+          "Varselsignaler: tanker, følelser, situasjoner eller måter å oppføre seg på som viser deg at en krise kan være på vei.",
+          "Dette kan jeg gjøre selv: ting du kan gjøre på egen hånd som hjelper deg med å ikke følge tankene.",
+          "Grunner til å leve: menneskene, tingene og håpene som betyr mest for deg.",
+          "Kontakter: venner, familie og fagfolk du kan ringe.",
+          "Steder for avledning: trygge steder med andre mennesker rundt deg.",
+          "Gjøre omgivelsene trygge: hvordan du holder unna ting du kan skade deg selv med, og hvem som hjelper deg.",
+          "Annet: alt annet du vil huske."
+        ]},
+        {"type": "heading", "text": "Slik blir planen til hjelp"},
+        {"type": "bullets", "items": [
+          "Bruk dine egne ord.",
+          "Velg steg du virkelig klarer på en dårlig dag.",
+          "Endre planen når noe ikke hjelper lenger.",
+          "Fortell en du stoler på, at du har en sikkerhetsplan."
+        ]},
+        {"type": "note", "text": "Bruk helst sikkerhetsplanen sammen med hjelp fra fagfolk. Den erstatter ikke den hjelpen."}
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Hjelpe noen andre",
+      "headline": "Hjelpe noen som har selvmordstanker",
+      "blocks": [
+        {"type": "paragraph", "text": "Mennesker som tenker på selvmord, vil ofte at smerten skal ta slutt, ikke at de skal dø. Du kan hjelpe ved å spørre, lytte og holde kontakten."},
+        {"type": "heading", "text": "Hvis personen er i fare nå"},
+        {"type": "bullets", "items": [
+          "Ring nødnummeret, eller bli med personen til legevakten eller et akuttmottak.",
+          "Bli hos personen, eller finn noen som kan.",
+          "Fjern ting personen kan skade seg selv med, hvis du kan gjøre det uten fare."
+        ]},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Varselsignaler"},
+        {"type": "paragraph", "text": "Ta alle tegn på alvor, særlig hvis de er nye eller blir sterkere."},
+        {"type": "bullets", "items": [
+          "Snakker om å ville dø eller leter etter måter å gjøre det på.",
+          "Føler håpløshet, uutholdelig smerte, at det ikke finnes noen utvei, eller at man er en byrde for andre.",
+          "Trekker seg unna andre eller mister interessen for ting som pleier å være viktige.",
+          "Bruker mer alkohol eller andre rusmidler.",
+          "Store endringer i humør, søvn eller matlyst.",
+          "Sterk angst eller sinne, eller tar farlige sjanser.",
+          "Sier farvel eller gir bort viktige ting.",
+          "Blir plutselig rolig etter en svært tung tid."
+        ]},
+        {"type": "heading", "text": "Spør rett ut"},
+        {"type": "paragraph", "text": "Du kan spørre: «Har du tanker om selvmord?» Studier viser at selvmordstanker ikke blir verre av at noen spør."},
+        {"type": "paragraph", "text": "Hvis svaret er ja, spør om personen har en plan, et tidspunkt eller tingene som skulle brukes. Hvis noe av dette stemmer, skaff hjelp med en gang. Hvis ikke, trenger personen likevel støtte snart."},
+        {"type": "heading", "text": "Lytt"},
+        {"type": "bullets", "items": [
+          "Vær rolig, og la personen fortelle hvordan det føles.",
+          "Si at du bryr deg, og at det finnes hjelp.",
+          "Ikke døm, ikke krangle, og utfordre aldri personen til å gjøre det.",
+          "Ikke lov å holde det hemmelig."
+        ]},
+        {"type": "heading", "text": "Hjelp personen å være trygg"},
+        {"type": "bullets", "items": [
+          "Tilby deg å ta vare på eller låse inn ting personen kan skade seg selv med.",
+          "Hjelp til med å finne en lege eller terapeut. Tilby deg å bli med.",
+          "Ring en hjelpetelefon for å få råd. Det kan du gjøre selv om du ikke er i krise.",
+          "Fortsett å spørre hvordan det går, også etter krisen."
+        ]},
+        {"type": "heading", "text": "Hvis personen tar antidepressiv medisin"},
+        {"type": "paragraph", "text": "Antidepressive medisiner hjelper mange. Men hos noen, oftest personer under 25 år, kan selvmordstankene øke de første ukene eller når dosen endres. Følg nøye med, og si fra til legen om alle endringer. Personen må ikke slutte med medisinen på egen hånd."},
+        {"type": "heading", "text": "Ta vare på deg selv også"},
+        {"type": "paragraph", "text": "Det kan være tungt å støtte noen. Hvil, og snakk med noen om hvordan du har det. Du kan hjelpe, men du kan ikke styre hva et annet menneske gjør."}
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Gjøre omgivelsene trygge",
+      "headline": "Gjør omgivelsene dine trygge",
+      "blocks": [
+        {"type": "paragraph", "text": "Den sterkeste trangen går ofte over. Når farlige ting er langt unna, får trangen tid til å gå over. Hvis du ikke føler deg trygg der du er, gå til et annet menneske eller åpne «Akutt hjelp»."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Be noen om hjelp"},
+        {"type": "paragraph", "text": "Be en du stoler på, om å ta bort ting eller låse dem inn. Hvis du har tenkt på en måte å skade deg selv på, si det, så det er klart hva som må bort først. Du kan si: «Kan du ta vare på noen ting for meg til jeg føler meg tryggere?»"},
+        {"type": "heading", "text": "Hva som bør bort"},
+        {"type": "bullets", "items": [
+          "Medisiner: ha bare litt hjemme. En du stoler på, kan ta vare på resten og gi deg det du har fått resept på. Ikke slutt med medisiner du trenger. Apoteket kan hjelpe med mindre mengder og med medisiner du ikke bruker lenger.",
+          "Skytevåpen: det tryggeste er å ikke ha dem hjemme, men på et lovlig og sikkert sted. Hvis det ikke går, bør noen andre låse dem inn og ha nøkkelen.",
+          "Alkohol og andre rusmidler: ha så lite som mulig hjemme, helst ingenting.",
+          "Skarpe gjenstander: be en annen ta vare på dem eller låse dem inn.",
+          "Alt annet du har tenkt på å bruke."
+        ]},
+        {"type": "heading", "text": "Hold deg unna farlige steder"},
+        {"type": "paragraph", "text": "Hvis det finnes et sted der du kan komme til å skade deg selv, hold deg unna det foreløpig, eller gå dit bare sammen med noen."},
+        {"type": "heading", "text": "Skriv det i sikkerhetsplanen"},
+        {"type": "paragraph", "text": "Under «Plan», i delen «Gjøre omgivelsene trygge», skriver du hva du vil flytte, og hvem som skal hjelpe. Ikke ta tingene tilbake før du har følt deg trygg en stund. Bestem det sammen med den som hjelper deg."},
+        {"type": "planSection", "section": "environment"}
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Lenker",
+      "headline": "Mer hjelp",
+      "blocks": [
+        {"type": "paragraph", "text": "Hvis du vil snakke med noen nå, åpne «Akutt hjelp»."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Hjelpetelefoner i hele verden"},
+        {"type": "link", "text": "Find A Helpline: søk etter land (mange språk)", "url": "https://findahelpline.com/"},
+        {"type": "heading", "text": "Til deg"},
+        {"type": "link", "text": "Verdens helseorganisasjon: en bildeguide til å håndtere stress, med lydøvelser (mange språk)", "url": "https://www.who.int/publications/i/item/9789240003927"},
+        {"type": "link", "text": "Now Matters Now: ferdigheter for svært vanskelige øyeblikk (på engelsk)", "url": "https://nowmattersnow.org/learn-skills/"},
+        {"type": "link", "text": "HelpGuide: når du har selvmordstanker (på engelsk)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"},
+        {"type": "heading", "text": "Til deg som vil hjelpe noen andre"},
+        {"type": "link", "text": "HelpGuide: hvordan du hjelper og snakker med noen (på engelsk)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"},
+        {"type": "link", "text": "International Association for Suicide Prevention: støtte i en krise (på engelsk)", "url": "https://www.iasp.info/suicidalthoughts/"},
+        {"type": "note", "text": "Andre organisasjoner driver disse nettstedene, og noen av dem viser reklame. Telefonnumrene der kan gjelde for et annet land. Numre for landet ditt finner du under «Akutt hjelp»."}
+      ]
+    }
+  ]
+}

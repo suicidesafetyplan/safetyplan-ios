@@ -1,0 +1,202 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Përmbledhje",
+      "headline": "Nuk jeni vetëm",
+      "blocks": [
+        {"type": "paragraph", "text": "Nëse po mendoni për vetëvrasje, mund të merrni ndihmë tani. “Ndihmë tani” ju tregon kë mund të kontaktoni."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Edhe njerëz të tjerë janë ndier kështu"},
+        {"type": "paragraph", "text": "Në një studim në 17 vende, rreth 9 në çdo 100 të rritur kishin menduar seriozisht për vetëvrasje në ndonjë moment të jetës. Këto mendime nuk do të thonë se jeni njeri i dobët dhe nuk është faji juaj."},
+        {"type": "heading", "text": "Pse ndodh"},
+        {"type": "paragraph", "text": "Këto mendime vijnë shpesh kur dhimbja duket më e madhe se forca juaj për ta përballuar. Dhimbja e fortë mund ta bëjë të vështirë edhe të shihni rrugë të tjera."},
+        {"type": "heading", "text": "Mund të bëhet më lehtë"},
+        {"type": "paragraph", "text": "Çastet më të vështira shpesh kalojnë brenda pak minutash ose orësh. Dhimbja pas tyre mund të zgjasë më shumë, por me kohë dhe me mbështetje mund të lehtësohet. Shumë njerëz janë ndier kaq keq dhe më vonë janë ndier më mirë."},
+        {"type": "heading", "text": "Si mund t’ju ndihmojë ky aplikacion"},
+        {"type": "bullets", "items": [
+          "Plani: hapat tuaj për t’i ndjekur kur vijnë mendimet.",
+          "Këshilla: faqe të shkurtra se si ta përballoni, si ta merrni veten dhe si të ndihmoni dikë tjetër.",
+          "Ndihmë tani: njerëz që mund t’i kontaktoni menjëherë."
+        ]},
+        {"type": "note", "text": "Ky aplikacion nuk zëvendëson kujdesin e një mjeku, psikoterapisti ose specialisti tjetër."}
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Si ta përballoj",
+      "headline": "Si t’i përballoni mendimet për vetëvrasje",
+      "blocks": [
+        {"type": "paragraph", "text": "Provoni një gjë nga kjo faqe. Nuk është nevoja t’i bëni të gjitha. Nëse ka rrezik që të veproni sipas këtyre mendimeve, kërkoni ndihmë tani."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Jepini kohë vetes"},
+        {"type": "paragraph", "text": "Premtojini vetes se nuk do të veproni sipas këtyre mendimeve për 24 orët e ardhshme. Nëse kjo ju duket shumë, filloni me dhjetë minuta. Pastaj premtojeni përsëri. Një mendim nuk është veprim dhe sot nuk është nevoja të vendosni asgjë."},
+        {"type": "heading", "text": "Largohuni nga rreziku"},
+        {"type": "paragraph", "text": "Shkoni diku ku nuk ka gjëra me të cilat mund t’i bëni dëm vetes, ose kërkojini dikujt t’i marrë. Rrini larg alkoolit dhe drogës. Ato mund ta bëjnë më të vështirë të qëndroni në siguri."},
+        {"type": "heading", "text": "Rrini me dikë"},
+        {"type": "paragraph", "text": "Tregojini dikujt që i besoni dhe rrini pranë tij ose në telefon me të. Mund të thoni: “Kam mendime për vetëvrasje. Të lutem, rri me mua.” Nëse një njeri nuk mund t’ju ndihmojë, provoni një tjetër."},
+        {"type": "planSection", "section": "contacts"},
+        {"type": "heading", "text": "Ndiqni planin tuaj të sigurisë"},
+        {"type": "paragraph", "text": "Filloni nga kreu dhe vazhdoni poshtë. Bëni diçka që ju ka ndihmuar më parë. Shikoni arsyet tuaja për të jetuar. Shkoni diku ku ka njerëz. Nëse kjo nuk mjafton, hapni “Ndihmë tani”."},
+        {"type": "planSection", "section": "coping"},
+        {"type": "planSection", "section": "reasonsToLive"},
+        {"type": "heading", "text": "Bëni të kundërtën"},
+        {"type": "paragraph", "text": "Kur jeni pa humor, mund t’ju tërheqin gjëra që e përkeqësojnë gjendjen. Nëse doni të rrini vetëm, uluni pranë njerëzve. Nëse doni të rrini në shtrat, ngrihuni për pesë minuta."},
+        {"type": "heading", "text": "Zgjidhni një problem të vogël"},
+        {"type": "paragraph", "text": "Shkruani çfarë ju shqetëson. Merrni problemin më të vogël dhe kërkojini dikujt t’ju ndihmojë me të. Problemet më të mëdha mund të presin derisa të mendoni më qartë."}
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Pas krizës",
+      "headline": "Si ta merrni veten pas një krize",
+      "blocks": [
+        {"type": "paragraph", "text": "Duhet kohë për t’u ndier më mirë dhe ditët e vështira mund të kthehen. Kjo nuk do të thotë se keni dështuar. Nëse mendimet kthehen, përdorni planin tuaj të sigurisë ose hapni “Ndihmë tani”."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Kërkoni ndihmë nga një specialist"},
+        {"type": "paragraph", "text": "Një mjek, psikoterapist ose psikiatër mund të ndihmojë. Mendimet për vetëvrasje lidhen shpesh me depresionin, me probleme të tjera shëndetësore ose me ngjarje të vështira në jetë. Terapia dhe ilaçet i ndihmojnë shumë njerëz. Në një grup mbështetjeje mund të takoni njerëz që ju kuptojnë."},
+        {"type": "paragraph", "text": "Nëse ndiheni më keq pasi keni filluar ose keni ndërruar një antidepresiv, tregojini mjekut menjëherë. Mos e ndërprisni vetë, pa folur me mjekun."},
+        {"type": "heading", "text": "Mbani një ritëm të thjeshtë"},
+        {"type": "paragraph", "text": "Zgjohuni dhe shkoni në shtrat pothuajse në të njëjtën orë çdo ditë. Planifikoni disa gjëra të vogla, si një vakt, një dush ose një shëtitje."},
+        {"type": "heading", "text": "Kujdesuni për veten"},
+        {"type": "bullets", "items": [
+          "Lini kohë të mjaftueshme për gjumë.",
+          "Hani rregullisht.",
+          "Lëvizni, qoftë edhe për pak minuta.",
+          "Kaloni pak kohë në dritën e ditës.",
+          "Mbani lidhje me njerëzit që ju mbështesin."
+        ]},
+        {"type": "heading", "text": "Njihni shenjat tuaja paralajmëruese"},
+        {"type": "paragraph", "text": "Vini re mendimet, gjendjet shpirtërore, njerëzit, vendet ose situatat që vijnë para një krize dhe shkruajini në planin tuaj të sigurisë. Shmangni ato që mundeni. Për të tjerat, vendosni çfarë do të bëni."},
+        {"type": "planSection", "section": "warningSigns"},
+        {"type": "heading", "text": "Kini kujdes nga"},
+        {"type": "bullets", "items": [
+          "Qëndrimi vetëm për një kohë të gjatë.",
+          "Alkooli dhe droga.",
+          "Gjërat që zakonisht ju bëjnë të ndiheni më keq.",
+          "Mendimet për vetëvrasje që ju vijnë vazhdimisht në mendje. Nëse ndodh kjo, flisni me dikë ose bëni diçka nga plani juaj i sigurisë."
+        ]}
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Plani i sigurisë",
+      "headline": "Si të krijoni një plan sigurie",
+      "blocks": [
+        {"type": "paragraph", "text": "Plani i sigurisë është një listë e shkurtër me hapa për kohën kur keni mendime për vetëvrasje. Filloni me hapin e parë dhe vazhdoni derisa të ndiheni në siguri. Mund ta hapni “Ndihmë tani” në çdo kohë."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Si të filloni"},
+        {"type": "paragraph", "text": "Shkruajeni planin kur ndiheni më të qetë. Nëse mundeni, bëjeni me një psikoterapist, me një mjek ose me një këshilltar të një linje ndihme. Mund ta filloni edhe vetë dhe t’ia tregoni dikujt më vonë. Studimet kanë treguar se plani i sigurisë mund t’i ndihmojë njerëzit të mos veprojnë sipas mendimeve për vetëvrasje."},
+        {"type": "heading", "text": "Çfarë të shkruani"},
+        {"type": "numbered", "items": [
+          "Shenjat paralajmëruese: mendime, ndjenja, situata ose sjellje që ju tregojnë se mund të jetë duke filluar një krizë.",
+          "Mënyra për ta përballuar: gjëra që mund t’i bëni vetë dhe që ju ndihmojnë të mos veproni sipas mendimeve.",
+          "Arsye për të jetuar: njerëzit, gjërat dhe shpresat që kanë më shumë rëndësi për ju.",
+          "Kontaktet: miq, familjarë dhe specialistë që mund t’i merrni në telefon.",
+          "Vende për t’u shpërqendruar: vende të sigurta ku ka njerëz të tjerë.",
+          "Mjedis i sigurt: si do t’i mbani larg gjërat me të cilat mund t’i bëni dëm vetes dhe kush do t’ju ndihmojë.",
+          "Të tjera: çdo gjë tjetër që doni të mbani mend."
+        ]},
+        {"type": "heading", "text": "Që plani t’ju ndihmojë vërtet"},
+        {"type": "bullets", "items": [
+          "Përdorni fjalët tuaja.",
+          "Zgjidhni hapa që mund t’i bëni vërtet në një ditë të keqe.",
+          "Ndryshojeni planin kur diçka nuk ndihmon më.",
+          "Tregojini dikujt që i besoni se keni një plan sigurie."
+        ]},
+        {"type": "note", "text": "Nëse mundeni, përdoreni planin e sigurisë bashkë me kujdesin e një specialisti. Ai nuk e zëvendëson atë kujdes."}
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Parandalimi i vetëvrasjes",
+      "headline": "Si të ndihmoni dikë që po mendon për vetëvrasje",
+      "blocks": [
+        {"type": "paragraph", "text": "Njerëzit që mendojnë për vetëvrasje shpesh duan që të ndalet dhimbja, jo të vdesin. Ju mund të ndihmoni duke pyetur, duke dëgjuar dhe duke mbajtur lidhje."},
+        {"type": "heading", "text": "Nëse personi është në rrezik tani"},
+        {"type": "bullets", "items": [
+          "Telefononi numrin e urgjencës ose shkoni bashkë në urgjencën e spitalit.",
+          "Rrini me të ose gjeni dikë që mund të rrijë.",
+          "Largoni gjërat me të cilat mund t’i bëjë dëm vetes, nëse mund ta bëni pa rrezik."
+        ]},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Shenjat paralajmëruese"},
+        {"type": "paragraph", "text": "Merreni seriozisht çdo shenjë, sidomos nëse është e re ose po bëhet më e fortë."},
+        {"type": "bullets", "items": [
+          "Thotë se dëshiron të vdesë, ose kërkon mënyra për ta bërë.",
+          "Ndihet pa shpresë, pa rrugëdalje, me dhimbje të padurueshme ose si barrë për të tjerët.",
+          "Largohet nga njerëzit ose humb interesin për gjërat që i ka për zemër.",
+          "Përdor më shumë alkool ose drogë.",
+          "Ka ndryshime të mëdha në humor, në gjumë ose në të ngrënë.",
+          "Ka ankth ose zemërim të fortë, ose merr rreziqe të mëdha.",
+          "Thotë lamtumirë ose dhuron gjëra të rëndësishme.",
+          "Qetësohet papritur pas një kohe shumë të rëndë."
+        ]},
+        {"type": "heading", "text": "Pyeteni drejtpërdrejt"},
+        {"type": "paragraph", "text": "Mund të thoni: “A ke mendime për vetëvrasje?” Studimet tregojnë se kjo pyetje nuk i përkeqëson mendimet për vetëvrasje."},
+        {"type": "paragraph", "text": "Nëse thotë po, pyeteni nëse ka një plan se si dhe kur ta bëjë, dhe nëse i ka tashmë gjërat që do të përdorte. Nëse ka ndonjë nga këto, kërkoni ndihmë menjëherë. Nëse nuk ka, i duhet prapë mbështetje së shpejti."},
+        {"type": "heading", "text": "Dëgjojeni"},
+        {"type": "bullets", "items": [
+          "Ruani qetësinë dhe lëreni të flasë për atë që ndien.",
+          "Tregojini se e keni për zemër dhe se ka ndihmë.",
+          "Mos e gjykoni, mos u grindni dhe mos e provokoni ta bëjë.",
+          "Mos i premtoni se do ta mbani të fshehtë."
+        ]},
+        {"type": "heading", "text": "Ndihmojeni të qëndrojë në siguri"},
+        {"type": "bullets", "items": [
+          "Ofrohuni t’i mbani ose t’i mbyllni me çelës gjërat me të cilat mund t’i bëjë dëm vetes.",
+          "Ndihmojeni të gjejë një mjek ose psikoterapist. Ofrohuni të shkoni bashkë.",
+          "Telefononi një linjë ndihme për këshillë. Mund ta bëni edhe nëse nuk jeni vetë në krizë.",
+          "Vazhdoni ta pyesni si është, edhe pas krizës."
+        ]},
+        {"type": "heading", "text": "Nëse merr një antidepresiv"},
+        {"type": "paragraph", "text": "Antidepresivët i ndihmojnë shumë njerëz. Por te disa, kryesisht nën 25 vjeç, mendimet për vetëvrasje mund të shtohen në javët e para ose kur ndryshon doza. Tregoni kujdes dhe njoftoni mjekun për çdo ndryshim. Ilaçi nuk duhet ndërprerë pa folur me mjekun."},
+        {"type": "heading", "text": "Kujdesuni për veten"},
+        {"type": "paragraph", "text": "Mund të jetë e vështirë të mbështesësh dikë. Pushoni dhe flisni me dikë për atë që ndieni. Ju mund të ndihmoni, por nuk mund të kontrolloni çfarë bën një njeri tjetër."}
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Mjedis i sigurt",
+      "headline": "Si ta bëni mjedisin tuaj të sigurt",
+      "blocks": [
+        {"type": "paragraph", "text": "Shtysat më të forta shpesh kalojnë. Kur gjërat e rrezikshme janë larg, keni kohë që shtysat të kalojnë. Nëse nuk ndiheni në siguri aty ku jeni, shkoni te dikush ose hapni “Ndihmë tani”."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Kërkojini dikujt t’ju ndihmojë"},
+        {"type": "paragraph", "text": "Kërkojini dikujt që i besoni t’i marrë gjërat ose t’i mbyllë me çelës. Nëse keni menduar për një mënyrë për t’i bërë dëm vetes, tregojini, që të dijë çfarë të largojë më parë. Mund të thoni: “A mund të m’i mbash disa gjëra derisa të ndihem më në siguri?”"},
+        {"type": "heading", "text": "Çfarë të largoni"},
+        {"type": "bullets", "items": [
+          "Ilaçet: mbani vetëm pak në shtëpi. Dikush që i besoni mund t’i mbajë të tjerat dhe t’ju japë ato që ju ka dhënë mjeku. Mos i ndërprisni ilaçet që ju duhen. Në farmaci mund t’ju ndihmojnë me sasi më të vogla dhe me ilaçet që nuk i përdorni më.",
+          "Armët e zjarrit: më e sigurt është të mbahen larg shtëpisë suaj, në një vend të ligjshëm dhe të sigurt. Nëse kjo nuk është e mundur, dikush tjetër duhet t’i mbyllë dhe ta mbajë çelësin.",
+          "Alkooli dhe droga: mbani sa më pak në shtëpi, ose aspak.",
+          "Sendet e mprehta: kërkojini dikujt t’i mbajë ose t’i mbyllë me çelës.",
+          "Çdo gjë tjetër që keni menduar të përdorni."
+        ]},
+        {"type": "heading", "text": "Rrini larg vendeve të rrezikshme"},
+        {"type": "paragraph", "text": "Nëse ka një vend ku mund t’i bëni dëm vetes, shmangeni për tani, ose mos shkoni atje pa dikë me vete."},
+        {"type": "heading", "text": "Shkruajeni në planin tuaj të sigurisë"},
+        {"type": "paragraph", "text": "Te “Plani”, në pjesën “Mjedis i sigurt”, shkruani çfarë do të largoni dhe kush do t’ju ndihmojë. Mos i merrni prapë gjërat derisa të jeni ndier në siguri për ca kohë. Vendoseni këtë bashkë me njeriun që ju ndihmon."},
+        {"type": "planSection", "section": "environment"}
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Faqe të dobishme",
+      "headline": "Më shumë ndihmë",
+      "blocks": [
+        {"type": "paragraph", "text": "Për të folur me dikë tani, hapni “Ndihmë tani”."},
+        {"type": "openCrisis"},
+        {"type": "heading", "text": "Linja ndihme në mbarë botën"},
+        {"type": "link", "text": "Find A Helpline: kërkim sipas vendit (në shumë gjuhë)", "url": "https://findahelpline.com/"},
+        {"type": "heading", "text": "Për ju"},
+        {"type": "link", "text": "Organizata Botërore e Shëndetësisë: udhëzues me figura për përballimin e stresit, me ushtrime audio (në shumë gjuhë)", "url": "https://www.who.int/publications/i/item/9789240003927"},
+        {"type": "link", "text": "Now Matters Now: aftësi për çaste shumë të vështira (në anglisht)", "url": "https://nowmattersnow.org/learn-skills/"},
+        {"type": "link", "text": "HelpGuide: si t’i përballoni mendimet për vetëvrasje (në anglisht)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"},
+        {"type": "heading", "text": "Për të ndihmuar dikë tjetër"},
+        {"type": "link", "text": "HelpGuide: si të ndihmoni dikë dhe të flisni me të (në anglisht)", "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"},
+        {"type": "link", "text": "International Association for Suicide Prevention (Shoqata Ndërkombëtare për Parandalimin e Vetëvrasjes): mbështetje gjatë një krize (në anglisht)", "url": "https://www.iasp.info/suicidalthoughts/"},
+        {"type": "note", "text": "Këto faqe i drejtojnë organizata të tjera dhe disa prej tyre shfaqin reklama. Numrat e telefonit atje mund të jenë për një vend tjetër. Për numrat në vendin tuaj, përdorni “Ndihmë tani”."}
+      ]
+    }
+  ]
+}

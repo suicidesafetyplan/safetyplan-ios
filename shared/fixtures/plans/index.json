@@ -1,0 +1,1944 @@
+{
+ "about": [
+  "valid: the file opens, with exactly these items (section, text, phone) in this order, and this other text.",
+  "Not valid: importing changes nothing and gives this reason: damaged, notAPlan or newerVersion.",
+  "merge: what adding incoming to existing gives. Used when importing a file with Add, and when an old plan is imported again after a failure. Each item is [section, text] or [section, text, phone].",
+  "Text is compared after trimming and Unicode NFC, with case. Numbers are the same when their cleaned digits and whatever follows the digits (an extension) are the same; numbers that can't be dialed are compared as text. Repeats inside incoming itself are kept."
+ ],
+ "files": [
+  {
+   "file": "full.safetyplan",
+   "valid": true,
+   "note": "Every section",
+   "items": [
+    {
+     "section": "warningSigns",
+     "text": "Not sleeping"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Skipping meals"
+    },
+    {
+     "section": "coping",
+     "text": "Walk around the block"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "My sister"
+    },
+    {
+     "section": "contacts",
+     "text": "Sam",
+     "phone": "555 010 0123"
+    },
+    {
+     "section": "contacts",
+     "text": "Dr. Lee",
+     "phone": "+1 (555) 010-0199 x4"
+    },
+    {
+     "section": "places",
+     "text": "The library"
+    },
+    {
+     "section": "environment",
+     "text": "Ask Sam to keep the medicine"
+    }
+   ],
+   "other": "Free text\nwith two lines"
+  },
+  {
+   "file": "empty.safetyplan",
+   "valid": true,
+   "note": "A plan with nothing in it is still a plan",
+   "items": [],
+   "other": ""
+  },
+  {
+   "file": "only-other.safetyplan",
+   "valid": true,
+   "note": "Only Other",
+   "items": [],
+   "other": "Only notes"
+  },
+  {
+   "file": "contacts-missing-parts.safetyplan",
+   "valid": true,
+   "note": "No number; no name; both",
+   "items": [
+    {
+     "section": "contacts",
+     "text": "Sam"
+    },
+    {
+     "section": "contacts",
+     "text": "",
+     "phone": "555 010 0123"
+    },
+    {
+     "section": "contacts",
+     "text": "Sam",
+     "phone": "555 010 0123"
+    }
+   ],
+   "other": ""
+  },
+  {
+   "file": "languages-and-emoji.safetyplan",
+   "valid": true,
+   "note": "Emoji, joined emoji, two spellings of the same accent, Arabic, Japanese, Hebrew, quotes, line breaks. Text must come back exactly",
+   "items": [
+    {
+     "section": "warningSigns",
+     "text": "🌞 👨‍👩‍👧 café café"
+    },
+    {
+     "section": "coping",
+     "text": "المشي مع صديق"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "猫と家族"
+    },
+    {
+     "section": "contacts",
+     "text": "דנה",
+     "phone": "٠١٢ ٣٤٥"
+    },
+    {
+     "section": "places",
+     "text": "\"Quotes\", \\back\\slash and <b>tags</b>\nnew line\ttab"
+    }
+   ],
+   "other": "💙"
+  },
+  {
+   "file": "many-items-long-note.safetyplan",
+   "valid": true,
+   "note": "300 items and 44,000 characters of notes",
+   "items": [
+    {
+     "section": "coping",
+     "text": "Item 1"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 2"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 3",
+     "phone": "555 010 0003"
+    },
+    {
+     "section": "places",
+     "text": "Item 4"
+    },
+    {
+     "section": "environment",
+     "text": "Item 5"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 6"
+    },
+    {
+     "section": "coping",
+     "text": "Item 7"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 8"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 9",
+     "phone": "555 010 0009"
+    },
+    {
+     "section": "places",
+     "text": "Item 10"
+    },
+    {
+     "section": "environment",
+     "text": "Item 11"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 12"
+    },
+    {
+     "section": "coping",
+     "text": "Item 13"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 14"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 15",
+     "phone": "555 010 0015"
+    },
+    {
+     "section": "places",
+     "text": "Item 16"
+    },
+    {
+     "section": "environment",
+     "text": "Item 17"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 18"
+    },
+    {
+     "section": "coping",
+     "text": "Item 19"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 20"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 21",
+     "phone": "555 010 0021"
+    },
+    {
+     "section": "places",
+     "text": "Item 22"
+    },
+    {
+     "section": "environment",
+     "text": "Item 23"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 24"
+    },
+    {
+     "section": "coping",
+     "text": "Item 25"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 26"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 27",
+     "phone": "555 010 0027"
+    },
+    {
+     "section": "places",
+     "text": "Item 28"
+    },
+    {
+     "section": "environment",
+     "text": "Item 29"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 30"
+    },
+    {
+     "section": "coping",
+     "text": "Item 31"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 32"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 33",
+     "phone": "555 010 0033"
+    },
+    {
+     "section": "places",
+     "text": "Item 34"
+    },
+    {
+     "section": "environment",
+     "text": "Item 35"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 36"
+    },
+    {
+     "section": "coping",
+     "text": "Item 37"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 38"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 39",
+     "phone": "555 010 0039"
+    },
+    {
+     "section": "places",
+     "text": "Item 40"
+    },
+    {
+     "section": "environment",
+     "text": "Item 41"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 42"
+    },
+    {
+     "section": "coping",
+     "text": "Item 43"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 44"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 45",
+     "phone": "555 010 0045"
+    },
+    {
+     "section": "places",
+     "text": "Item 46"
+    },
+    {
+     "section": "environment",
+     "text": "Item 47"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 48"
+    },
+    {
+     "section": "coping",
+     "text": "Item 49"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 50"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 51",
+     "phone": "555 010 0051"
+    },
+    {
+     "section": "places",
+     "text": "Item 52"
+    },
+    {
+     "section": "environment",
+     "text": "Item 53"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 54"
+    },
+    {
+     "section": "coping",
+     "text": "Item 55"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 56"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 57",
+     "phone": "555 010 0057"
+    },
+    {
+     "section": "places",
+     "text": "Item 58"
+    },
+    {
+     "section": "environment",
+     "text": "Item 59"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 60"
+    },
+    {
+     "section": "coping",
+     "text": "Item 61"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 62"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 63",
+     "phone": "555 010 0063"
+    },
+    {
+     "section": "places",
+     "text": "Item 64"
+    },
+    {
+     "section": "environment",
+     "text": "Item 65"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 66"
+    },
+    {
+     "section": "coping",
+     "text": "Item 67"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 68"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 69",
+     "phone": "555 010 0069"
+    },
+    {
+     "section": "places",
+     "text": "Item 70"
+    },
+    {
+     "section": "environment",
+     "text": "Item 71"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 72"
+    },
+    {
+     "section": "coping",
+     "text": "Item 73"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 74"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 75",
+     "phone": "555 010 0075"
+    },
+    {
+     "section": "places",
+     "text": "Item 76"
+    },
+    {
+     "section": "environment",
+     "text": "Item 77"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 78"
+    },
+    {
+     "section": "coping",
+     "text": "Item 79"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 80"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 81",
+     "phone": "555 010 0081"
+    },
+    {
+     "section": "places",
+     "text": "Item 82"
+    },
+    {
+     "section": "environment",
+     "text": "Item 83"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 84"
+    },
+    {
+     "section": "coping",
+     "text": "Item 85"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 86"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 87",
+     "phone": "555 010 0087"
+    },
+    {
+     "section": "places",
+     "text": "Item 88"
+    },
+    {
+     "section": "environment",
+     "text": "Item 89"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 90"
+    },
+    {
+     "section": "coping",
+     "text": "Item 91"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 92"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 93",
+     "phone": "555 010 0093"
+    },
+    {
+     "section": "places",
+     "text": "Item 94"
+    },
+    {
+     "section": "environment",
+     "text": "Item 95"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 96"
+    },
+    {
+     "section": "coping",
+     "text": "Item 97"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 98"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 99",
+     "phone": "555 010 0099"
+    },
+    {
+     "section": "places",
+     "text": "Item 100"
+    },
+    {
+     "section": "environment",
+     "text": "Item 101"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 102"
+    },
+    {
+     "section": "coping",
+     "text": "Item 103"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 104"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 105",
+     "phone": "555 010 0105"
+    },
+    {
+     "section": "places",
+     "text": "Item 106"
+    },
+    {
+     "section": "environment",
+     "text": "Item 107"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 108"
+    },
+    {
+     "section": "coping",
+     "text": "Item 109"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 110"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 111",
+     "phone": "555 010 0111"
+    },
+    {
+     "section": "places",
+     "text": "Item 112"
+    },
+    {
+     "section": "environment",
+     "text": "Item 113"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 114"
+    },
+    {
+     "section": "coping",
+     "text": "Item 115"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 116"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 117",
+     "phone": "555 010 0117"
+    },
+    {
+     "section": "places",
+     "text": "Item 118"
+    },
+    {
+     "section": "environment",
+     "text": "Item 119"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 120"
+    },
+    {
+     "section": "coping",
+     "text": "Item 121"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 122"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 123",
+     "phone": "555 010 0123"
+    },
+    {
+     "section": "places",
+     "text": "Item 124"
+    },
+    {
+     "section": "environment",
+     "text": "Item 125"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 126"
+    },
+    {
+     "section": "coping",
+     "text": "Item 127"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 128"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 129",
+     "phone": "555 010 0129"
+    },
+    {
+     "section": "places",
+     "text": "Item 130"
+    },
+    {
+     "section": "environment",
+     "text": "Item 131"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 132"
+    },
+    {
+     "section": "coping",
+     "text": "Item 133"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 134"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 135",
+     "phone": "555 010 0135"
+    },
+    {
+     "section": "places",
+     "text": "Item 136"
+    },
+    {
+     "section": "environment",
+     "text": "Item 137"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 138"
+    },
+    {
+     "section": "coping",
+     "text": "Item 139"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 140"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 141",
+     "phone": "555 010 0141"
+    },
+    {
+     "section": "places",
+     "text": "Item 142"
+    },
+    {
+     "section": "environment",
+     "text": "Item 143"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 144"
+    },
+    {
+     "section": "coping",
+     "text": "Item 145"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 146"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 147",
+     "phone": "555 010 0147"
+    },
+    {
+     "section": "places",
+     "text": "Item 148"
+    },
+    {
+     "section": "environment",
+     "text": "Item 149"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 150"
+    },
+    {
+     "section": "coping",
+     "text": "Item 151"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 152"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 153",
+     "phone": "555 010 0153"
+    },
+    {
+     "section": "places",
+     "text": "Item 154"
+    },
+    {
+     "section": "environment",
+     "text": "Item 155"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 156"
+    },
+    {
+     "section": "coping",
+     "text": "Item 157"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 158"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 159",
+     "phone": "555 010 0159"
+    },
+    {
+     "section": "places",
+     "text": "Item 160"
+    },
+    {
+     "section": "environment",
+     "text": "Item 161"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 162"
+    },
+    {
+     "section": "coping",
+     "text": "Item 163"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 164"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 165",
+     "phone": "555 010 0165"
+    },
+    {
+     "section": "places",
+     "text": "Item 166"
+    },
+    {
+     "section": "environment",
+     "text": "Item 167"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 168"
+    },
+    {
+     "section": "coping",
+     "text": "Item 169"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 170"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 171",
+     "phone": "555 010 0171"
+    },
+    {
+     "section": "places",
+     "text": "Item 172"
+    },
+    {
+     "section": "environment",
+     "text": "Item 173"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 174"
+    },
+    {
+     "section": "coping",
+     "text": "Item 175"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 176"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 177",
+     "phone": "555 010 0177"
+    },
+    {
+     "section": "places",
+     "text": "Item 178"
+    },
+    {
+     "section": "environment",
+     "text": "Item 179"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 180"
+    },
+    {
+     "section": "coping",
+     "text": "Item 181"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 182"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 183",
+     "phone": "555 010 0183"
+    },
+    {
+     "section": "places",
+     "text": "Item 184"
+    },
+    {
+     "section": "environment",
+     "text": "Item 185"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 186"
+    },
+    {
+     "section": "coping",
+     "text": "Item 187"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 188"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 189",
+     "phone": "555 010 0189"
+    },
+    {
+     "section": "places",
+     "text": "Item 190"
+    },
+    {
+     "section": "environment",
+     "text": "Item 191"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 192"
+    },
+    {
+     "section": "coping",
+     "text": "Item 193"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 194"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 195",
+     "phone": "555 010 0195"
+    },
+    {
+     "section": "places",
+     "text": "Item 196"
+    },
+    {
+     "section": "environment",
+     "text": "Item 197"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 198"
+    },
+    {
+     "section": "coping",
+     "text": "Item 199"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 200"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 201",
+     "phone": "555 010 0201"
+    },
+    {
+     "section": "places",
+     "text": "Item 202"
+    },
+    {
+     "section": "environment",
+     "text": "Item 203"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 204"
+    },
+    {
+     "section": "coping",
+     "text": "Item 205"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 206"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 207",
+     "phone": "555 010 0207"
+    },
+    {
+     "section": "places",
+     "text": "Item 208"
+    },
+    {
+     "section": "environment",
+     "text": "Item 209"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 210"
+    },
+    {
+     "section": "coping",
+     "text": "Item 211"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 212"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 213",
+     "phone": "555 010 0213"
+    },
+    {
+     "section": "places",
+     "text": "Item 214"
+    },
+    {
+     "section": "environment",
+     "text": "Item 215"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 216"
+    },
+    {
+     "section": "coping",
+     "text": "Item 217"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 218"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 219",
+     "phone": "555 010 0219"
+    },
+    {
+     "section": "places",
+     "text": "Item 220"
+    },
+    {
+     "section": "environment",
+     "text": "Item 221"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 222"
+    },
+    {
+     "section": "coping",
+     "text": "Item 223"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 224"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 225",
+     "phone": "555 010 0225"
+    },
+    {
+     "section": "places",
+     "text": "Item 226"
+    },
+    {
+     "section": "environment",
+     "text": "Item 227"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 228"
+    },
+    {
+     "section": "coping",
+     "text": "Item 229"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 230"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 231",
+     "phone": "555 010 0231"
+    },
+    {
+     "section": "places",
+     "text": "Item 232"
+    },
+    {
+     "section": "environment",
+     "text": "Item 233"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 234"
+    },
+    {
+     "section": "coping",
+     "text": "Item 235"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 236"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 237",
+     "phone": "555 010 0237"
+    },
+    {
+     "section": "places",
+     "text": "Item 238"
+    },
+    {
+     "section": "environment",
+     "text": "Item 239"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 240"
+    },
+    {
+     "section": "coping",
+     "text": "Item 241"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 242"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 243",
+     "phone": "555 010 0243"
+    },
+    {
+     "section": "places",
+     "text": "Item 244"
+    },
+    {
+     "section": "environment",
+     "text": "Item 245"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 246"
+    },
+    {
+     "section": "coping",
+     "text": "Item 247"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 248"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 249",
+     "phone": "555 010 0249"
+    },
+    {
+     "section": "places",
+     "text": "Item 250"
+    },
+    {
+     "section": "environment",
+     "text": "Item 251"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 252"
+    },
+    {
+     "section": "coping",
+     "text": "Item 253"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 254"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 255",
+     "phone": "555 010 0255"
+    },
+    {
+     "section": "places",
+     "text": "Item 256"
+    },
+    {
+     "section": "environment",
+     "text": "Item 257"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 258"
+    },
+    {
+     "section": "coping",
+     "text": "Item 259"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 260"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 261",
+     "phone": "555 010 0261"
+    },
+    {
+     "section": "places",
+     "text": "Item 262"
+    },
+    {
+     "section": "environment",
+     "text": "Item 263"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 264"
+    },
+    {
+     "section": "coping",
+     "text": "Item 265"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 266"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 267",
+     "phone": "555 010 0267"
+    },
+    {
+     "section": "places",
+     "text": "Item 268"
+    },
+    {
+     "section": "environment",
+     "text": "Item 269"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 270"
+    },
+    {
+     "section": "coping",
+     "text": "Item 271"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 272"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 273",
+     "phone": "555 010 0273"
+    },
+    {
+     "section": "places",
+     "text": "Item 274"
+    },
+    {
+     "section": "environment",
+     "text": "Item 275"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 276"
+    },
+    {
+     "section": "coping",
+     "text": "Item 277"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 278"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 279",
+     "phone": "555 010 0279"
+    },
+    {
+     "section": "places",
+     "text": "Item 280"
+    },
+    {
+     "section": "environment",
+     "text": "Item 281"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 282"
+    },
+    {
+     "section": "coping",
+     "text": "Item 283"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 284"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 285",
+     "phone": "555 010 0285"
+    },
+    {
+     "section": "places",
+     "text": "Item 286"
+    },
+    {
+     "section": "environment",
+     "text": "Item 287"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 288"
+    },
+    {
+     "section": "coping",
+     "text": "Item 289"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 290"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 291",
+     "phone": "555 010 0291"
+    },
+    {
+     "section": "places",
+     "text": "Item 292"
+    },
+    {
+     "section": "environment",
+     "text": "Item 293"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 294"
+    },
+    {
+     "section": "coping",
+     "text": "Item 295"
+    },
+    {
+     "section": "reasonsToLive",
+     "text": "Item 296"
+    },
+    {
+     "section": "contacts",
+     "text": "Person 297",
+     "phone": "555 010 0297"
+    },
+    {
+     "section": "places",
+     "text": "Item 298"
+    },
+    {
+     "section": "environment",
+     "text": "Item 299"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Item 300"
+    }
+   ],
+   "other": "Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. Long note. "
+  },
+  {
+   "file": "mixed-order.safetyplan",
+   "valid": true,
+   "note": "Sections mixed together: the order of items is the order shown inside each section",
+   "items": [
+    {
+     "section": "places",
+     "text": "Park"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Pacing"
+    },
+    {
+     "section": "places",
+     "text": "Cafe"
+    },
+    {
+     "section": "warningSigns",
+     "text": "Crying"
+    }
+   ],
+   "other": ""
+  },
+  {
+   "file": "odd-unknown-fields.safetyplan",
+   "valid": true,
+   "note": "Fields we don't know are ignored",
+   "items": [
+    {
+     "section": "coping",
+     "text": "Music"
+    }
+   ],
+   "other": "Note"
+  },
+  {
+   "file": "odd-no-other-no-updated.safetyplan",
+   "valid": true,
+   "note": "Missing other and updated",
+   "items": [
+    {
+     "section": "coping",
+     "text": "Music"
+    }
+   ],
+   "other": ""
+  },
+  {
+   "file": "odd-ids.safetyplan",
+   "valid": true,
+   "note": "Missing, invalid and repeated ids: nothing is lost, and the app gives those items new ids",
+   "items": [
+    {
+     "section": "coping",
+     "text": "No id"
+    },
+    {
+     "section": "coping",
+     "text": "Id is not a UUID"
+    },
+    {
+     "section": "coping",
+     "text": "First"
+    },
+    {
+     "section": "coping",
+     "text": "Same id as First"
+    },
+    {
+     "section": "coping",
+     "text": "Lowercase id"
+    }
+   ],
+   "other": ""
+  },
+  {
+   "file": "odd-blank-values.safetyplan",
+   "valid": true,
+   "note": "A null or blank phone is no phone. Null or missing text is empty text. An item with neither is dropped",
+   "items": [
+    {
+     "section": "contacts",
+     "text": "Null number"
+    },
+    {
+     "section": "contacts",
+     "text": "Blank number"
+    },
+    {
+     "section": "contacts",
+     "text": "",
+     "phone": "555 0100"
+    },
+    {
+     "section": "contacts",
+     "text": "",
+     "phone": "555 0101"
+    }
+   ],
+   "other": ""
+  },
+  {
+   "file": "odd-byte-order-mark.safetyplan",
+   "valid": true,
+   "note": "Starts with a UTF-8 byte order mark, on one line",
+   "items": [
+    {
+     "section": "coping",
+     "text": "Bom"
+    }
+   ],
+   "other": ""
+  },
+  {
+   "file": "bad-truncated.safetyplan",
+   "valid": false,
+   "note": "Cut off halfway",
+   "reason": "damaged"
+  },
+  {
+   "file": "bad-empty-file.safetyplan",
+   "valid": false,
+   "note": "No bytes",
+   "reason": "damaged"
+  },
+  {
+   "file": "bad-zeros.safetyplan",
+   "valid": false,
+   "note": "Only zero bytes, as after a power loss",
+   "reason": "damaged"
+  },
+  {
+   "file": "bad-not-json.safetyplan",
+   "valid": false,
+   "note": "Plain text",
+   "reason": "damaged"
+  },
+  {
+   "file": "bad-png.safetyplan",
+   "valid": false,
+   "note": "A picture",
+   "reason": "damaged"
+  },
+  {
+   "file": "bad-array.safetyplan",
+   "valid": false,
+   "note": "A list, not an object",
+   "reason": "notAPlan"
+  },
+  {
+   "file": "bad-other-app.safetyplan",
+   "valid": false,
+   "note": "JSON from another app",
+   "reason": "notAPlan"
+  },
+  {
+   "file": "bad-wrong-format.safetyplan",
+   "valid": false,
+   "note": "Another format name",
+   "reason": "notAPlan"
+  },
+  {
+   "file": "bad-newer-version.safetyplan",
+   "valid": false,
+   "note": "Made by a newer version of the app",
+   "reason": "newerVersion"
+  },
+  {
+   "file": "bad-version-zero.safetyplan",
+   "valid": false,
+   "note": "No such version",
+   "reason": "damaged"
+  },
+  {
+   "file": "bad-version-text.safetyplan",
+   "valid": false,
+   "note": "Version is text",
+   "reason": "damaged"
+  },
+  {
+   "file": "bad-no-items.safetyplan",
+   "valid": false,
+   "note": "No items list",
+   "reason": "damaged"
+  },
+  {
+   "file": "bad-items-not-a-list.safetyplan",
+   "valid": false,
+   "note": "Items is not a list",
+   "reason": "damaged"
+  },
+  {
+   "file": "bad-item-not-an-object.safetyplan",
+   "valid": false,
+   "note": "An item is only text",
+   "reason": "damaged"
+  },
+  {
+   "file": "bad-text-is-a-number.safetyplan",
+   "valid": false,
+   "note": "Text is a number",
+   "reason": "damaged"
+  },
+  {
+   "file": "bad-phone-is-a-number.safetyplan",
+   "valid": false,
+   "note": "Phone is a number",
+   "reason": "damaged"
+  },
+  {
+   "file": "bad-other-is-a-list.safetyplan",
+   "valid": false,
+   "note": "Other is a list",
+   "reason": "damaged"
+  },
+  {
+   "file": "bad-unknown-section.safetyplan",
+   "valid": false,
+   "note": "A section we don't know: the whole file is refused, so nothing is lost without saying so",
+   "reason": "damaged"
+  },
+  {
+   "file": "bad-no-section.safetyplan",
+   "valid": false,
+   "note": "An item with no section",
+   "reason": "damaged"
+  }
+ ],
+ "merge": [
+  {
+   "note": "New items go after the ones already there",
+   "existing": [
+    [
+     "coping",
+     "Music"
+    ]
+   ],
+   "incoming": [
+    [
+     "warningSigns",
+     "Pacing"
+    ],
+    [
+     "coping",
+     "Walk"
+    ]
+   ],
+   "items": [
+    [
+     "coping",
+     "Music"
+    ],
+    [
+     "warningSigns",
+     "Pacing"
+    ],
+    [
+     "coping",
+     "Walk"
+    ]
+   ]
+  },
+  {
+   "note": "Same text in the same section is skipped",
+   "existing": [
+    [
+     "coping",
+     "Music"
+    ]
+   ],
+   "incoming": [
+    [
+     "coping",
+     " Music "
+    ],
+    [
+     "coping",
+     "music"
+    ],
+    [
+     "places",
+     "Music"
+    ]
+   ],
+   "items": [
+    [
+     "coping",
+     "Music"
+    ],
+    [
+     "coping",
+     "music"
+    ],
+    [
+     "places",
+     "Music"
+    ]
+   ]
+  },
+  {
+   "note": "Two spellings of the same accent are the same",
+   "existing": [
+    [
+     "coping",
+     "café"
+    ]
+   ],
+   "incoming": [
+    [
+     "coping",
+     "café"
+    ]
+   ],
+   "items": [
+    [
+     "coping",
+     "café"
+    ]
+   ]
+  },
+  {
+   "note": "Repeats inside the incoming plan are kept",
+   "existing": [],
+   "incoming": [
+    [
+     "coping",
+     "Walk"
+    ],
+    [
+     "coping",
+     "Walk"
+    ]
+   ],
+   "items": [
+    [
+     "coping",
+     "Walk"
+    ],
+    [
+     "coping",
+     "Walk"
+    ]
+   ]
+  },
+  {
+   "note": "Same name and same number, written differently",
+   "existing": [
+    [
+     "contacts",
+     "Sam",
+     "555 010 0123"
+    ]
+   ],
+   "incoming": [
+    [
+     "contacts",
+     "Sam",
+     "(555) 010-0123"
+    ]
+   ],
+   "items": [
+    [
+     "contacts",
+     "Sam",
+     "555 010 0123"
+    ]
+   ]
+  },
+  {
+   "note": "Same name, new number: both kept",
+   "existing": [
+    [
+     "contacts",
+     "Sam",
+     "555 0100"
+    ]
+   ],
+   "incoming": [
+    [
+     "contacts",
+     "Sam",
+     "555 0199"
+    ]
+   ],
+   "items": [
+    [
+     "contacts",
+     "Sam",
+     "555 0100"
+    ],
+    [
+     "contacts",
+     "Sam",
+     "555 0199"
+    ]
+   ]
+  },
+  {
+   "note": "Same number, other name: both kept",
+   "existing": [
+    [
+     "contacts",
+     "Sam",
+     "555 0100"
+    ]
+   ],
+   "incoming": [
+    [
+     "contacts",
+     "Mum",
+     "555 0100"
+    ]
+   ],
+   "items": [
+    [
+     "contacts",
+     "Sam",
+     "555 0100"
+    ],
+    [
+     "contacts",
+     "Mum",
+     "555 0100"
+    ]
+   ]
+  },
+  {
+   "note": "Only a name, or only a number, that is already in a contact",
+   "existing": [
+    [
+     "contacts",
+     "Sam",
+     "555 0100"
+    ]
+   ],
+   "incoming": [
+    [
+     "contacts",
+     "Sam"
+    ],
+    [
+     "contacts",
+     "",
+     "555-0100"
+    ]
+   ],
+   "items": [
+    [
+     "contacts",
+     "Sam",
+     "555 0100"
+    ]
+   ]
+  },
+  {
+   "note": "The incoming one knows more: kept",
+   "existing": [
+    [
+     "contacts",
+     "Sam"
+    ]
+   ],
+   "incoming": [
+    [
+     "contacts",
+     "Sam",
+     "555 0100"
+    ]
+   ],
+   "items": [
+    [
+     "contacts",
+     "Sam"
+    ],
+    [
+     "contacts",
+     "Sam",
+     "555 0100"
+    ]
+   ]
+  },
+  {
+   "note": "A number that can't be dialed is compared as text",
+   "existing": [
+    [
+     "contacts",
+     "Sam",
+     "ask Jo"
+    ]
+   ],
+   "incoming": [
+    [
+     "contacts",
+     "Sam",
+     "ask Jo"
+    ],
+    [
+     "contacts",
+     "Sam",
+     "ask Al"
+    ]
+   ],
+   "items": [
+    [
+     "contacts",
+     "Sam",
+     "ask Jo"
+    ],
+    [
+     "contacts",
+     "Sam",
+     "ask Al"
+    ]
+   ]
+  },
+  {
+   "note": "An extension counts: the cleaned digits are the same but the numbers differ",
+   "existing": [
+    [
+     "contacts",
+     "Clinic",
+     "555 0100 x1"
+    ]
+   ],
+   "incoming": [
+    [
+     "contacts",
+     "Clinic",
+     "555 0100 x2"
+    ]
+   ],
+   "items": [
+    [
+     "contacts",
+     "Clinic",
+     "555 0100 x1"
+    ],
+    [
+     "contacts",
+     "Clinic",
+     "555 0100 x2"
+    ]
+   ]
+  },
+  {
+   "note": "Other: blank takes the incoming text",
+   "existingOther": " ",
+   "incomingOther": "Old notes",
+   "other": "Old notes"
+  },
+  {
+   "note": "Other: already there",
+   "existingOther": "New.\nOld notes",
+   "incomingOther": "Old notes",
+   "other": "New.\nOld notes"
+  },
+  {
+   "note": "Other: both kept",
+   "existingOther": "New",
+   "incomingOther": "Old",
+   "other": "New\n\nOld"
+  },
+  {
+   "note": "Other: nothing incoming",
+   "existingOther": "New",
+   "incomingOther": "",
+   "other": "New"
+  }
+ ]
+}

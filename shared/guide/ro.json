@@ -1,0 +1,477 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Pe scurt",
+      "headline": "Nu trebuie să treci prin asta fără ajutor",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dacă te gândești la suicid, poți primi ajutor acum. „Ajutor urgent” îți arată pe cine poți contacta."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Și alți oameni au simțit asta"
+        },
+        {
+          "type": "paragraph",
+          "text": "Într-un studiu făcut în 17 țări, aproximativ 9 din 100 de adulți se gândiseră serios la suicid la un moment dat în viață. Faptul că ai aceste gânduri nu înseamnă slăbiciune și nu este vina ta."
+        },
+        {
+          "type": "heading",
+          "text": "De ce se întâmplă"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aceste gânduri apar adesea când durerea pare mai mare decât puterea de a-i face față. O durere puternică te poate și împiedica să vezi alte soluții."
+        },
+        {
+          "type": "heading",
+          "text": "Poate fi mai bine"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cele mai grele momente trec adesea în câteva minute sau ore. Durerea din spatele lor poate dura mai mult, dar se poate alina cu timp și sprijin. Mulți oameni s-au simțit la fel de rău, iar mai târziu s-au simțit mai bine."
+        },
+        {
+          "type": "heading",
+          "text": "Cum te poate ajuta această aplicație"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Plan: pașii tăi, de urmat când apar gândurile.",
+            "Ghid: pagini scurte despre cum faci față, cum îți revii și cum ajuți pe altcineva.",
+            "Ajutor urgent: oameni pe care îi poți contacta chiar acum."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Această aplicație nu înlocuiește îngrijirea oferită de un medic, un psihoterapeut sau alt specialist."
+        }
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Cum faci față",
+      "headline": "Cum faci față gândurilor de suicid",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Încearcă un singur lucru de pe această pagină. Nu trebuie să le faci pe toate. Dacă simți că ai putea da curs acestor gânduri, cere ajutor acum."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Lasă să treacă timp"
+        },
+        {
+          "type": "paragraph",
+          "text": "Promite-ți că nu vei da curs acestor gânduri în următoarele 24 de ore. Dacă ți se pare prea mult, începe cu zece minute. Apoi promite-ți din nou. Un gând nu este o faptă și nu trebuie să hotărăști nimic azi."
+        },
+        {
+          "type": "heading",
+          "text": "Îndepărtează-te de pericol"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mergi undeva unde nu sunt lucruri cu care ți-ai putea face rău sau roagă pe cineva să le ia de acolo. Evită alcoolul și drogurile. Din cauza lor îți poate fi mai greu să rămâi în siguranță."
+        },
+        {
+          "type": "heading",
+          "text": "Stai cu cineva"
+        },
+        {
+          "type": "paragraph",
+          "text": "Spune-i unei persoane în care ai încredere și stai aproape de ea sau la telefon cu ea. Poți spune: „Am gânduri de suicid. Te rog, rămâi cu mine.” Dacă o persoană nu te poate ajuta, încearcă la alta."
+        },
+        {
+          "type": "planSection",
+          "section": "contacts"
+        },
+        {
+          "type": "heading",
+          "text": "Urmează-ți planul de siguranță"
+        },
+        {
+          "type": "paragraph",
+          "text": "Începe de sus și mergi mai departe, pas cu pas. Fă ceva ce te-a mai ajutat. Uită-te la motivele tale pentru a trăi. Mergi undeva unde sunt oameni în jur. Dacă nu este de ajuns, deschide „Ajutor urgent”."
+        },
+        {
+          "type": "planSection",
+          "section": "coping"
+        },
+        {
+          "type": "planSection",
+          "section": "reasonsToLive"
+        },
+        {
+          "type": "heading",
+          "text": "Fă opusul"
+        },
+        {
+          "type": "paragraph",
+          "text": "O stare proastă te poate împinge spre lucruri care o înrăutățesc. Dacă nu vrei să vezi pe nimeni, așază-te lângă alți oameni. Dacă vrei să rămâi în pat, ridică-te pentru cinci minute."
+        },
+        {
+          "type": "heading",
+          "text": "Rezolvă o problemă mică"
+        },
+        {
+          "type": "paragraph",
+          "text": "Scrie ce te apasă. Alege cea mai mică problemă și roagă pe cineva să te ajute cu ea. Cele mai mari pot aștepta până când vei putea gândi mai limpede."
+        }
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Cum îți revii",
+      "headline": "Cum îți revii după o criză",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "E nevoie de timp ca să fie mai bine, iar zilele grele pot reveni. Asta nu înseamnă că ai dat greș. Dacă gândurile revin, folosește-ți planul de siguranță sau deschide „Ajutor urgent”."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Cere sprijinul unui specialist"
+        },
+        {
+          "type": "paragraph",
+          "text": "Un medic, un psihoterapeut sau un psihiatru te poate ajuta. Gândurile de suicid sunt adesea legate de depresie, de alte probleme de sănătate sau de momente grele din viață. Terapia și medicamentele ajută mulți oameni. Într-un grup de sprijin poți întâlni oameni care te înțeleg."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dacă te simți mai rău după ce ai început sau ai schimbat un antidepresiv, spune-i imediat medicului tău. Nu înceta să-l iei din proprie inițiativă."
+        },
+        {
+          "type": "heading",
+          "text": "Păstrează un program simplu"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trezește-te și culcă-te cam la aceeași oră în fiecare zi. Planifică doar câteva lucruri mici, de exemplu o masă, un duș sau o plimbare."
+        },
+        {
+          "type": "heading",
+          "text": "Ai grijă de tine"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Lasă-ți destul timp pentru somn.",
+            "Mănâncă la ore regulate.",
+            "Fă puțină mișcare, chiar și câteva minute.",
+            "Petrece ceva timp la lumina zilei.",
+            "Păstrează legătura cu oamenii care te sprijină."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Cunoaște-ți semnele de avertizare"
+        },
+        {
+          "type": "paragraph",
+          "text": "Observă gândurile, stările, oamenii, locurile sau situațiile care apar înaintea unei crize și notează-le în planul tău de siguranță. Evită ce poți evita. Pentru celelalte, hotărăște ce vei face."
+        },
+        {
+          "type": "planSection",
+          "section": "warningSigns"
+        },
+        {
+          "type": "heading",
+          "text": "Ai grijă la"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Perioadele lungi în care nu vezi pe nimeni.",
+            "Alcool și droguri.",
+            "Lucrurile care de obicei te fac să te simți mai rău.",
+            "Gândurile de suicid care se tot repetă. Dacă se întâmplă asta, vorbește cu cineva sau fă ceva din planul tău de siguranță."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Plan de siguranță",
+      "headline": "Cum faci un plan de siguranță",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Un plan de siguranță este o listă scurtă de pași pentru momentele în care ai gânduri de suicid. Începe cu primul pas și continuă până când te simți în siguranță. Poți deschide „Ajutor urgent” oricând."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Cum începi"
+        },
+        {
+          "type": "paragraph",
+          "text": "Scrie planul într-un moment mai liniștit. Dacă poți, fă-l împreună cu un psihoterapeut, un medic sau un consilier de la o linie de ajutor. Poți și să începi pe cont propriu și să-l arăți cuiva mai târziu. Studiile arată că un plan de siguranță îi poate ajuta pe oameni să nu dea curs gândurilor de suicid."
+        },
+        {
+          "type": "heading",
+          "text": "Ce scrii"
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Semne de avertizare: gânduri, sentimente, situații sau comportamente care îți arată că ar putea începe o criză.",
+            "Strategii care ajută: lucruri pe care le poți face pe cont propriu ca să nu dai curs gândurilor.",
+            "Motive pentru a trăi: oamenii, lucrurile și speranțele care contează cel mai mult pentru tine.",
+            "Contacte: prieteni, rude și specialiști pe care îi poți suna.",
+            "Locuri unde te gândești la altceva: locuri sigure, cu alți oameni în jur.",
+            "Mediu sigur: cum vei ține departe lucrurile cu care ți-ai putea face rău și cine te va ajuta.",
+            "Altele: orice altceva vrei să ții minte."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Un plan care chiar ajută"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Folosește cuvintele tale.",
+            "Alege pași pe care îi poți face cu adevărat într-o zi proastă.",
+            "Schimbă planul când ceva nu te mai ajută.",
+            "Spune-i unei persoane în care ai încredere că ai un plan de siguranță."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Dacă poți, folosește planul de siguranță împreună cu ajutorul unui specialist. Planul nu înlocuiește acest ajutor."
+        }
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Prevenirea suicidului",
+      "headline": "Cum ajuți pe cineva care se gândește la suicid",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "De multe ori, cine se gândește la suicid vrea ca durerea să înceteze, nu să moară. Poți ajuta dacă întrebi, asculți și păstrezi legătura."
+        },
+        {
+          "type": "heading",
+          "text": "Dacă persoana este în pericol acum"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Sună la numărul de urgență sau mergi cu persoana la urgențe, la spital.",
+            "Rămâi cu ea sau găsește pe cineva care poate rămâne.",
+            "Ia din preajma ei lucrurile cu care și-ar putea face rău, dacă poți face asta în siguranță."
+          ]
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Semne de avertizare"
+        },
+        {
+          "type": "paragraph",
+          "text": "Ia în serios fiecare semn, mai ales dacă este nou sau devine mai puternic."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Vorbește despre dorința de a muri sau caută moduri de a o face.",
+            "Simte că nu mai are speranță sau ieșire, că durerea este de nesuportat sau că este o povară pentru alții.",
+            "Se îndepărtează de oameni sau își pierde interesul pentru ce era important.",
+            "Consumă mai mult alcool sau mai multe droguri.",
+            "Are schimbări mari de dispoziție, de somn sau de poftă de mâncare.",
+            "Are multă anxietate sau furie ori își asumă riscuri periculoase.",
+            "Își ia rămas-bun sau dăruiește lucruri importante.",
+            "O liniște bruscă după o perioadă foarte grea."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Întreabă direct"
+        },
+        {
+          "type": "paragraph",
+          "text": "Poți spune: „Te gândești la suicid?” Studiile arată că întrebarea nu înrăutățește gândurile de suicid."
+        },
+        {
+          "type": "paragraph",
+          "text": "Dacă răspunde da, întreabă persoana dacă are un plan, dacă a ales un moment sau dacă are deja lucrurile pe care le-ar folosi. Dacă răspunde da la oricare dintre acestea, cere ajutor imediat. Dacă nu, tot are nevoie de sprijin în curând."
+        },
+        {
+          "type": "heading",
+          "text": "Ascultă"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Păstrează-ți calmul și lasă persoana să vorbească despre ce simte.",
+            "Spune-i că îți pasă și că există ajutor.",
+            "Nu judeca, nu te certa și nu provoca persoana să o facă.",
+            "Nu promite că vei ține secret."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Ajută persoana să rămână în siguranță"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Oferă-te să păstrezi sau să încui lucrurile cu care și-ar putea face rău.",
+            "Ajut-o să găsească un medic sau un psihoterapeut. Oferă-te să mergi cu ea.",
+            "Sună la o linie de ajutor pentru sfaturi. Poți suna chiar dacă nu treci tu printr-o criză.",
+            "Întreab-o în continuare cum se simte, și după criză."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Dacă persoana ia un antidepresiv"
+        },
+        {
+          "type": "paragraph",
+          "text": "Antidepresivele ajută mulți oameni. Dar la unii, mai ales sub 25 de ani, gândurile de suicid pot deveni mai puternice în primele săptămâni sau când se schimbă doza. Urmărește cu atenție și spune-i medicului despre orice schimbare. Persoana nu trebuie să înceteze tratamentul din proprie inițiativă."
+        },
+        {
+          "type": "heading",
+          "text": "Ai grijă și de tine"
+        },
+        {
+          "type": "paragraph",
+          "text": "Poate fi greu să sprijini pe cineva. Odihnește-te și vorbește cu cineva despre ce simți. Poți ajuta, dar nu poți controla ce face altcineva."
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Mediu sigur",
+      "headline": "Cum faci mediul din jurul tău mai sigur",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cele mai puternice impulsuri trec adesea. Dacă ții departe lucrurile periculoase, impulsurile au timp să treacă. Dacă nu te simți în siguranță unde ești, mergi la altcineva sau deschide „Ajutor urgent”."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Cere ajutorul cuiva"
+        },
+        {
+          "type": "paragraph",
+          "text": "Roagă o persoană în care ai încredere să ia lucrurile sau să le încuie. Dacă te-ai gândit la un mod de a-ți face rău, spune-i, ca să știe ce să ia mai întâi. Poți spune: „Poți să-mi ții câteva lucruri până mă simt mai în siguranță?”"
+        },
+        {
+          "type": "heading",
+          "text": "Ce să îndepărtezi"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Medicamente: ține acasă doar puține. O persoană în care ai încredere poate păstra restul și îți poate da ce ți s-a prescris. Nu înceta să iei medicamentele de care ai nevoie. La farmacie te pot ajuta cu cantități mai mici și cu medicamentele pe care nu le mai folosești.",
+            "Arme de foc: cel mai sigur este să nu fie la tine acasă, ci într-un loc legal și securizat. Dacă nu se poate, altcineva trebuie să le încuie și să păstreze cheia.",
+            "Alcool și droguri: ține cât mai puțin acasă sau deloc.",
+            "Obiecte ascuțite: roagă pe cineva să le păstreze sau să le încuie.",
+            "Orice altceva te-ai gândit să folosești."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Evită locurile nesigure"
+        },
+        {
+          "type": "paragraph",
+          "text": "Dacă există un loc unde ți-ai putea face rău, evită-l deocamdată sau mergi acolo doar cu cineva."
+        },
+        {
+          "type": "heading",
+          "text": "Scrie în planul tău de siguranță"
+        },
+        {
+          "type": "paragraph",
+          "text": "În „Plan”, la „Mediu sigur”, scrie ce vei îndepărta și cine te va ajuta. Nu lua lucrurile înapoi până când nu te simți în siguranță de ceva vreme. Hotărăște asta împreună cu persoana care te ajută."
+        },
+        {
+          "type": "planSection",
+          "section": "environment"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Resurse",
+      "headline": "Mai mult ajutor",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ca să vorbești cu cineva acum, deschide „Ajutor urgent”."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Linii de ajutor din toată lumea"
+        },
+        {
+          "type": "link",
+          "text": "Find A Helpline: căutare după țară (multe limbi)",
+          "url": "https://findahelpline.com/"
+        },
+        {
+          "type": "heading",
+          "text": "Pentru tine"
+        },
+        {
+          "type": "link",
+          "text": "Organizația Mondială a Sănătății: ghid ilustrat despre cum faci față stresului, cu exerciții audio (multe limbi)",
+          "url": "https://www.who.int/publications/i/item/9789240003927"
+        },
+        {
+          "type": "link",
+          "text": "Now Matters Now: tehnici pentru momente foarte grele (în engleză)",
+          "url": "https://nowmattersnow.org/learn-skills/"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: cum faci față gândurilor de suicid (în engleză)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"
+        },
+        {
+          "type": "heading",
+          "text": "Ca să ajuți pe altcineva"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: cum ajuți și cum vorbești cu cineva (în engleză)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"
+        },
+        {
+          "type": "link",
+          "text": "Asociația Internațională pentru Prevenirea Suicidului: sprijin în timpul unei crize (în engleză)",
+          "url": "https://www.iasp.info/suicidalthoughts/"
+        },
+        {
+          "type": "note",
+          "text": "Aceste site-uri aparțin altor organizații, iar unele afișează reclame. Numerele de telefon de acolo pot fi din altă țară. Pentru numerele din țara ta, folosește „Ajutor urgent”."
+        }
+      ]
+    }
+  ]
+}

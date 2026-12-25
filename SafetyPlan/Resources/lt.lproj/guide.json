@@ -1,0 +1,477 @@
+{
+  "articles": [
+    {
+      "id": "overview",
+      "title": "Apžvalga",
+      "headline": "Tau nereikia to išgyventi vienumoje",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Jei galvoji apie savižudybę, pagalbos gali sulaukti dabar. Skirtuke „Pagalba dabar“ matysi, su kuo gali susisiekti."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Taip jautėsi ir kiti žmonės"
+        },
+        {
+          "type": "paragraph",
+          "text": "17 šalių atliktas tyrimas parodė, kad maždaug 9 iš 100 suaugusiųjų kada nors gyvenime rimtai galvojo apie savižudybę. Tokios mintys nereiškia, kad tau trūksta stiprybės, ir tai ne tavo kaltė."
+        },
+        {
+          "type": "heading",
+          "text": "Kodėl taip nutinka"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tokios mintys dažnai kyla, kai skausmas atrodo didesnis už jėgas jį pakelti. Dėl stipraus skausmo gali būti sunku matyti ir kitas išeitis."
+        },
+        {
+          "type": "heading",
+          "text": "Gali palengvėti"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pačios sunkiausios akimirkos dažnai praeina per kelias minutes ar valandas. Skausmas, dėl kurio jos kyla, gali trukti ilgiau, bet laikui bėgant ir sulaukus paramos jis gali mažėti. Daugybei žmonių yra buvę taip pat blogai, o vėliau jie pasijuto geriau."
+        },
+        {
+          "type": "heading",
+          "text": "Kaip gali padėti ši programėlė"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Planas: tavo žingsniai, kai užplūsta šios mintys.",
+            "Patarimai: trumpi puslapiai apie tai, kaip įveikti sunkumus, atsigauti ir padėti kitam.",
+            "Pagalba dabar: žmonės, su kuriais gali susisiekti iš karto."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Ši programėlė nepakeičia gydytojo, psichoterapeuto ar kito specialisto pagalbos."
+        }
+      ]
+    },
+    {
+      "id": "coping",
+      "title": "Kaip įveikti",
+      "headline": "Kaip įveikti mintis apie savižudybę",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Išbandyk vieną dalyką iš šio puslapio. Visko daryti nereikia. Jei gali būti, kad šias mintis įgyvendinsi, ieškok pagalbos dabar."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Duok sau laiko"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pažadėk sau, kad artimiausias 24 valandas šių minčių neįgyvendinsi. Jei tai atrodo per ilgai, pradėk nuo dešimties minučių. Tada pažadėk dar kartą. Mintis nėra veiksmas, ir šiandien tau nereikia nieko nuspręsti."
+        },
+        {
+          "type": "heading",
+          "text": "Pasitrauk nuo pavojaus"
+        },
+        {
+          "type": "paragraph",
+          "text": "Eik ten, kur nėra daiktų, kuriais galėtum sau pakenkti, arba paprašyk, kad kas nors juos paimtų. Nevartok alkoholio ir narkotikų. Dėl jų gali būti sunkiau save apsaugoti."
+        },
+        {
+          "type": "heading",
+          "text": "Būk su kuo nors"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pasakyk žmogui, kuriuo pasitiki, ir būk šalia jo arba kalbėkis su juo telefonu. Gali sakyti: „Man kyla minčių apie savižudybę. Prašau, pabūk su manimi.“ Jei vienas žmogus negali padėti, kreipkis į kitą."
+        },
+        {
+          "type": "planSection",
+          "section": "contacts"
+        },
+        {
+          "type": "heading",
+          "text": "Laikykis savo saugumo plano"
+        },
+        {
+          "type": "paragraph",
+          "text": "Pradėk nuo viršaus ir eik žemyn. Daryk tai, kas anksčiau padėjo. Peržvelk savo priežastis gyventi. Eik ten, kur yra žmonių. Jei to nepakanka, atidaryk skirtuką „Pagalba dabar“."
+        },
+        {
+          "type": "planSection",
+          "section": "coping"
+        },
+        {
+          "type": "planSection",
+          "section": "reasonsToLive"
+        },
+        {
+          "type": "heading",
+          "text": "Elkis priešingai"
+        },
+        {
+          "type": "paragraph",
+          "text": "Prislėgta nuotaika gali stumti daryti tai, nuo ko darosi dar blogiau. Jei norisi vienumos, pasėdėk netoli žmonių. Jei norisi likti lovoje, atsikelk penkioms minutėms."
+        },
+        {
+          "type": "heading",
+          "text": "Išspręsk vieną mažą problemą"
+        },
+        {
+          "type": "paragraph",
+          "text": "Užsirašyk, kas tave slegia. Pasirink mažiausią problemą ir paprašyk, kad kas nors padėtų ją išspręsti. Didesnės gali palaukti, kol galėsi mąstyti aiškiau."
+        }
+      ]
+    },
+    {
+      "id": "recovering",
+      "title": "Atsigavimas",
+      "headline": "Atsigavimas po krizės",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Kad pasijustum geriau, reikia laiko, o sunkios dienos gali sugrįžti. Tai nereiškia, kad tau nepavyko. Jei mintys grįžta, naudokis savo saugumo planu arba atidaryk skirtuką „Pagalba dabar“."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Kreipkis į specialistą"
+        },
+        {
+          "type": "paragraph",
+          "text": "Padėti gali gydytojas, psichoterapeutas ar psichiatras. Mintys apie savižudybę dažnai susijusios su depresija, kitomis ligomis ar sunkiais gyvenimo įvykiais. Terapija ir vaistai padeda daugeliui žmonių. Savitarpio pagalbos grupėje gali sutikti žmonių, kurie supranta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jei pradėjus vartoti antidepresantą arba pakeitus vaistą ar jo dozę pasijunti blogiau, iš karto pasakyk savo gydytojui. Nenustok vartoti vaisto savo nuožiūra."
+        },
+        {
+          "type": "heading",
+          "text": "Laikykis paprastos dienotvarkės"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kasdien kelkis ir eik miegoti maždaug tuo pačiu metu. Suplanuok kelis mažus dalykus, pavyzdžiui, pavalgyti, nusiprausti po dušu ar pasivaikščioti."
+        },
+        {
+          "type": "heading",
+          "text": "Pasirūpink savimi"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Skirk pakankamai laiko miegui.",
+            "Valgyk reguliariai.",
+            "Pajudėk bent kelias minutes.",
+            "Pabūk dienos šviesoje.",
+            "Palaikyk ryšį su žmonėmis, kurie tave palaiko."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Pažink savo įspėjamuosius ženklus"
+        },
+        {
+          "type": "paragraph",
+          "text": "Atkreipk dėmesį į mintis, nuotaikas, žmones, vietas ar situacijas prieš krizę ir įrašyk juos į savo saugumo planą. Venk tų, kurių gali. Dėl kitų iš anksto nuspręsk, ką darysi."
+        },
+        {
+          "type": "planSection",
+          "section": "warningSigns"
+        },
+        {
+          "type": "heading",
+          "text": "Ko saugotis"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Ilgo buvimo vienumoje.",
+            "Alkoholio ir narkotikų.",
+            "Dalykų, nuo kurių paprastai pasijunti blogiau.",
+            "Nuolat pasikartojančių minčių apie savižudybę. Jei taip nutinka, pasikalbėk su kuo nors arba padaryk ką nors iš savo saugumo plano."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "safetyPlan",
+      "title": "Saugumo planas",
+      "headline": "Kaip sudaryti saugumo planą",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Saugumo planas yra trumpas žingsnių sąrašas tam metui, kai kyla minčių apie savižudybę. Pradėk nuo pirmo žingsnio ir tęsk, kol jausiesi saugiai. Skirtuką „Pagalba dabar“ gali atidaryti bet kada."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Nuo ko pradėti"
+        },
+        {
+          "type": "paragraph",
+          "text": "Planą rašyk tada, kai jautiesi ramiau. Jei gali, sudaryk jį su psichoterapeutu, gydytoju ar pagalbos linijos konsultantu. Taip pat gali pradėti savarankiškai ir vėliau planą kam nors parodyti. Tyrimai parodė, kad saugumo planas gali padėti žmonėms neįgyvendinti minčių apie savižudybę."
+        },
+        {
+          "type": "heading",
+          "text": "Ką rašyti"
+        },
+        {
+          "type": "numbered",
+          "items": [
+            "Įspėjamieji ženklai: mintys, jausmai, situacijos ar elgesys, rodantys, kad gali prasidėti krizė.",
+            "Įveikos būdai: ką gali daryti savarankiškai, kad šių minčių neįgyvendintum.",
+            "Priežastys gyventi: žmonės, dalykai ir viltys, kurie tau svarbiausi.",
+            "Kontaktai: draugai, artimieji ir specialistai, kuriems gali paskambinti.",
+            "Vietos prasiblaškyti: saugios vietos, kur yra kitų žmonių.",
+            "Saugesnė aplinka: kaip laikysi atokiau daiktus, kuriais galėtum sau pakenkti, ir kas tau padės.",
+            "Kita: visa kita, ką nori prisiminti."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Kad planas būtų naudingas"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Rašyk savais žodžiais.",
+            "Pasirink žingsnius, kuriuos tikrai gali padaryti ir blogą dieną.",
+            "Pakeisk planą, kai kas nors nebepadeda.",
+            "Pasakyk žmogui, kuriuo pasitiki, kad turi saugumo planą."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Jei gali, saugumo planu naudokis kartu su specialisto pagalba. Jis tos pagalbos nepakeičia."
+        }
+      ]
+    },
+    {
+      "id": "suicidePrevention",
+      "title": "Savižudybių prevencija",
+      "headline": "Kaip padėti žmogui, kuris galvoja apie savižudybę",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Apie savižudybę galvojantys žmonės dažnai nori, kad liautųsi skausmas, o ne mirti. Gali padėti, jei paklausi, išklausysi ir palaikysi ryšį."
+        },
+        {
+          "type": "heading",
+          "text": "Jei žmogui dabar gresia pavojus"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Skambink skubios pagalbos numeriu arba vyk kartu į ligoninės priimamąjį.",
+            "Pabūk šalia arba surask, kas gali pabūti.",
+            "Paimk daiktus, kuriais žmogus galėtų sau pakenkti, jei gali tai padaryti saugiai."
+          ]
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Įspėjamieji ženklai"
+        },
+        {
+          "type": "paragraph",
+          "text": "Kiekvieną ženklą vertink rimtai, ypač jei jis naujas ar stiprėja."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Kalba apie norą mirti arba ieško būdų tai padaryti.",
+            "Jaučia beviltiškumą, nemato išeities, kenčia nepakeliamą skausmą ar jaučiasi našta kitiems.",
+            "Šalinasi žmonių arba nebesidomi tuo, kas rūpėjo.",
+            "Vartoja daugiau alkoholio ar narkotikų.",
+            "Labai pasikeičia nuotaika, miegas ar valgymas.",
+            "Jaučia stiprų nerimą ar pyktį arba pavojingai rizikuoja.",
+            "Atsisveikina arba išdalija svarbius daiktus.",
+            "Po labai sunkaus laikotarpio staiga nurimsta."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Klausk tiesiai"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gali klausti: „Ar tau kyla minčių apie savižudybę?“ Tyrimai rodo, kad dėl tokio klausimo mintys apie savižudybę nesustiprėja."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jei žmogus atsako „taip“, paklausk, ar jis turi planą, numatytą laiką ar priemones. Jei yra bent vienas iš šių dalykų, iš karto ieškok pagalbos. Jei nė vieno nėra, paramos vis tiek reikia greitai."
+        },
+        {
+          "type": "heading",
+          "text": "Išklausyk"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Išlik ramybėje ir leisk žmogui kalbėti apie tai, kaip jaučiasi.",
+            "Pasakyk, kad tau rūpi ir kad pagalbos yra.",
+            "Nesmerk, nesiginčyk ir nekurstyk imtis veiksmų.",
+            "Nežadėk išlaikyti to paslaptyje."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Padėk žmogui likti saugiam"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Pasiūlyk pasaugoti ar užrakinti daiktus, kuriais žmogus galėtų sau pakenkti.",
+            "Padėk rasti gydytoją ar psichoterapeutą. Pasiūlyk eiti kartu.",
+            "Paskambink į pagalbos liniją ir pasitark. Tai gali daryti, net jei krizę išgyveni ne tu.",
+            "Vis pasiteirauk, kaip sekasi, ir po krizės."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Jei žmogus vartoja antidepresantą"
+        },
+        {
+          "type": "paragraph",
+          "text": "Antidepresantai padeda daugeliui žmonių. Tačiau kai kuriems, dažniausiai jaunesniems nei 25 metų, pirmosiomis savaitėmis ar pasikeitus dozei minčių apie savižudybę gali padaugėti. Atidžiai stebėk ir apie bet kokius pokyčius pasakyk gydytojui. Nustoti vartoti vaisto savo nuožiūra negalima."
+        },
+        {
+          "type": "heading",
+          "text": "Pasirūpink savimi"
+        },
+        {
+          "type": "paragraph",
+          "text": "Palaikyti kitą gali būti sunku. Pailsėk ir su kuo nors pasikalbėk apie tai, kaip jautiesi. Gali padėti, bet negali valdyti to, ką daro kitas žmogus."
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Saugesnė aplinka",
+      "headline": "Kaip padaryti savo aplinką saugesnę",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Pats stipriausias noras dažnai praeina. Kai pavojingi daiktai yra toli, turi laiko palaukti, kol jis praeis. Jei ten, kur esi, nesijauti saugiai, eik pas kitą žmogų arba atidaryk skirtuką „Pagalba dabar“."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Paprašyk padėti"
+        },
+        {
+          "type": "paragraph",
+          "text": "Paprašyk žmogaus, kuriuo pasitiki, kad paimtų ar užrakintų daiktus. Jei galvoji apie kokį nors būdą sau pakenkti, pasakyk apie tai, kad žmogus žinotų, ką paimti pirmiausia. Gali sakyti: „Ar gali pasaugoti kelis mano daiktus, kol jausiuosi saugiau?“"
+        },
+        {
+          "type": "heading",
+          "text": "Ką patraukti"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            "Vaistai: namuose laikyk tik nedaug. Žmogus, kuriuo pasitiki, gali saugoti kitus ir duoti tau tiek, kiek paskirta. Nenustok vartoti vaistų, kurių tau reikia. Vaistininkas gali padėti dėl mažesnių kiekių ir dėl vaistų, kurių nebevartoji.",
+            "Šaunamieji ginklai: saugiausia juos laikyti ne namuose, o teisėtoje ir saugioje vietoje. Jei tai neįmanoma, juos turėtų užrakinti ir raktą laikyti kas nors kitas.",
+            "Alkoholis ir narkotikai: namuose laikyk kuo mažiau arba visai nelaikyk.",
+            "Aštrūs daiktai: paprašyk, kad kas nors juos pasaugotų ar užrakintų.",
+            "Visa kita, ką galvoji panaudoti."
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Venk nesaugių vietų"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jei yra vieta, kurioje galėtum sau pakenkti, kol kas jos venk arba eik ten tik su kuo nors."
+        },
+        {
+          "type": "heading",
+          "text": "Įrašyk tai į savo saugumo planą"
+        },
+        {
+          "type": "paragraph",
+          "text": "Skirtuke „Planas“, skyriuje „Saugesnė aplinka“, įrašyk, ką patrauksi ir kas padės. Neatsiimk daiktų, kol kurį laiką nesijausi saugiai. Nuspręsk tai kartu su žmogumi, kuris tau padeda."
+        },
+        {
+          "type": "planSection",
+          "section": "environment"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "title": "Naudingos nuorodos",
+      "headline": "Daugiau pagalbos",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Jei nori su kuo nors pasikalbėti dabar, atidaryk skirtuką „Pagalba dabar“."
+        },
+        {
+          "type": "openCrisis"
+        },
+        {
+          "type": "heading",
+          "text": "Pagalbos linijos visame pasaulyje"
+        },
+        {
+          "type": "link",
+          "text": "Find A Helpline: paieška pagal šalį (daug kalbų)",
+          "url": "https://findahelpline.com/"
+        },
+        {
+          "type": "heading",
+          "text": "Tau"
+        },
+        {
+          "type": "link",
+          "text": "Pasaulio sveikatos organizacija: iliustruotas vadovas, kaip įveikti stresą, su garso pratimais (daug kalbų)",
+          "url": "https://www.who.int/publications/i/item/9789240003927"
+        },
+        {
+          "type": "link",
+          "text": "Now Matters Now: įgūdžiai labai sunkioms akimirkoms (anglų kalba)",
+          "url": "https://nowmattersnow.org/learn-skills/"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: kaip įveikti mintis apie savižudybę (anglų kalba)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/are-you-feeling-suicidal"
+        },
+        {
+          "type": "heading",
+          "text": "Kai nori padėti kitam"
+        },
+        {
+          "type": "link",
+          "text": "HelpGuide: kaip padėti ir kaip kalbėtis (anglų kalba)",
+          "url": "https://www.helpguide.org/mental-health/suicide-self-harm/suicide-prevention-tips"
+        },
+        {
+          "type": "link",
+          "text": "International Association for Suicide Prevention: pagalba per krizę (anglų kalba)",
+          "url": "https://www.iasp.info/suicidalthoughts/"
+        },
+        {
+          "type": "note",
+          "text": "Šias svetaines tvarko kitos organizacijos, kai kuriose yra reklamos. Jose nurodyti telefono numeriai gali būti skirti kitai šaliai. Savo šalies numerius rasi skirtuke „Pagalba dabar“."
+        }
+      ]
+    }
+  ]
+}

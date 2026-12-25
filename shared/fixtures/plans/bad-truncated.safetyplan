@@ -1,0 +1,26 @@
+{
+  "format": "safetyplan",
+  "version": 1,
+  "updated": "2026-12-24T17:00:00Z",
+  "items": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "section": "warningSigns",
+      "text": "Not sleeping"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "section": "warningSigns",
+      "text": "Skipping meals"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "section": "coping",
+      "text": "Walk around the block"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "section": "reasonsToLive",
+      "text": "My sister"
+    },
+ 

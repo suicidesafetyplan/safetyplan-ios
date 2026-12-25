@@ -1,0 +1,28 @@
+{
+  "format": "safetyplan",
+  "version": 1,
+  "updated": "2026-12-24T17:00:00Z",
+  "items": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "section": "places",
+      "text": "Park"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "section": "warningSigns",
+      "text": "Pacing"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "section": "places",
+      "text": "Cafe"
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "section": "warningSigns",
+      "text": "Crying"
+    }
+  ],
+  "other": ""
+}
